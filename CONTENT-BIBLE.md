@@ -613,7 +613,8 @@ Every long-form post follows this shape:
 2. **TL;DR** box, one dense paragraph, the whole argument in plain terms
 3. **In this article** contents list
 4. H2 sections, each one idea, each ending with something to actually do
-5. One inline CTA block ("Want more of this kind of thing?") pointing at the free email series.
+5. One inline CTA block ("Want more of this kind of thing?") pointing at the free email series, or at
+   the free Skool group to start the 30 Day Challenge (allowed since 3 December 2026).
    No "Contact Me" buttons and no WhatsApp or phone number anywhere (removed 20 October 2026)
 6. Internal links to at least three other posts, worked into the sentence, never a bare list
 7. **Common questions about X**, a genuine FAQ with honest answers, including the awkward ones
@@ -762,9 +763,9 @@ and it is in line with his free promise. To keep it that way:
 - **Never pitch it.** No "book a call" in posts, no invites timed to challenge days, no upsell at day 30,
   no clarity calls, no funnel. It is there if someone asks.
 - "No sales pitch, ever" stays true and stays in the copy.
-- **Do not write "I will never sell you anything"** in any new piece, because a paid session exists. That
-  exact line is still on the website, in the About page (`app/about/page.tsx`), and the blog index says
-  "not to sell you anything" (`app/blog/page.tsx`). Flagged for the next website edit; Harry has
+- **Do not write "I will never sell you anything"** in any new piece, because a paid session exists. It
+  was removed from the About page on 3 December 2026 and replaced with "No sales pitch, ever." The blog
+  index still says "not to sell you anything" (`app/blog/page.tsx`), which is loose rather than false. Flagged for the next website edit; Harry has
   asked for no website changes for now.
 - The price and the format of the session are not set in this document yet. Do not state them.
 
@@ -892,6 +893,10 @@ Harry's main way of helping people from that date. Audience: busy parents (Secti
 Method, same THE WORK, same 30 Day Challenge, nothing renamed. Reviewed and written for with the project
 skill `.claude/skills/skool-group-review`. Reviews are saved in `skool/reviews/`.
 
+Linked from the website since 3 December 2026: a gold "Start Your 30 Day Challenge" button in the nav
+(replacing Contact) and in the About page CTA, both opening the group's About page in a new tab. The URL
+lives in one place, `lib/links.ts`. The `/contact` page still exists and is still linked from a few posts.
+
 The offer stack's versions of things are **not** used in the group: not "The 30-Day Calm Reset" (it is
 The Catalyst Method 30 Day Challenge), not ten minutes a day (it is twenty, and five counts), not a
 renamed "the Work" with different pillars (THE WORK is Thoughts, Lifestyle, Meditation, Section 1B), and
@@ -937,7 +942,8 @@ Run this on every piece before it goes out. Every line must pass.
 **Model**
 - [ ] No pricing, no booking, no pitch, no funnel
 - [ ] "No sales pitch, ever" or equivalent is present
-- [ ] The only CTA is the free weekly tips. No "Contact Me" button, no WhatsApp, no phone number
+- [ ] The only CTAs are the free weekly tips and the free Skool group ("Start Your 30 Day Challenge").
+      No "Contact Me" button, no WhatsApp, no phone number, no link to the paid 1-1 session
 
 **Craft**
 - [ ] TL;DR present and genuinely summarises the argument
@@ -951,6 +957,7 @@ Run this on every piece before it goes out. Every line must pass.
 
 | Date | Change |
 |---|---|
+| 3 Dec 2026 | Website, on Harry's instruction: "I will never sell you anything or pitch you on a call" removed from the About page and replaced with "No sales pitch, ever." The nav's Contact link replaced with a gold "Start Your 30 Day Challenge" button to the Skool group, and the same button added to the About page CTA. Section 4 and the Section 10 model line now allow the Skool group as a CTA. |
 | 3 Dec 2026 | On Harry's instruction. Section 3: new list of what the stuck years looked like (stressed, overwhelmed, a busy brain he could not clear, low, low confidence, self-doubt, sleep problems, feeling fat, snapping at his wife, taking it out on the kids and his wife, then meditation first and THE WORK to sort it), with rules for using it. Section 5: the Skool group audience is busy parents, website audience unchanged. Section 8: everything stays free, a paid 1-1 session exists for anyone who wants it and is never pitched, and "I will never sell you anything" is not to be written in new pieces (the website still has it, flagged, no website edits for now). The October business plan and offer stack are recorded as not adopted. Section 9: the Skool group added. No live content changed. |
 | 19 Oct 2026 | Section 9 corrected: it still said the challenge had no sign-up page, but `/30-day-challenge` has been live since 28 August, linked from nowhere. The whole challenge now also lives on the main site at `/30-day-challenge/guide`, so links to it build the main site's authority instead of Netlify's. Both pages added to the nav, footer, homepage and sitemap. The Netlify copy stays live because the challenge emails link to it. No copy in the challenge itself changed. |
 | 24 Sep 2026 | THE WORK added as Section 1B, on Harry's instruction: the belief about letting go of results while putting in the work, and the three pillars, Thoughts, Lifestyle and Meditation. Core beliefs 28 to 31 added under "On effort and results". Four congruence traps added (manifesting, think positive, everything happens for a reason, want it badly enough). Story bank updated: "not religious" now records that he talks about God, the universe or the divine interchangeably, and the surrender belief is logged with no story attached. Three checklist lines added. The mapping between THE WORK and The Catalyst Method was proposed by Claude and confirmed by Harry the same day. No live content names THE WORK yet, so nothing on the site needed editing. |

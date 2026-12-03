@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import SiteNav from '@/components/SiteNav'
+import { SKOOL_URL } from '@/lib/links'
 
 export const metadata: Metadata = {
   title: 'About Me | The Catalyst Method',
@@ -143,7 +144,7 @@ export default function AboutPage() {
             The more I do this work, the more I want to give instead of take.
           </p>
           <p style={{ fontSize: '1.05rem', color: 'rgba(255,255,255,0.85)', lineHeight: 1.85, marginBottom: 20, fontFamily: "'Open Sans', sans-serif" }}>
-            That&apos;s why this site is here. I want to help as many people as I can, for free. I will never sell you anything or pitch you on a call. This is part of my own journey, and helping you is part of how I help myself.
+            That&apos;s why this site is here. I want to help as many people as I can, for free. No sales pitch, ever. This is part of my own journey, and helping you is part of how I help myself.
           </p>
           <p style={{ fontSize: '1.05rem', color: 'rgba(255,255,255,0.85)', lineHeight: 1.85, fontFamily: "'Open Sans', sans-serif" }}>
             If you find any of this useful, please share it with someone else who might need it. That&apos;s the only way it reaches more people. No ad budget, just word of mouth.
@@ -245,6 +246,10 @@ export default function AboutPage() {
               <svg viewBox="0 0 18 30" aria-hidden="true"><path d={BOLT} /></svg>
               Get the Free Email Series
             </Link>
+            <a href={SKOOL_URL} className="cta-btn" style={{ padding: '16px 32px' }} target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 18 30" aria-hidden="true"><path d={BOLT} /></svg>
+              Start Your 30 Day Challenge
+            </a>
           </div>
         </div>
       </section>

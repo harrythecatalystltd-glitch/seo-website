@@ -1,6 +1,7 @@
 'use client'
 import { useState, useEffect, useRef } from 'react'
 import Link from 'next/link'
+import { SKOOL_URL } from '@/lib/links'
 
 const BoltIcon = () => (
   <svg viewBox="0 0 18 30"><path d="M13 0L3 16h6L4 30 16 13h-6z" /></svg>
@@ -51,10 +52,16 @@ export default function SiteNav() {
           <BoltIcon />
           Blog
         </Link>
-        <Link href="/contact" className="nav-link" onClick={() => setOpen(false)}>
+        <a
+          href={SKOOL_URL}
+          className="nav-link nav-cta"
+          target="_blank"
+          rel="noopener noreferrer"
+          onClick={() => setOpen(false)}
+        >
           <BoltIcon />
-          Contact
-        </Link>
+          Start Your 30 Day Challenge
+        </a>
       </div>
     </nav>
   )
