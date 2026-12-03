@@ -447,6 +447,27 @@ are exactly what a busy parent recognises.
   for anything medical.
 - What got him out is **meditation first, then THE WORK**. Not willpower, not a programme, not discipline.
 
+### What changed (added 3 December 2026)
+
+Harry's own words, given 3 December 2026, on where he is now. This is the "after" for the stuck years
+above, and the strongest tangible outcome the Skool copy has.
+
+- What got it sorted was **meditation, letting go, and doing positive daily habits** (THE WORK).
+- He now feels **much happier and calmer**.
+- He is **present with the kids**.
+- He **often feels joy at the small things**.
+- His outlook has **shifted massively towards feeling grateful and content**.
+- **Rather than chasing external things, he now looks internally.**
+- His framing of what he offers: helping people **unlock the happiness inside them, not chase an external
+  recipe** for it. This matches belief 11: you do not need to find anything, it is stopped being blocked.
+
+**Rules for using these**
+
+- These are his results, about him. **Never promise them to the reader** (Section 7). "I am calmer now" is
+  fine. "You will be calmer" is not.
+- He is still doing the work. Write it as where he is now, not as a finished cure.
+- "Help you unlock" is fine as what he is trying to do. Never "I will make you happy".
+
 ### The why
 
 - **His two kids are his why.** They are the reason he does everything.
@@ -711,6 +732,12 @@ These appear in some form on every substantial page. Never drop them to make cop
 - Qualifications are BSc Sports Therapy and MEd, and **neither is a coaching or counselling
   qualification**.
 
+**The Skool About page exception** (Harry, 3 December 2026). Harry does not want the "if you need proper
+support, please get it, alongside this" line on the Skool About page. There, "I am not a trained life
+coach or counsellor" stays, and the professional support line lives in the group's rules instead (rule 3:
+GP, NHS 111, Samaritans 116 123). The rules must keep that line while the About page leaves it out. Every
+other page keeps both.
+
 **Never do:**
 - Never diagnose. Never use clinical language as if it were assessment.
 - Never claim to cure, heal, or treat anything.
@@ -967,6 +994,7 @@ Run this on every piece before it goes out. Every line must pass.
 |---|---|
 | 3 Dec 2026 | Website, on Harry's instruction: "I will never sell you anything or pitch you on a call" removed from the About page and replaced with "No sales pitch, ever." The nav's Contact link replaced with a gold "Start Your 30 Day Challenge" button to the Skool group, and the same button added to the About page CTA. Section 4 and the Section 10 model line now allow the Skool group as a CTA. Same day, also on his instruction: a dominant top-right Skool button on big screens, a sticky Skool bar on mobile, and the menu and footer's old "30 Day Challenge" and Contact links replaced by the Skool link. Then the homepage's challenge link, under the email sign-up, pointed at the Skool group, its line now "Twenty minutes a day, free, in my Skool group with other parents doing it too." |
 | 3 Dec 2026 | On Harry's instruction. Section 3: new list of what the stuck years looked like (stressed, overwhelmed, a busy brain he could not clear, low, low confidence, self-doubt, sleep problems, feeling fat, snapping at his wife, taking it out on the kids and his wife, then meditation first and THE WORK to sort it), with rules for using it. Section 5: the Skool group audience is busy parents, website audience unchanged. Section 8: everything stays free, a paid 1-1 session exists for anyone who wants it and is never pitched, and "I will never sell you anything" is not to be written in new pieces (the website still has it, flagged, no website edits for now). The October business plan and offer stack are recorded as not adopted. Section 9: the Skool group added. No live content changed. |
+| 3 Dec 2026 | On Harry's instruction. Section 3: new "What changed" list, his own after for the stuck years (much happier and calmer, present with the kids, joy at small things, grateful and content, looking inward instead of chasing external things), and that meditation, letting go and positive daily habits got it sorted. Section 7: the Skool About page drops the "get proper support alongside this" line, which lives in the group rules instead. Every other page keeps it. |
 | 19 Oct 2026 | Section 9 corrected: it still said the challenge had no sign-up page, but `/30-day-challenge` has been live since 28 August, linked from nowhere. The whole challenge now also lives on the main site at `/30-day-challenge/guide`, so links to it build the main site's authority instead of Netlify's. Both pages added to the nav, footer, homepage and sitemap. The Netlify copy stays live because the challenge emails link to it. No copy in the challenge itself changed. |
 | 24 Sep 2026 | THE WORK added as Section 1B, on Harry's instruction: the belief about letting go of results while putting in the work, and the three pillars, Thoughts, Lifestyle and Meditation. Core beliefs 28 to 31 added under "On effort and results". Four congruence traps added (manifesting, think positive, everything happens for a reason, want it badly enough). Story bank updated: "not religious" now records that he talks about God, the universe or the divine interchangeably, and the surrender belief is logged with no story attached. Three checklist lines added. The mapping between THE WORK and The Catalyst Method was proposed by Claude and confirmed by Harry the same day. No live content names THE WORK yet, so nothing on the site needed editing. |
 | 27 Aug 2026 | Mental state checklist changed from six lines to eight, on Harry's instruction. Added "Be kind" and "You do not own negative thoughts. It is a choice to believe them." A third addition, "Be honest", was cut as a duplicate of line 6. The live `mental-state-checklist` post was updated in the same pass, since it stated six lines in five places. The post now also says it was six for a long time and the last two went on recently, which matches his own advice to review it every few months. |
