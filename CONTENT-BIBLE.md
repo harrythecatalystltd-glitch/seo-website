@@ -2,7 +2,7 @@
 
 **Owner:** Harry · thecatalystmethod.co.uk
 **Status:** Canonical. This document wins over any other brief, skill, or draft.
-**Last updated:** 24 September 2026
+**Last updated:** 3 December 2026
 
 ---
 
@@ -419,6 +419,34 @@ check any new timeline claim against them first.
 10. **Now:** works in **sales**, and loves it, because he gets to directly help people through
    honest conversations. It surprised him. He would not have predicted it.
 
+### What the stuck years actually looked like (added 3 December 2026)
+
+Harry's own list, given 3 December 2026. These are the symptoms of the six stuck years (item 5), the
+chaos period of two kids under school age. They are the core of the Skool group's story, because they
+are exactly what a busy parent recognises.
+
+- **Stressed and overwhelmed.**
+- **A busy brain he did not know how to clear.**
+- **Feeling low**, and **low confidence**.
+- **Doubting himself.**
+- **Problems with sleep.**
+- **Feeling fat.**
+- **Snapping at his wife**, and **taking it out on the kids and his wife.**
+- Then he had to **take action to get it sorted**. The main thing was **meditation**. Alongside it,
+  **THE WORK** (Section 1B).
+
+**Rules for using these**
+
+- They sit inside the six stuck years and the chaos period. Do not date them more precisely.
+- **Snapping at his wife and the kids** is his to admit, about himself. Never describe the wife's or the
+  kids' reactions, words or feelings, and never invent a specific incident. "I snapped at my wife and took
+  it out on the kids" is the whole of the fact.
+- **Feeling fat** is his own word about his own body. Use it only about him. Never use it about the reader,
+  never promise weight loss, and never give diet advice (Section 1B guardrails, Section 7).
+- **Sleep** is a symptom he had, not something he treats. No sleep advice beyond what helps him, and a GP
+  for anything medical.
+- What got him out is **meditation first, then THE WORK**. Not willpower, not a programme, not discipline.
+
 ### The why
 
 - **His two kids are his why.** They are the reason he does everything.
@@ -624,6 +652,16 @@ Google searchers, not therapy seekers.
 3. **You feel stuck, not lost.** His read: stuck happens when you stop doing the daily work of
    letting go, so the negative quietly piles up until it is running the show.
 
+**The Skool group audience: busy parents** (confirmed by Harry, 3 December 2026). The Skool group
+(Section 9) is focused on busy parents, mums and dads, because that is Harry's own story: the six stuck
+years were the parent years. Same method, same beliefs, same voice, aimed at the parent who is stressed,
+overwhelmed, not sleeping, snapping at the people they love and has put themselves last. The website
+audience above is unchanged. The two overlap: a busy parent is usually also the overthinker who feels
+stuck rather than lost.
+
+Show mums and dads. Harry's story is a dad's, and most parents in this space are mums. Never write the
+group as dads only.
+
 **What they are NOT:** they are not broken, not lazy, not lacking willpower, and not missing a
 piece of themselves that has to be found. Never write to them as if they are.
 
@@ -709,12 +747,29 @@ something he is trying to sell later.
 
 **Always keep:**
 - "No sales pitch, ever."
-- "I will never sell you anything or pitch you on a call."
+- "I will never pitch you on a call." (Was "I will never sell you anything or pitch you on a call"
+  until 3 December 2026. See the paid 1-1 session note below.)
 - "One email a week, nothing more." No daily nudges.
 - "Unsubscribe anytime, no hard feelings."
 - Reply time: within one business day, usually sooner. Harry replies himself.
 - The share ask: if this helped, share it with someone who needs it. No ad budget, just word of
   mouth.
+
+**The optional paid 1-1 session** (Harry, 3 December 2026). Everything stays free, including the Skool
+group. A paid 1-1 session exists for anyone who wants one. Harry's position: this is not a business yet,
+and it is in line with his free promise. To keep it that way:
+
+- **Never pitch it.** No "book a call" in posts, no invites timed to challenge days, no upsell at day 30,
+  no clarity calls, no funnel. It is there if someone asks.
+- "No sales pitch, ever" stays true and stays in the copy.
+- **Do not write "I will never sell you anything"** in any new piece, because a paid session exists. That
+  exact line is still on the website, in the About page (`app/about/page.tsx`), and the blog index says
+  "not to sell you anything" (`app/blog/page.tsx`). Flagged for the next website edit; Harry has
+  asked for no website changes for now.
+- The price and the format of the session are not set in this document yet. Do not state them.
+
+The business plan and offer stack (both 26 October 2026: a £50 a month Circle, a 12-week 1-1 programme,
+founding prices, clarity calls) are **not adopted**. If they ever are, this section is rewritten first.
 
 **If the model ever changes** and something is sold, this section has to be rewritten first, and
 the About page and FAQ have to change with it. Do not quietly soften the "never sell" language in
@@ -832,6 +887,16 @@ What a future piece of content must not contradict:
   whole aim of this is conversations rather than completions. Do not strip them back to a single
   CTA at the end, and do not turn any of them into a pitch.
 
+**The Skool group.** https://www.skool.com/the-catalyst-method-6847, created 3 December 2026. Free.
+Harry's main way of helping people from that date. Audience: busy parents (Section 5). Same Catalyst
+Method, same THE WORK, same 30 Day Challenge, nothing renamed. Reviewed and written for with the project
+skill `.claude/skills/skool-group-review`. Reviews are saved in `skool/reviews/`.
+
+The offer stack's versions of things are **not** used in the group: not "The 30-Day Calm Reset" (it is
+The Catalyst Method 30 Day Challenge), not ten minutes a day (it is twenty, and five counts), not a
+renamed "the Work" with different pillars (THE WORK is Thoughts, Lifestyle, Meditation, Section 1B), and
+no streaks.
+
 **Housekeeping:** manual blog posts carry their real publish date. The old rule that every blog
 date had to predate 2 March 2026 was lifted on 14 July 2026, and posts since then have used the
 day they went out. It still applies to SeoBot-published articles, which is what
@@ -886,6 +951,7 @@ Run this on every piece before it goes out. Every line must pass.
 
 | Date | Change |
 |---|---|
+| 3 Dec 2026 | On Harry's instruction. Section 3: new list of what the stuck years looked like (stressed, overwhelmed, a busy brain he could not clear, low, low confidence, self-doubt, sleep problems, feeling fat, snapping at his wife, taking it out on the kids and his wife, then meditation first and THE WORK to sort it), with rules for using it. Section 5: the Skool group audience is busy parents, website audience unchanged. Section 8: everything stays free, a paid 1-1 session exists for anyone who wants it and is never pitched, and "I will never sell you anything" is not to be written in new pieces (the website still has it, flagged, no website edits for now). The October business plan and offer stack are recorded as not adopted. Section 9: the Skool group added. No live content changed. |
 | 19 Oct 2026 | Section 9 corrected: it still said the challenge had no sign-up page, but `/30-day-challenge` has been live since 28 August, linked from nowhere. The whole challenge now also lives on the main site at `/30-day-challenge/guide`, so links to it build the main site's authority instead of Netlify's. Both pages added to the nav, footer, homepage and sitemap. The Netlify copy stays live because the challenge emails link to it. No copy in the challenge itself changed. |
 | 24 Sep 2026 | THE WORK added as Section 1B, on Harry's instruction: the belief about letting go of results while putting in the work, and the three pillars, Thoughts, Lifestyle and Meditation. Core beliefs 28 to 31 added under "On effort and results". Four congruence traps added (manifesting, think positive, everything happens for a reason, want it badly enough). Story bank updated: "not religious" now records that he talks about God, the universe or the divine interchangeably, and the surrender belief is logged with no story attached. Three checklist lines added. The mapping between THE WORK and The Catalyst Method was proposed by Claude and confirmed by Harry the same day. No live content names THE WORK yet, so nothing on the site needed editing. |
 | 27 Aug 2026 | Mental state checklist changed from six lines to eight, on Harry's instruction. Added "Be kind" and "You do not own negative thoughts. It is a choice to believe them." A third addition, "Be honest", was cut as a duplicate of line 6. The live `mental-state-checklist` post was updated in the same pass, since it stated six lines in five places. The post now also says it was six for a long time and the last two went on recently, which matches his own advice to review it every few months. |
