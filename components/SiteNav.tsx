@@ -27,6 +27,10 @@ export default function SiteNav() {
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img src="/mainlogo-transparent.png" alt="The Catalyst Method" />
       </Link>
+      <a href={SKOOL_URL} className="nav-skool-btn" target="_blank" rel="noopener noreferrer">
+        <BoltIcon />
+        Start Your 30 Day Challenge
+      </a>
       <button
         className={`nav-toggle${open ? ' open' : ''}`}
         onClick={() => setOpen(o => !o)}
@@ -39,10 +43,6 @@ export default function SiteNav() {
         <Link href="/self-belief-email-series" className="nav-link" onClick={() => setOpen(false)}>
           <BoltIcon />
           Free Email Series
-        </Link>
-        <Link href="/30-day-challenge" className="nav-link" onClick={() => setOpen(false)}>
-          <BoltIcon />
-          30 Day Challenge
         </Link>
         <Link href="/about" className="nav-link" onClick={() => setOpen(false)}>
           <BoltIcon />
@@ -63,6 +63,10 @@ export default function SiteNav() {
           Start Your 30 Day Challenge
         </a>
       </div>
+      <a href={SKOOL_URL} className="sticky-skool" target="_blank" rel="noopener noreferrer">
+        <BoltIcon />
+        Start Your Free 30 Day Challenge
+      </a>
     </nav>
   )
 }
