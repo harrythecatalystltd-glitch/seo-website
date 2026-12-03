@@ -3,6 +3,7 @@ import Link from 'next/link'
 import SiteNav from '@/components/SiteNav'
 import MailerLiteForm from '@/components/MailerLiteForm'
 import BioBlock from '@/components/BioBlock'
+import { SKOOL_URL } from '@/lib/links'
 import { getRelevantArticles } from '@/lib/get-relevant-articles'
 
 export const metadata: Metadata = {
@@ -121,10 +122,10 @@ export default async function HomePage() {
             </div>
             <p style={{ fontSize: '0.82rem', color: 'rgba(255,255,255,0.5)', lineHeight: 1.7, maxWidth: 460, margin: '20px auto 0' }}>
               Want more structure than one email a week? Try{' '}
-              <Link href="/30-day-challenge" style={{ color: 'var(--gold)', fontWeight: 700, textDecoration: 'none' }}>
+              <a href={SKOOL_URL} target="_blank" rel="noopener noreferrer" style={{ color: 'var(--gold)', fontWeight: 700, textDecoration: 'none' }}>
                 The Catalyst Method 30 Day Challenge
-              </Link>
-              . About 25 minutes a day, free, and you can read the whole thing before you start.
+              </a>
+              . Twenty minutes a day, free, in my Skool group with other parents doing it too.
             </p>
             <div style={{ marginTop: 28 }}>
               <div style={{ display: 'flex', justifyContent: 'center', gap: 3, marginBottom: 8 }}>
