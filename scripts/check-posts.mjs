@@ -207,8 +207,7 @@ function checkPost(post, routes, allSlugs) {
   if (!/Written by Harry/i.test(html)) fails.push('Not signed off as Harry.')
 
   // --- Boundaries ---
-  const disclaimer = /not a trained life coach/i.test(html) || /href="\/about"/.test(html)
-  if (!disclaimer) fails.push('No "not a trained life coach or counsellor" line and no link to /about.')
+  // The "not a trained life coach" line was dropped on 4 December 2026 (CONTENT-BIBLE.md, Section 7).
 
   const claimScan = (patterns, allow, label) => {
     for (const re of patterns) {

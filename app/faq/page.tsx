@@ -28,10 +28,6 @@ const CATEGORIES = [
         a: 'A free confidence and self-belief coaching site. I write weekly tips, blog guides, and reply directly to anyone who reaches out, all built from my own experience working through several genuinely stuck years, not a business selling a programme.',
       },
       {
-        q: 'Are you a trained life coach or therapist?',
-        a: 'No. I am not a trained life coach or counsellor. I can only help you through the lens of what has actually helped me, from my own journey. If you need trained professional support, please seek that out too, alongside this rather than instead of it.',
-      },
-      {
         q: 'Why is everything free?',
         a: 'The more I do this work myself, the more I want to give instead of take. Helping other people with what helped me is part of my own journey, not a lead magnet for something I am trying to sell you later. You can read the full story on my about page.',
       },

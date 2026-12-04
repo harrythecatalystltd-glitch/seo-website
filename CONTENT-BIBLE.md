@@ -316,6 +316,12 @@ and must contradict none of them.
 19. Doing comes first. Belief follows after.
 20. Twenty minutes a day, done because it means something to you, beats any overhaul.
 21. On the days it feels too big, shrink it. Never skip it. A five-minute walk still counts.
+
+    *How to say it (Harry, 3 December 2026):* never lead with "five still counts" or put it in a
+    headline, tag, card or list of what you get. On its own it sounds like the challenge needs no
+    real effort, and that is not true. The bar is twenty minutes, every day. The five-minute version
+    is only for a genuinely hard day, and it only goes in copy with that context around it, in the
+    body of a post or a day's lesson.
 22. It is like going to the gym. The value is in the routine, not in any single session.
 23. Stuck is not the same as lost. Stuck is what happens when you stop letting go daily and the
     unreleased quietly piles up until it runs the show.
@@ -515,7 +521,8 @@ easy to ignore.
   people found him **more** interesting, not less. Side effect: he makes decisions much faster now.
 - **Qualifications:** BSc Sports Therapy, MEd (Masters in Education). **Neither is a coaching or
   counselling qualification.** He does not practise as either.
-- **Not a trained life coach or counsellor.** States this on every page.
+- **No "not a trained life coach or counsellor" line** (Harry, 4 December 2026). Everyone knows he
+  is not one, so it no longer goes on any page. Never add it to a new piece.
 - **Not religious.** Found the books useful anyway. He does talk about God, the universe or the
   divine, and uses the words interchangeably. That is not a faith, and never write him as
   belonging to one (see Section 1B).
@@ -639,8 +646,7 @@ Every long-form post follows this shape:
    No "Contact Me" buttons and no WhatsApp or phone number anywhere (removed 20 October 2026)
 6. Internal links to at least three other posts, worked into the sentence, never a bare list
 7. **Common questions about X**, a genuine FAQ with honest answers, including the awkward ones
-8. Sign-off: "Written by Harry. Not a trained life coach or counsellor, just sharing what has
-   helped me on my own journey."
+8. Sign-off: "Written by Harry. Just sharing what has helped me on my own journey."
 
 ### Signature phrases (his, use them)
 
@@ -725,16 +731,16 @@ draft against this list.
 These appear in some form on every substantial page. Never drop them to make copy flow better.
 
 **Always state:**
-- Harry is **not a trained life coach or counsellor**. He can only help through the lens of what
-  has actually helped him.
+- What Harry shares is what has actually helped him. He speaks from his own experience, not as an
+  expert. (The "not a trained life coach or counsellor" line was dropped on 4 December 2026, on
+  Harry's instruction. Do not write it.)
 - If someone needs trained professional support, they should seek it out, **alongside this rather
   than instead of it**.
-- Qualifications are BSc Sports Therapy and MEd, and **neither is a coaching or counselling
-  qualification**.
+- If his qualifications come up, they are BSc Sports Therapy and MEd, and **neither is a coaching or
+  counselling qualification**. Never imply otherwise.
 
 **The Skool About page exception** (Harry, 3 December 2026). Harry does not want the "if you need proper
-support, please get it, alongside this" line on the Skool About page. There, "I am not a trained life
-coach or counsellor" stays, and the professional support line lives in the group's rules instead (rule 3:
+support, please get it, alongside this" line on the Skool About page. There, the professional support line lives in the group's rules instead (rule 3:
 GP, NHS 111, Samaritans 116 123). The rules must keep that line while the About page leaves it out. Every
 other page keeps both.
 
@@ -795,6 +801,18 @@ and it is in line with his free promise. To keep it that way:
   index still says "not to sell you anything" (`app/blog/page.tsx`), which is loose rather than false. Flagged for the next website edit; Harry has
   asked for no website changes for now.
 - The price and the format of the session are not set in this document yet. Do not state them.
+
+**The paid 12-week group course** (Harry, 4 December 2026). A paid course in the Skool group's Classroom:
+twelve weeks, a lesson each week plus a live group call with Harry every week. Name: **The Catalyst 12**.
+It follows the same rule as the 1-1 session:
+
+- **Listed, never pitched.** It sits in the Classroom for anyone who wants it. No posts pushing it, no
+  invites timed to challenge days, no upsell at day 30, no countdowns, waitlists or scarcity, no funnel.
+- **No price in any copy.** Skool shows the price on the locked course itself.
+- Its own Classroom description may say what it is (twelve weeks, weekly lesson, weekly live group call).
+  That is the one place paid-course language is allowed. Nothing else points at it.
+- "No sales pitch, ever" stays true and stays in the copy. Everything else in the group stays free.
+- It never promises an outcome.
 
 The business plan and offer stack (both 26 October 2026: a £50 a month Circle, a 12-week 1-1 programme,
 founding prices, clarity calls) are **not adopted**. If they ever are, this section is rewritten first.
@@ -889,7 +907,28 @@ as plain text.
 The name is exactly **The Catalyst Method 30 Day Challenge**. No colon, no dash, no punctuation
 between the two halves. Anywhere it appears, it appears like that.
 
-What a future piece of content must not contradict:
+**The Skool version has its own shape (Harry, 4 December 2026).** Busy parents are not ready to go deep
+on day 1. They need to act first, and the action is what makes them want to look deeper. So the Skool
+Classroom runs a more hands-on version, and every block has a video, a guide PDF and a post template for
+the challenge chat:
+
+- Day 1 set your 30 day goal: something you can feel, entirely in your control (not snapping at the
+  kids at bedtime, not "no arguments", which needs someone else).
+- Day 2 pick your twenty minute activity. Days 3 to 10 do it daily. Day 10 share in the chat.
+- Day 11 meditation intro, ten minutes, no expected outcome (safety note here). Day 12 counting the
+  breath one to ten. Days 13 to 20 ten minutes a day plus the twenty. Day 20 share in the chat.
+- Day 21 letting go, taught as catching the snap: name it, find it in the body, let it sit. Day 22 on,
+  twenty minutes of meditation a day, one sit or morning and night, letting go inside it.
+- Day 25 habits: look at what drains you, pick three from a list. Phone off at 9pm and tidying the
+  house are top of the list, steered, never forced.
+- Days 26 to 30 meditation, the twenty, and the three habits. Day 30 review the goal, share, and the
+  free next steps (going deeper with meditation, THE WORK, Guided Meditation). Never The Catalyst 12.
+
+Chat posts are "share what you did and noticed", never proof, counts or ticks, and anyone who missed
+days is told to post anyway. The shrink rule, the missed day rule and "no pitch at the end" all still
+apply. The website guide and the emails keep the shape below until Harry says otherwise.
+
+What a future piece of content must not contradict (website and email version):
 
 - **The shape.** Day 0 long term goal. Day 1 the 30 day goal, visualise it, let go of the wanting,
   set the intention. Day 2 mental state checklist. Day 3 pick the twenty minute activity. Day 4
@@ -900,7 +939,8 @@ What a future piece of content must not contradict:
   Day 30 the promise.
 - **Two goals, kept separate.** A high long term goal built around who you want to become, and a
   small 30 day goal that is entirely in the person's control.
-- **The shrink rule.** Five minutes still counts. Twenty minutes is the target, not the threshold.
+- **The shrink rule.** Twenty minutes every day is the bar. On a genuinely hard day, five minutes
+  rather than nothing, then back to twenty (belief 21, "How to say it").
 - **The missed day rule.** Miss a day, carry on at the next one. **Never restart at day 1.** If a
   piece of content ever tells someone to start over after a slip, it contradicts the challenge and
   belief 18. This rule is an extrapolation from beliefs 17 and 18 rather than something Harry has
@@ -933,7 +973,7 @@ footer no longer has Contact. The URL lives in one place, `lib/links.ts`. The `/
 `/30-day-challenge` any more.
 
 The offer stack's versions of things are **not** used in the group: not "The 30-Day Calm Reset" (it is
-The Catalyst Method 30 Day Challenge), not ten minutes a day (it is twenty, and five counts), not a
+The Catalyst Method 30 Day Challenge), not ten minutes a day (it is twenty, with five only on a genuinely hard day), not a
 renamed "the Work" with different pillars (THE WORK is Thoughts, Lifestyle, Meditation, Section 1B), and
 no streaks.
 
@@ -969,7 +1009,6 @@ Run this on every piece before it goes out. Every line must pass.
 - [ ] Promises nothing about outcomes or timelines
 
 **Boundaries**
-- [ ] "Not a trained life coach or counsellor" appears, or the piece links somewhere it does
 - [ ] Professional support framed as alongside, never instead of
 - [ ] No diagnosis, no cure language, no consciousness numbers, no muscle testing
 - [ ] If meditation is taught at length, the safety note and stop signals are included
@@ -992,9 +1031,14 @@ Run this on every piece before it goes out. Every line must pass.
 
 | Date | Change |
 |---|---|
+| 4 Dec 2026 | On Harry's instruction: the "not a trained life coach or counsellor" line is dropped everywhere ("everyone knows that"). Sections 3, 4, 7, 8 and the Section 10 checklist changed, the blog sign-off shortened, and the check in `scripts/check-posts.mjs` and the skool-group-review skill removed. The professional support line, the meditation safety note and "never promise an outcome" all stay. Removed from the Skool copy and the day 1 guide. The live website still has it until it is edited. |
+| 4 Dec 2026 | On Harry's instruction. Section 9: the Skool Classroom gets its own hands-on shape of the 30 Day Challenge (act first, meditation from day 11, letting go on day 21, habits on day 25). His choices: day 30 points only to free next steps, never The Catalyst 12; chat check-ins are "share, not prove"; phone off at 9pm and tidying are top of the habit list, not mandatory. The website and email version keeps the old shape. |
+| 4 Dec 2026 | On Harry's instruction. `30-DAY-CHALLENGE-COPY.md` made ready for the Skool Classroom: the five-minute lines rewritten to belief 21 (twenty every day, five only on a genuinely hard day, and "five every day counts as finishing" removed), the five "Email or WhatsApp" boxes now DM in Skool, the time line says it grows from day 17, days 27 to 30 repeat the day 17 stop signals, and day 31 points at THE WORK and Guided Meditation. Section 9's shrink rule line changed to match. The website guide, FAQ and emails still carry the old wording. |
+| 4 Dec 2026 | On Harry's instruction. Section 8: a paid 12-week group course, The Catalyst 12, added to the Skool Classroom. Weekly lesson plus a weekly live group call. Listed, never pitched, no price in copy, same rules as the 1-1 session. Its own Classroom description is the only place paid-course language is allowed. |
 | 3 Dec 2026 | Website, on Harry's instruction: "I will never sell you anything or pitch you on a call" removed from the About page and replaced with "No sales pitch, ever." The nav's Contact link replaced with a gold "Start Your 30 Day Challenge" button to the Skool group, and the same button added to the About page CTA. Section 4 and the Section 10 model line now allow the Skool group as a CTA. Same day, also on his instruction: a dominant top-right Skool button on big screens, a sticky Skool bar on mobile, and the menu and footer's old "30 Day Challenge" and Contact links replaced by the Skool link. Then the homepage's challenge link, under the email sign-up, pointed at the Skool group, its line now "Twenty minutes a day, free, in my Skool group with other parents doing it too." |
 | 3 Dec 2026 | On Harry's instruction. Section 3: new list of what the stuck years looked like (stressed, overwhelmed, a busy brain he could not clear, low, low confidence, self-doubt, sleep problems, feeling fat, snapping at his wife, taking it out on the kids and his wife, then meditation first and THE WORK to sort it), with rules for using it. Section 5: the Skool group audience is busy parents, website audience unchanged. Section 8: everything stays free, a paid 1-1 session exists for anyone who wants it and is never pitched, and "I will never sell you anything" is not to be written in new pieces (the website still has it, flagged, no website edits for now). The October business plan and offer stack are recorded as not adopted. Section 9: the Skool group added. No live content changed. |
 | 3 Dec 2026 | On Harry's instruction. Section 3: new "What changed" list, his own after for the stuck years (much happier and calmer, present with the kids, joy at small things, grateful and content, looking inward instead of chasing external things), and that meditation, letting go and positive daily habits got it sorted. Section 7: the Skool About page drops the "get proper support alongside this" line, which lives in the group rules instead. Every other page keeps it. |
+| 3 Dec 2026 | On Harry's instruction. Belief 21: never lead with "five still counts" in a headline, tag, card or list, because on its own it sounds like no effort is needed. The bar is twenty minutes every day, and five minutes is only for a genuinely hard day, with that context around it. Section 9 wording changed to match. |
 | 19 Oct 2026 | Section 9 corrected: it still said the challenge had no sign-up page, but `/30-day-challenge` has been live since 28 August, linked from nowhere. The whole challenge now also lives on the main site at `/30-day-challenge/guide`, so links to it build the main site's authority instead of Netlify's. Both pages added to the nav, footer, homepage and sitemap. The Netlify copy stays live because the challenge emails link to it. No copy in the challenge itself changed. |
 | 24 Sep 2026 | THE WORK added as Section 1B, on Harry's instruction: the belief about letting go of results while putting in the work, and the three pillars, Thoughts, Lifestyle and Meditation. Core beliefs 28 to 31 added under "On effort and results". Four congruence traps added (manifesting, think positive, everything happens for a reason, want it badly enough). Story bank updated: "not religious" now records that he talks about God, the universe or the divine interchangeably, and the surrender belief is logged with no story attached. Three checklist lines added. The mapping between THE WORK and The Catalyst Method was proposed by Claude and confirmed by Harry the same day. No live content names THE WORK yet, so nothing on the site needed editing. |
 | 27 Aug 2026 | Mental state checklist changed from six lines to eight, on Harry's instruction. Added "Be kind" and "You do not own negative thoughts. It is a choice to believe them." A third addition, "Be honest", was cut as a duplicate of line 6. The live `mental-state-checklist` post was updated in the same pass, since it stated six lines in five places. The post now also says it was six for a long time and the last two went on recently, which matches his own advice to review it every few months. |

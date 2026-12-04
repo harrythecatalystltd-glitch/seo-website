@@ -226,7 +226,7 @@ export default async function HomePage() {
 
         {/* ── ABOUT ME ── */}
         <div style={{ padding: '76px 0 0' }}>
-          <BioBlock reason="I'm not a trained life coach. A few years ago I got stuck, low mood, going through the motions, and went back to the inner work that had changed me once before. This site is what came out of it. Free, always, because giving this away is part of my own journey too." />
+          <BioBlock reason="A few years ago I got stuck, low mood, going through the motions, and went back to the inner work that had changed me once before. This site is what came out of it. Free, always, because giving this away is part of my own journey too." />
         </div>
 
         {/* ── HOW I CAN HELP ── */}

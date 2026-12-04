@@ -162,7 +162,7 @@ export default function AboutPage() {
           padding: '32px 36px',
         }}>
           <p style={{ fontSize: '0.98rem', color: 'rgba(255,255,255,0.68)', lineHeight: 1.8, fontFamily: "'Open Sans', sans-serif", marginBottom: 16 }}>
-            One honest thing before you read anything else here: I am not a trained life coach or counsellor. I can only help you through the lens of what has actually helped me, from my own journey. If that is useful to you, use it. If you need trained professional support, please seek that out too.
+            One honest thing before you read anything else here: I can only help you through the lens of what has actually helped me, from my own journey. If that is useful to you, use it. If you need trained professional support, please seek that out too.
           </p>
           <p style={{ fontSize: '0.9rem', color: 'rgba(255,255,255,0.5)', lineHeight: 1.8, fontFamily: "'Open Sans', sans-serif" }}>
             For context: I hold a BSc in Sports Therapy and an MEd (Masters in Education). Neither is a coaching or counselling qualification, and I don&apos;t practise as either here. Everything on this site comes from my own personal experience, not clinical training.

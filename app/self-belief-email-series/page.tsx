@@ -311,7 +311,7 @@ export default function SelfBeliefEmailSeriesPage() {
                 Who&apos;s Writing These
               </div>
               <p style={{ fontSize: '0.95rem', color: 'rgba(255,255,255,0.72)', lineHeight: 1.82, marginBottom: 14 }}>
-                I&apos;m Harry. I&apos;m not a trained life coach. A few years ago I got stuck, low mood,
+                I&apos;m Harry. A few years ago I got stuck, low mood,
                 going through the motions, and went back to the inner work that had changed me once
                 before. This series is what came out of it. Free, always, because giving it away is
                 part of my own journey too.

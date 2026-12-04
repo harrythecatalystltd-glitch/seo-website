@@ -65,10 +65,6 @@ const FAQS = [
     q: 'Do I need to be good at meditation?',
     a: 'No, and most people think they are doing it wrong when they start. It took me weeks before it felt natural and I still do not always manage it. Sitting still can also bring difficult things up, so the challenge includes the honest safety notes and the points where you should stop and get support.',
   },
-  {
-    q: 'Are you a coach or a therapist?',
-    a: 'Neither. I am not a trained life coach or counsellor, and I say so on every page. My qualifications are BSc Sports Therapy and MEd, and neither is a coaching or counselling qualification. If you need professional support, please get it, alongside this rather than instead of it.',
-  },
 ]
 
 const PROBLEMS = [
@@ -446,8 +442,7 @@ export default function ThirtyDayChallengePage() {
                 Who&apos;s Behind It
               </div>
               <p style={{ fontSize: '0.95rem', color: 'rgba(255,255,255,0.72)', lineHeight: 1.82, marginBottom: 14 }}>
-                I&apos;m Harry. I&apos;m not a trained life coach or counsellor, and everything here is
-                what has actually helped me, which is the only lens I have. This challenge is the
+                I&apos;m Harry. Everything here is what has actually helped me, which is the only lens I have. This challenge is the
                 thing I do myself, written down. I still do it. If you need proper professional
                 support, please go and get it, alongside this rather than instead of it.
               </p>

@@ -77,7 +77,7 @@ evidence for each score in one line.
 8. The 30 Day Challenge named as the starting point, with its time frame
 9. How to start, numbered, three steps or fewer
 10. Length 120 to 250 words, short lines, reads at age 11
-11. Disclaimer line present ("not a trained life coach or counsellor", support alongside, not instead)
+11. Professional support line in the group rules (GP, NHS 111, Samaritans 116 123). No "not a trained life coach" line anywhere (dropped 4 December 2026)
 12. Gallery: video in slot 1, 90 seconds to 3 minutes, Harry to camera; at least 3 items in total
 13. Gallery graphics: face plus 4 to 6 word promise, one highlighted word, same brand colours as the site
 
