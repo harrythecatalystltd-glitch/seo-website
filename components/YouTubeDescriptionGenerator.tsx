@@ -2,6 +2,7 @@
 import { useState, useRef } from 'react'
 import { generateDescription } from '@/lib/youtube-description'
 import type { GeneratedDescription } from '@/lib/youtube-description'
+import { SKOOL_URL } from '@/lib/links'
 
 /* ── Shared tokens ── */
 const NAVY   = '#002B45'
@@ -227,9 +228,9 @@ function Results({ result }: { result: GeneratedDescription }) {
         textAlign: 'center' as const,
       }}>
         <p style={{ margin: '0 0 14px', fontSize: '0.95rem', color: 'rgba(255,255,255,0.75)', lineHeight: 1.5 }}>
-          Want more free tools and tips like this?
+          Want more free help like this?
         </p>
-        <a href="/self-belief-email-series" style={{
+        <a href={SKOOL_URL} target="_blank" rel="noopener noreferrer" style={{
           background: GOLD,
           borderRadius: '8px',
           color: NAVY,
@@ -242,7 +243,7 @@ function Results({ result }: { result: GeneratedDescription }) {
           textDecoration: 'none',
           textTransform: 'uppercase' as const,
         }}>
-          Get the Free Email Series
+          Start Your Free 30 Day Challenge
         </a>
       </div>
     </div>

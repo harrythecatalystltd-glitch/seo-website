@@ -1,28 +1,27 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import SiteNav from '@/components/SiteNav'
-import MailerLiteForm from '@/components/MailerLiteForm'
 import BioBlock from '@/components/BioBlock'
-import { SKOOL_URL } from '@/lib/links'
+import { SKOOL_URL, YOUTUBE_URL } from '@/lib/links'
 import { getRelevantArticles } from '@/lib/get-relevant-articles'
 
 export const metadata: Metadata = {
   title: 'Confidence & Self-Belief Coaching | The Catalyst Method',
-  description: 'Confidence and self-belief coaching for people who overthink every decision. Free weekly tips, no sales pitch, plus support if you want it.',
+  description: 'Confidence and self-belief coaching for people who overthink every decision. Start with a free 30 Day Challenge. No sales pitch, ever.',
   robots: { index: true, follow: true },
   alternates: { canonical: 'https://www.thecatalystmethod.co.uk/' },
   openGraph: {
     type: 'website',
     url: 'https://www.thecatalystmethod.co.uk/',
     title: 'Confidence & Self-Belief Coaching | The Catalyst Method',
-    description: 'Confidence and self-belief coaching for people who overthink every decision. Free weekly tips, no sales pitch.',
+    description: 'Confidence and self-belief coaching for people who overthink every decision. A free 30 Day Challenge, no sales pitch.',
     images: [{ url: 'https://www.thecatalystmethod.co.uk/og', width: 1200, height: 630, alt: 'The Catalyst Method, confidence and self-belief coaching' }],
     siteName: 'The Catalyst Method',
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Confidence & Self-Belief Coaching | The Catalyst Method',
-    description: 'Confidence and self-belief coaching for people who overthink every decision. Free weekly tips, no sales pitch.',
+    description: 'Confidence and self-belief coaching for people who overthink every decision. A free 30 Day Challenge, no sales pitch.',
     images: ['https://www.thecatalystmethod.co.uk/og'],
   },
 }
@@ -41,6 +40,7 @@ const schema = {
       email: 'hey@thecatalystmethod.co.uk',
       description: 'Confidence and self-belief coaching for people who overthink every decision.',
       areaServed: { '@type': 'Country', name: 'United Kingdom' },
+      sameAs: [YOUTUBE_URL, SKOOL_URL],
     },
     {
       '@type': 'WebSite',
@@ -78,18 +78,18 @@ export default async function HomePage() {
 
           <h1>Confidence &amp; Self-Belief Coaching for People Who <em>Overthink</em> Every Decision.</h1>
           <p className="subtitle" style={{ marginBottom: 38 }}>
-            Coaching for people who second-guess every decision. Free weekly tips to start, real support when you&apos;re ready for it.
+            Coaching for people who second-guess every decision. Start with my free 30 Day Challenge, twenty minutes a day.
           </p>
 
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: 14, justifyContent: 'center' }}>
-            <a href="#weekly-tips" className="cta-btn">
+            <a href={SKOOL_URL} className="cta-btn" target="_blank" rel="noopener noreferrer">
               <svg viewBox="0 0 18 30" aria-hidden="true"><path d={BOLT} /></svg>
-              Get Free Weekly Tips
+              Start Your Free 30 Day Challenge
             </a>
           </div>
 
           <div className="input-meta" style={{ marginTop: 28 }}>
-            <span className="input-meta-item">Free weekly tips</span>
+            <span className="input-meta-item">Free 30 Day Challenge</span>
             <span className="input-meta-item">No sales pitch</span>
           </div>
         </div>
@@ -97,8 +97,8 @@ export default async function HomePage() {
 
       <div style={{ maxWidth: 820, margin: '0 auto', padding: '0 24px' }}>
 
-        {/* ── WEEKLY TIPS FORM ── */}
-        <div id="weekly-tips" style={{ padding: '76px 0 0', scrollMarginTop: 100 }}>
+        {/* ── 30 DAY CHALLENGE ── */}
+        <div id="challenge" style={{ padding: '76px 0 0', scrollMarginTop: 100 }}>
           <div style={{
             background: 'rgba(255,255,255,0.04)',
             border: '1.5px solid rgba(255,215,0,0.22)',
@@ -109,24 +109,20 @@ export default async function HomePage() {
           }}>
             <div className="brand-tag" style={{ marginBottom: 22 }}>
               <svg viewBox="0 0 18 30"><path fill="currentColor" d={BOLT} /></svg>
-              Free Weekly Tips
+              Free 30 Day Challenge
             </div>
             <h2 style={{ fontFamily: "'Montserrat',sans-serif", fontSize: 'clamp(1.5rem,3.5vw,2.3rem)', fontWeight: 900, letterSpacing: '-0.03em', lineHeight: 1.1, marginBottom: 16 }}>
-              Get Free Weekly Tips
+              Start The Catalyst Method 30 Day Challenge
             </h2>
             <p style={{ fontSize: '0.95rem', color: 'rgba(255,255,255,0.58)', lineHeight: 1.82, maxWidth: 560, margin: '0 auto 32px' }}>
-              Get a free gift when you sign up. My mental state checklist, the eight lines I read first thing, last thing and in the middle of a bad day. Then one practical email a week on confidence, self-belief, overthinking and decision-making.
+              Twenty minutes a day, every day, for thirty days. It is free, and it runs in my Skool group, with other parents doing it too. Each step comes with a short video and a guide.
             </p>
             <div style={{ display: 'flex', justifyContent: 'center' }}>
-              <MailerLiteForm />
-            </div>
-            <p style={{ fontSize: '0.82rem', color: 'rgba(255,255,255,0.5)', lineHeight: 1.7, maxWidth: 460, margin: '20px auto 0' }}>
-              Want more structure than one email a week? Try{' '}
-              <a href={SKOOL_URL} target="_blank" rel="noopener noreferrer" style={{ color: 'var(--gold)', fontWeight: 700, textDecoration: 'none' }}>
-                The Catalyst Method 30 Day Challenge
+              <a href={SKOOL_URL} className="cta-btn" target="_blank" rel="noopener noreferrer">
+                <svg viewBox="0 0 18 30" aria-hidden="true"><path d={BOLT} /></svg>
+                Start Your Free 30 Day Challenge
               </a>
-              . Twenty minutes a day, free, in my Skool group with other parents doing it too.
-            </p>
+            </div>
             <div style={{ marginTop: 28 }}>
               <div style={{ display: 'flex', justifyContent: 'center', gap: 3, marginBottom: 8 }}>
                 {[1,2,3,4,5].map(n => (
@@ -239,27 +235,27 @@ export default async function HomePage() {
             Two Ways to <em>Get Started.</em>
           </h2>
           <p style={{ fontSize: '0.95rem', color: 'rgba(255,255,255,0.58)', lineHeight: 1.82, maxWidth: 560, marginBottom: 44 }}>
-            No products to buy and no pressure. Start with free tips, and reach out directly whenever you want a second opinion or some real support.
+            No products to buy and no pressure. Start the free challenge, and message me in the group whenever you want a second opinion or some real support.
           </p>
 
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(290px, 1fr))', gap: 16 }}>
             <div style={{ background: 'rgba(255,215,0,0.06)', border: '1.5px solid rgba(255,215,0,0.32)', borderRadius: 18, padding: '34px 30px', display: 'flex', flexDirection: 'column' }}>
               <div style={{ fontFamily: "'Montserrat',sans-serif", fontSize: '0.66rem', fontWeight: 800, letterSpacing: '0.14em', textTransform: 'uppercase', color: 'var(--gold)', marginBottom: 10 }}>Free</div>
-              <div style={{ fontFamily: "'Montserrat',sans-serif", fontSize: '1.4rem', fontWeight: 900, letterSpacing: '-0.02em', marginBottom: 10 }}>Weekly Tips in Your Inbox</div>
+              <div style={{ fontFamily: "'Montserrat',sans-serif", fontSize: '1.4rem', fontWeight: 900, letterSpacing: '-0.02em', marginBottom: 10 }}>The 30 Day Challenge</div>
               <p style={{ fontSize: '0.85rem', color: 'rgba(255,255,255,0.6)', lineHeight: 1.78, marginBottom: 20 }}>
-                One practical email a week on confidence, self-belief, overthinking and decision-making. Real tools you can use the same day, not theory.
+                One small thing every day for thirty days, in my free Skool group. Practical steps you can use the same day, not theory.
               </p>
               <ul style={{ listStyle: 'none', margin: '0 0 26px', padding: 0, flex: 1 }}>
-                {['One email a week, nothing more', 'Practical, not motivational fluff', 'Unsubscribe anytime, no hard feelings'].map(f => (
+                {['Twenty minutes a day', 'A short video and guide for each step', 'Free, with no sales pitch, ever'].map(f => (
                   <li key={f} style={{ display: 'flex', gap: 10, alignItems: 'flex-start', fontSize: '0.84rem', color: 'rgba(255,255,255,0.8)', lineHeight: 1.5, padding: '7px 0' }}>
                     <svg width="11" viewBox="0 0 18 30" style={{ fill: 'var(--gold)', flexShrink: 0, marginTop: 3 }}><path d={BOLT} /></svg>
                     {f}
                   </li>
                 ))}
               </ul>
-              <a href="#weekly-tips" className="cta-btn" style={{ width: '100%', justifyContent: 'center' }}>
+              <a href={SKOOL_URL} className="cta-btn" style={{ width: '100%', justifyContent: 'center' }} target="_blank" rel="noopener noreferrer">
                 <svg viewBox="0 0 18 30" aria-hidden="true"><path d={BOLT} /></svg>
-                Get Free Weekly Tips
+                Start Your Free 30 Day Challenge
               </a>
             </div>
 
@@ -267,7 +263,7 @@ export default async function HomePage() {
               <div style={{ fontFamily: "'Montserrat',sans-serif", fontSize: '0.66rem', fontWeight: 800, letterSpacing: '0.14em', textTransform: 'uppercase', color: 'rgba(255,255,255,0.5)', marginBottom: 10 }}>Direct</div>
               <div style={{ fontFamily: "'Montserrat',sans-serif", fontSize: '1.4rem', fontWeight: 900, letterSpacing: '-0.02em', marginBottom: 10 }}>Talk It Through With Me</div>
               <p style={{ fontSize: '0.85rem', color: 'rgba(255,255,255,0.6)', lineHeight: 1.78, marginBottom: 20 }}>
-                If you want more than an email, whether that&apos;s a one-off conversation or ongoing support, just reach out. No sales script, just a real reply from me.
+                If you want to talk something through, DM me in the Skool group. No sales script, just a real reply from me.
               </p>
               <ul style={{ listStyle: 'none', margin: '0 0 26px', padding: 0, flex: 1 }}>
                 {['A real reply, not a funnel', 'We figure out what’s actually blocking you', 'No pressure, no obligation'].map(f => (
@@ -331,15 +327,15 @@ export default async function HomePage() {
                 Ready When You Are
               </div>
               <h2 style={{ fontSize: 'clamp(1.5rem,3.5vw,2.1rem)' }}>
-                Start With One Free Tip.<br />See Where It Takes You.
+                Start With Twenty Minutes.<br />See Where It Takes You.
               </h2>
               <p>
                 No product to buy, no funnel to sit through. Just free, practical help, and a real person to talk to when you want one.
               </p>
               <div style={{ display: 'flex', flexWrap: 'wrap', gap: 14, justifyContent: 'center' }}>
-                <a href="#weekly-tips" className="cta-btn">
+                <a href={SKOOL_URL} className="cta-btn" target="_blank" rel="noopener noreferrer">
                   <svg viewBox="0 0 18 30" aria-hidden="true"><path d={BOLT} /></svg>
-                  Get Free Weekly Tips
+                  Start Your Free 30 Day Challenge
                 </a>
               </div>
             </div>

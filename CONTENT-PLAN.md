@@ -39,11 +39,11 @@ for the plan to be topped up. Refill it by running fresh keyword research agains
   If a queued topic has drifted close to something already published, the run rewrites the
   angle rather than publishing a near duplicate.
 - **Every post links to its cluster pillar page**, plus at least two related blog posts and
-  one of the two standard CTAs. Minimum five internal links.
+  the standard Skool CTA. Minimum five internal links.
 - **Every post carries the personal angle.** The differentiator found in both rounds of
   keyword research is that nobody else in this niche writes from lived experience with a
   named method. A post that could have been written by any coach has missed the point.
-- **Nothing is sold.** The free weekly tips are the only CTA. No "Contact Me" buttons, no WhatsApp, no phone number.
+- **Nothing is sold.** The free Skool group is the only CTA (since 10 December 2026). No email series sign-up, no `/contact` link, no "Contact Me" buttons, no WhatsApp, no phone number.
 
 ---
 

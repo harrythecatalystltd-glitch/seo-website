@@ -2,6 +2,7 @@
 import { useState } from 'react'
 import Link from 'next/link'
 import SiteNav from '@/components/SiteNav'
+import { SKOOL_URL } from '@/lib/links'
 
 const BOLT = 'M13 0L3 16h6L4 30 16 13h-6z'
 
@@ -119,9 +120,9 @@ export default function ContactClient() {
               <h2>Message sent. I&apos;ll be in touch soon</h2>
               <p>I&apos;ve received your message and will reply within one business day.</p>
               <div style={{ display: 'flex', gap: 12, justifyContent: 'center', flexWrap: 'wrap' as const, marginTop: 28 }}>
-                <Link href="/self-belief-email-series" className="contact-back-btn contact-back-btn-gold">
-                  Get the Free Email Series
-                </Link>
+                <a href={SKOOL_URL} className="contact-back-btn contact-back-btn-gold" target="_blank" rel="noopener noreferrer">
+                  Start Your Free 30 Day Challenge
+                </a>
                 <Link href="/blog" className="contact-back-btn">
                   Read the Blog
                 </Link>
@@ -198,7 +199,7 @@ export default function ContactClient() {
         {/* Bottom CTA */}
         <div className="contact-bottom">
           <p>Not ready to reach out yet?</p>
-          <Link href="/self-belief-email-series" className="contact-plan-link">Get the free email series instead →</Link>
+          <a href={SKOOL_URL} className="contact-plan-link" target="_blank" rel="noopener noreferrer">Start the free 30 Day Challenge instead →</a>
         </div>
       </div>
     </>

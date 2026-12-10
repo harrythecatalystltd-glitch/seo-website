@@ -2,6 +2,7 @@
 
 import { useState, useRef } from 'react'
 import type { KeywordAnalysis, DifficultyScore, SerpResult, PAA, HeadlineSuggestion } from '@/lib/keyword-types'
+import { SKOOL_URL } from '@/lib/links'
 
 const BOLT = 'M13 0L3 16h6L4 30 16 13h-6z'
 
@@ -419,13 +420,13 @@ export default function KeywordAnalyser() {
           <div style={{ background: 'rgba(255,215,0,0.05)', border: '1px solid rgba(255,215,0,0.18)', borderRadius: 14, padding: '24px 28px', display: 'flex', gap: 16, alignItems: 'center', flexWrap: 'wrap', justifyContent: 'space-between' }}>
             <div>
               <p style={{ fontFamily: "'Montserrat',sans-serif", fontSize: '0.82rem', fontWeight: 800, color: '#fff', marginBottom: 4 }}>
-                Want more free tools and tips like this?
+                Want more free help like this?
               </p>
               <p style={{ fontSize: '0.8rem', color: 'rgba(255,255,255,0.5)', fontFamily: "'Open Sans',sans-serif" }}>
-                Free weekly tips on confidence, self-belief and decision-making, straight to your inbox.
+                A free 30 Day Challenge in my Skool group. Twenty minutes a day.
               </p>
             </div>
-            <a href="/self-belief-email-series" style={{
+            <a href={SKOOL_URL} target="_blank" rel="noopener noreferrer" style={{
               display: 'inline-flex', alignItems: 'center', gap: 8, flexShrink: 0,
               background: '#FFD700', color: '#002B45',
               fontFamily: "'Montserrat',sans-serif", fontWeight: 800,
@@ -433,7 +434,7 @@ export default function KeywordAnalyser() {
               padding: '12px 22px', borderRadius: 8, textDecoration: 'none',
             }}>
               <svg width="9" viewBox="0 0 18 30" fill="currentColor"><path d={BOLT} /></svg>
-              Get the Free Email Series
+              Start Your Free 30 Day Challenge
             </a>
           </div>
         </div>

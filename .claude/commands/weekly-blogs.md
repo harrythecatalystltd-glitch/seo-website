@@ -74,7 +74,7 @@ or `how-to-build-self-belief` in `lib/manual-posts.ts`, and follow it element fo
 1. TL;DR box (gold border, `rgba(255,215,0,0.06)` background)
 2. "In this article" table of contents, anchored to every H2
 3. Body, H2 every 250 to 350 words, with `id` attributes matching the contents list
-4. The email series CTA box roughly 40 percent through
+4. The Skool CTA box roughly 40 percent through ("Want more of this kind of thing?", button "Start Your Free 30 Day Challenge" to the Skool group, new tab)
 5. More body
 6. FAQ section, five or six questions, each an `h3`-weight paragraph plus answer
 7. `FAQPage` JSON-LD script matching the visible FAQ word for word
@@ -89,7 +89,7 @@ Hard requirements, all enforced by the quality gate in Phase 6:
 - At least five internal links, worked into sentences, never "click here". Include the cluster
   pillar named in the plan row, at least two related blog posts, and one standard CTA.
 - Names at least one thing that does not work, or something Harry still gets wrong.
-- No pricing, no booking, no pitch. The free weekly tips are the only CTA. No "Contact Me" buttons, no WhatsApp, no phone number.
+- No pricing, no booking, no pitch. The free Skool group is the only CTA (since 10 December 2026). No email series sign-up, no `/contact` link or "get in touch", no "Contact Me" buttons, no WhatsApp, no phone number.
 - Nothing invented. Every personal fact comes from the story bank in Section 3.
 - First person, hedged honestly. "I think", never "research proves".
 
@@ -152,7 +152,7 @@ searches that clearly belong to this post.
   never shorter than it was.
 - **FAQ:** at least five questions, visible text and `FAQPage` schema matching word for word.
   Add the structure from Phase 4 if the post is missing any of it: TL;DR, contents list anchored
-  to every H2, the email CTA, the "Written by Harry" box.
+  to every H2, the Skool CTA, the "Written by Harry" box. A refreshed post with an old email series or `/contact` link gets it changed to the Skool group.
 - Everything in Phase 4's hard requirements applies, including the story bank. A refresh is not
   a licence to add new personal detail.
 - `readingTime` updated to body words / 200.

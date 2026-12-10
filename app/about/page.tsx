@@ -1,7 +1,6 @@
 import type { Metadata } from 'next'
-import Link from 'next/link'
 import SiteNav from '@/components/SiteNav'
-import { SKOOL_URL } from '@/lib/links'
+import { SKOOL_URL, YOUTUBE_URL } from '@/lib/links'
 
 export const metadata: Metadata = {
   title: 'About Me | The Catalyst Method',
@@ -29,6 +28,7 @@ const schema = {
       name: 'Harry',
       email: 'hey@thecatalystmethod.co.uk',
       image: 'https://www.thecatalystmethod.co.uk/harry.png',
+      sameAs: [YOUTUBE_URL, SKOOL_URL],
       description: 'Shares free tips on confidence, self-belief and letting go of the thoughts that keep people stuck, drawn from his own experience with inner work rather than formal training.',
     },
     {
@@ -242,10 +242,6 @@ export default function AboutPage() {
             No product to buy, no funnel to sit through. Just free, practical help, and a real person to talk to when you want one.
           </p>
           <div style={{ display: 'flex', gap: 14, justifyContent: 'center', flexWrap: 'wrap', position: 'relative' }}>
-            <Link href="/self-belief-email-series" className="cta-btn" style={{ padding: '16px 32px' }}>
-              <svg viewBox="0 0 18 30" aria-hidden="true"><path d={BOLT} /></svg>
-              Get the Free Email Series
-            </Link>
             <a href={SKOOL_URL} className="cta-btn" style={{ padding: '16px 32px' }} target="_blank" rel="noopener noreferrer">
               <svg viewBox="0 0 18 30" aria-hidden="true"><path d={BOLT} /></svg>
               Start Your 30 Day Challenge

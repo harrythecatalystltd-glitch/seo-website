@@ -1,6 +1,6 @@
 import type { Metadata } from 'next'
-import Link from 'next/link'
 import SiteNav from '@/components/SiteNav'
+import { SKOOL_URL } from '@/lib/links'
 
 export const metadata: Metadata = {
   title: 'FAQ | Confidence & Self-Belief Coaching',
@@ -25,7 +25,7 @@ const CATEGORIES = [
     faqs: [
       {
         q: 'What is The Catalyst Method?',
-        a: 'A free confidence and self-belief coaching site. I write weekly tips, blog guides, and reply directly to anyone who reaches out, all built from my own experience working through several genuinely stuck years, not a business selling a programme.',
+        a: 'A free confidence and self-belief coaching site. I write blog guides, run a free 30 Day Challenge in my Skool group, and reply directly to anyone who messages me there, all built from my own experience working through several genuinely stuck years, not a business selling a programme.',
       },
       {
         q: 'Why is everything free?',
@@ -33,7 +33,7 @@ const CATEGORIES = [
       },
       {
         q: 'Who is this for?',
-        a: 'People who overthink every decision, doubt themselves more than they should, or feel generally stuck without one clear problem to point at. If that sounds familiar, this is for you, whether or not you ever get in touch directly.',
+        a: 'People who overthink every decision, doubt themselves more than they should, or feel generally stuck without one clear problem to point at. If that sounds familiar, this is for you, whether or not you ever message me directly.',
       },
     ],
   },
@@ -63,19 +63,19 @@ const CATEGORIES = [
     faqs: [
       {
         q: 'What is the first step?',
-        a: 'Sign up for the free weekly tips. It is the easiest way to see if what I write actually helps before you decide whether to reach out directly.',
+        a: 'Start the free 30 Day Challenge in my Skool group. Twenty minutes a day, with other people doing it too. It is the easiest way to see if what I share actually helps.',
       },
       {
-        q: 'What is actually in the weekly emails, versus the blog?',
-        a: 'The weekly emails are more personal: stories and practices from my own journey, sent straight to your inbox. The blog has longer pieces I have researched or learned, for when you want to go deeper on something specific.',
+        q: 'What is in the Skool group, versus the blog?',
+        a: 'The Skool group is where you actually do it: the 30 Day Challenge, a short video and guide for each step, and other people sharing how it went. The blog has longer pieces, for when you want to go deeper on something specific.',
       },
       {
         q: 'Can I just message you directly instead?',
-        a: 'Yes. Email works, and I reply myself. The address is on the contact page.',
+        a: 'Yes. DM me in the Skool group, and I reply myself.',
       },
       {
-        q: 'How often will I hear from you?',
-        a: 'The weekly tips are exactly that: one email a week, nothing more. No daily nudges, no drip sequence trying to sell you something by email seven.',
+        q: 'Will you send me loads of messages?',
+        a: 'No. The group is free and there is no drip sequence trying to sell you something. You go in when you want to. No sales pitch, ever.',
       },
     ],
   },
@@ -88,14 +88,14 @@ const CATEGORIES = [
       },
       {
         q: 'What if I need more serious professional support?',
-        a: 'Please seek it out, alongside this rather than instead of it. If something you are dealing with feels bigger than what a free email or a chat with me can help with, a trained professional is the right next step.',
+        a: 'Please seek it out, alongside this rather than instead of it. If something you are dealing with feels bigger than what a free group or a chat with me can help with, a trained professional is the right next step.',
       },
       {
         q: 'Do you ever sell anything?',
         a: 'No. No products, no programmes, no calls that turn into a pitch. That is not a marketing line, it is genuinely how the site is built.',
       },
       {
-        q: 'How quickly will you reply if I get in touch?',
+        q: 'How quickly will you reply if I message you?',
         a: 'Within one business day, usually sooner. I reply to messages myself.',
       },
     ],
@@ -308,14 +308,14 @@ export default function FaqPage() {
             fontFamily: "'Open Sans', sans-serif",
             position: 'relative',
           }}>
-            Get in touch, or get free weekly tips straight to your inbox.
+            Start the free 30 Day Challenge in my Skool group. Twenty minutes a day.
           </p>
           <div style={{
             display: 'flex', gap: '14px',
             justifyContent: 'center', flexWrap: 'wrap',
             position: 'relative',
           }}>
-            <Link href="/self-belief-email-series" style={{
+            <a href={SKOOL_URL} target="_blank" rel="noopener noreferrer" style={{
               display: 'inline-flex', alignItems: 'center', gap: '8px',
               background: '#FFD700', color: '#002B45',
               fontFamily: "'Montserrat', sans-serif", fontWeight: 800,
@@ -323,8 +323,8 @@ export default function FaqPage() {
               padding: '15px 28px', borderRadius: '8px', textDecoration: 'none',
             }}>
               <svg width="10" viewBox="0 0 18 30" fill="currentColor"><path d={BOLT} /></svg>
-              Get the Free Email Series
-            </Link>
+              Start Your Free 30 Day Challenge
+            </a>
           </div>
         </div>
       </div>

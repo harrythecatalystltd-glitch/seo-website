@@ -1,18 +1,19 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import SiteNav from '@/components/SiteNav'
+import { SKOOL_URL } from '@/lib/links'
 import { getRelevantArticles } from '@/lib/get-relevant-articles'
 
 export const metadata: Metadata = {
   title: 'Confidence & Self-Belief Blog | The Catalyst Method',
-  description: 'Free weekly tips on confidence, self-belief, overthinking and decision-making. Practical, honest guides, no sales pitch.',
+  description: 'Free guides on confidence, self-belief, overthinking and decision-making. Practical, honest guides, no sales pitch.',
   robots: { index: true, follow: true },
   alternates: { canonical: 'https://www.thecatalystmethod.co.uk/blog' },
   openGraph: {
     type: 'website',
     url: 'https://www.thecatalystmethod.co.uk/blog',
     title: 'Confidence & Self-Belief Blog | The Catalyst Method',
-    description: 'Free weekly tips on confidence, self-belief, overthinking and decision-making.',
+    description: 'Free guides on confidence, self-belief, overthinking and decision-making.',
     images: [{ url: 'https://www.thecatalystmethod.co.uk/mainlogo.png' }],
     siteName: 'The Catalyst Method',
   },
@@ -39,7 +40,7 @@ export default async function BlogPage() {
         '@type': 'Blog',
         '@id': 'https://www.thecatalystmethod.co.uk/blog#blog',
         name: 'The Catalyst Method Blog',
-        description: 'Free weekly tips on confidence, self-belief, overthinking and decision-making.',
+        description: 'Free guides on confidence, self-belief, overthinking and decision-making.',
         url: 'https://www.thecatalystmethod.co.uk/blog',
         publisher: { '@id': 'https://www.thecatalystmethod.co.uk/#organization' },
         inLanguage: 'en-GB',
@@ -101,11 +102,11 @@ export default async function BlogPage() {
               <svg viewBox="0 0 18 30"><path d={BOLT} /></svg>
             </div>
             <h2>First post coming soon</h2>
-            <p>We are writing practical guides on confidence, self-belief and decision-making. Check back shortly, or get free weekly tips straight to your inbox.</p>
-            <Link href="/self-belief-email-series" className="empty-cta">
+            <p>We are writing practical guides on confidence, self-belief and decision-making. Check back shortly, or start the free 30 Day Challenge in my Skool group.</p>
+            <a href={SKOOL_URL} className="empty-cta" target="_blank" rel="noopener noreferrer">
               <svg viewBox="0 0 18 30"><path d={BOLT} /></svg>
-              Get the Free Email Series
-            </Link>
+              Start Your Free 30 Day Challenge
+            </a>
           </div>
         ) : (
           <div className="blog-grid">

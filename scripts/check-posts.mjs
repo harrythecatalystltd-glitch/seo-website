@@ -160,7 +160,9 @@ function checkPost(post, routes, allSlugs) {
   }
 
   const internal = [...html.matchAll(/href="(\/[^"#]*)"/g)].map((m) => m[1])
-  if (internal.length < 5) fails.push('Only ' + internal.length + ' internal links. Minimum is 5.')
+  // The standard Skool CTA counts toward the five, as the email series CTA did before 10 December 2026.
+  const skoolCta = /href="https:\/\/www\.skool\.com\/the-catalyst-method-6847/.test(html) ? 1 : 0
+  if (internal.length + skoolCta < 5) fails.push('Only ' + (internal.length + skoolCta) + ' internal links, counting the Skool CTA. Minimum is 5.')
 
   for (const href of new Set(internal)) {
     const clean = href.replace(/\/$/, '') || '/'
@@ -235,8 +237,12 @@ function checkPost(post, routes, allSlugs) {
       break
     }
   }
-  if (!/self-belief-email-series/.test(html)) {
-    fails.push('Free email series CTA missing.')
+  // Since 10 December 2026 every CTA points at the Skool group, and nothing else (bible, Section 9).
+  if (!/skool\.com\/the-catalyst-method-6847/.test(html)) {
+    fails.push('Skool group CTA missing.')
+  }
+  if (/self-belief-email-series|href=["']\/contact["'\/]|href=["']\/30-day-challenge["'\/]/.test(html)) {
+    fails.push('Link to the email series, /contact or /30-day-challenge found. The site points only to the Skool group since 10 December 2026.')
   }
   if (/>\s*Contact Me\s*</i.test(html) || /whatsapp|wa\.me/i.test(html)) {
     fails.push('Contact Me button or WhatsApp found. Both were removed from the site on 20 October 2026.')
@@ -276,7 +282,7 @@ function checkPost(post, routes, allSlugs) {
   else if (grade > 8) warns.push('Reading grade ' + grade + ', slightly above target.')
   if (avgSentence > 22) warns.push('Average sentence is ' + avgSentence + ' words. Aim shorter.')
 
-  return { fails, warns, stats: { words: words.length, h2s, links: internal.length, grade } }
+  return { fails, warns, stats: { words: words.length, h2s, links: internal.length + skoolCta, grade } }
 }
 
 function main() {

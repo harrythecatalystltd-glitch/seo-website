@@ -2,10 +2,20 @@ import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 import Link from 'next/link'
 import SiteNav from '@/components/SiteNav'
-import MailerLiteForm from '@/components/MailerLiteForm'
+import { SKOOL_URL } from '@/lib/links'
 import { manualPosts } from '@/lib/manual-posts'
 import { SEOBOT_DATE_OVERRIDES } from '@/lib/seobot-overrides'
 import { RELEVANT_SEOBOT_SLUGS } from '@/lib/relevant-blog-slugs'
+
+// Every call to action on the site points at the Skool group (CONTENT-BIBLE.md, Section 9). SeoBot
+// articles arrive as HTML from its API, so any old email series or contact link in them is
+// rewritten here as well.
+function pointLinksAtSkool(html: string): string {
+  return html.replace(
+    /href=(["'])\/(?:self-belief-email-series|contact|30-day-challenge)\/?\1/g,
+    `href="${SKOOL_URL}" target="_blank" rel="noopener noreferrer"`,
+  )
+}
 
 const BOLT = 'M13 0L3 16h6L4 30 16 13h-6z'
 
@@ -214,7 +224,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
 
           <div
             className="article-body"
-            dangerouslySetInnerHTML={{ __html: article.html || article.content || '' }}
+            dangerouslySetInnerHTML={{ __html: pointLinksAtSkool(article.html || article.content || '') }}
           />
 
           <div style={{
@@ -230,15 +240,16 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
               fontSize: '1.15rem', fontWeight: 900,
               color: '#fff', letterSpacing: '-0.02em', marginBottom: '10px',
             }}>
-              Want more of this in your inbox?
+              Want more of this kind of thing?
             </div>
             <p style={{ fontSize: '0.875rem', color: 'rgba(255,255,255,0.58)', marginBottom: '22px', lineHeight: 1.7 }}>
-              One free email a week on confidence, self-belief and decision-making, plus my mental
-              state checklist when you sign up. No sales pitch, ever.
+              Start The Catalyst Method 30 Day Challenge in my free Skool group. Twenty minutes a
+              day, with other people doing it too. No sales pitch, ever.
             </p>
-            <div className="ml-form-fill">
-              <MailerLiteForm />
-            </div>
+            <a href={SKOOL_URL} className="cta-btn" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 18 30" aria-hidden="true"><path d="M13 0L3 16h6L4 30 16 13h-6z" /></svg>
+              Start Your Free 30 Day Challenge
+            </a>
           </div>
 
           <div style={{ marginTop: '32px', paddingTop: '24px', borderTop: '1px solid rgba(255,255,255,0.1)' }}>

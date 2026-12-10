@@ -1,10 +1,10 @@
 import type { Metadata } from 'next'
-import ChallengeForm from '@/components/ChallengeForm'
+import { SKOOL_URL } from '@/lib/links'
 
 const URL = 'https://www.thecatalystmethod.co.uk/30-day-challenge'
 const TITLE = 'The Catalyst Method 30 Day Challenge | Free 30 Day Self-Belief Challenge'
 const DESCRIPTION =
-  'A free 30 day challenge that builds self-belief with evidence instead of affirmations. Twenty five minutes a day, one email a day for 31 days, nothing to buy.'
+  'A free 30 day challenge that builds self-belief with evidence instead of affirmations. It runs in my free Skool group, nothing to buy.'
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -50,8 +50,8 @@ const FAQS = [
     a: 'Yes. There is nothing to buy, no upgrade and no pitch at the end. Day 31 is the same twenty minutes as day 30. Giving this away is part of my own journey, not a lead magnet for something I am selling later.',
   },
   {
-    q: 'How many emails will I get?',
-    a: 'One a day for 31 days, then it stops. That is the only time I email daily, and it is because the challenge happens daily. After it finishes you can have the weekly email if you want it, or nothing at all.',
+    q: 'Where does the challenge happen?',
+    a: 'In my free Skool group. Each step has a short video and a guide, and there is a chat where people share how it went. You can message me there too.',
   },
   {
     q: 'What happens if I miss a day?',
@@ -144,7 +144,7 @@ const schema = {
       '@id': `${URL}#course`,
       name: 'The Catalyst Method 30 Day Challenge',
       description:
-        'A free 30 day challenge that builds self-belief through evidence. A daily twenty minute practice, a mental state checklist, and a letting go technique, delivered as one email a day for 31 days.',
+        'A free 30 day challenge that builds self-belief through evidence. A daily twenty minute practice, a mental state checklist, and a letting go technique, run in a free Skool group.',
       url: URL,
       inLanguage: 'en-GB',
       isAccessibleForFree: true,
@@ -191,11 +191,12 @@ function FormCard({ heading, blurb }: { heading: string; blurb: string }) {
       <p style={{ fontSize: '0.95rem', color: 'rgba(255,255,255,0.58)', lineHeight: 1.82, maxWidth: 560, margin: '0 auto 32px' }}>
         {blurb}
       </p>
-      <div className="challenge-form">
-        <ChallengeForm />
-      </div>
+      <a href={SKOOL_URL} className="cta-btn" target="_blank" rel="noopener noreferrer">
+        <svg viewBox="0 0 18 30" aria-hidden="true"><path d={BOLT} /></svg>
+        Start Your Free 30 Day Challenge
+      </a>
       <p style={{ fontSize: '0.76rem', color: 'rgba(255,255,255,0.4)', lineHeight: 1.7, maxWidth: 420, margin: '18px auto 0' }}>
-        One email a day for 31 days, then it stops. Unsubscribe anytime, no hard feelings.
+        It runs in my free Skool group, with other people doing it too. No sales pitch, ever.
       </p>
       <div style={{ marginTop: 28 }}>
         <div style={{ display: 'flex', justifyContent: 'center', gap: 3, marginBottom: 8 }}>
@@ -252,12 +253,6 @@ export default function ThirtyDayChallengePage() {
               Start the Challenge
             </a>
           </div>
-          <p style={{ fontSize: '0.85rem', color: 'rgba(255,255,255,0.55)', marginTop: 18 }}>
-            Want to see every day first?{' '}
-            <a href="/30-day-challenge/guide" style={{ color: 'var(--gold)', fontWeight: 700, textDecoration: 'none' }}>
-              Read the whole challenge
-            </a>
-          </p>
 
           <div className="input-meta" style={{ marginTop: 28 }}>
             <span className="input-meta-item">About 25 minutes a day</span>
@@ -342,7 +337,7 @@ export default function ThirtyDayChallengePage() {
         <div id="start-the-challenge" style={{ padding: '72px 0 0', scrollMarginTop: 40 }}>
           <FormCard
             heading="Start The 30 Day Challenge"
-            blurb="Drop your name and email below and day 0 lands straight away. Three small jobs, then you start tomorrow. All you need is somewhere to write and about 25 minutes a day."
+            blurb="Join my free Skool group and start with day 1. All you need is somewhere to write and twenty minutes a day."
           />
         </div>
 
