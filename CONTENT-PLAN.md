@@ -55,8 +55,8 @@ the refresh worked.
 
 | Status | Slug | Target search | Baseline (28 days) | What it needs |
 | --- | --- | --- | --- | --- |
-| queued | `how-to-keep-a-promise-to-yourself` | how to keep promises to yourself | 257 impressions, 2 clicks, position 8.6 | Only 1,071 words and no FAQ schema, so it fails the gate today. Grow to 2,000+, add a five-question FAQ with matching schema. Also ranks for "keeping promises to yourself". |
-| queued | `what-is-self-belief` | what is self-belief | 192 impressions, 1 click, position 8.2 | Fails the gate on one FAQ answer that does not match its schema. Fix that. Rework title and description for clicks. Add a plain section on self-belief vs confidence, it ranks 9 for "belief vs confidence". |
+| refreshed 2026-12-11 | `how-to-keep-a-promise-to-yourself` | how to keep promises to yourself | 257 impressions, 2 clicks, position 8.6 | Only 1,071 words and no FAQ schema, so it fails the gate today. Grow to 2,000+, add a five-question FAQ with matching schema. Also ranks for "keeping promises to yourself". |
+| refreshed 2026-12-11 | `what-is-self-belief` | what is self-belief | 192 impressions, 1 click, position 8.2 | Fails the gate on one FAQ answer that does not match its schema. Fix that. Rework title and description for clicks. Add a plain section on self-belief vs confidence, it ranks 9 for "belief vs confidence". |
 | queued | `map-of-consciousness-explained-simply` | map of consciousness | 186 impressions, 1 click, position 6.9 | Only 1,085 words, no FAQ schema, meta description 217 characters. 305 impressions at position 11 over 120 days for "map of consciousness", plus "hawkins ladder". Section 7 applies hard: not science, no numbers for people, no muscle testing. |
 | queued | `first-instinct-or-think-it-through` | first instinct meaning | 107 impressions, 0 clicks, position 7 | Passes the gate. Zero clicks from page one is a title and description problem. Answer "what does first instinct mean" in plain words near the top. |
 
@@ -155,8 +155,8 @@ inventing topics.
 
 | Status | Working title | Slug | Primary keyword | Cluster | Angle and must-links |
 | --- | --- | --- | --- | --- | --- |
-| queued | Why Motivation Is the Worst Thing to Rely On | `why-motivation-fails` | why does motivation not last | Habits | Sits beside the discipline post without repeating it. Link why-discipline-is-a-negative-mindset and micro-habits-vs-big-life-changes. |
-| queued | How to Keep Going When Nobody Notices the Work | `keep-going-when-nobody-notices` | staying motivated when no one notices | Habits | The unseen stretch is where most of it happens. Link the 20 minute rule. |
+| published 2026-12-11 | Why Motivation Is the Worst Thing to Rely On | `why-motivation-fails` | why does motivation not last | Habits | Sits beside the discipline post without repeating it. Link why-discipline-is-a-negative-mindset and micro-habits-vs-big-life-changes. |
+| published 2026-12-11 | How to Keep Going When Nobody Notices the Work | `keep-going-when-nobody-notices` | staying motivated when no one notices | Habits | The unseen stretch is where most of it happens. Link the 20 minute rule. |
 | queued | How to Work Out What Actually Matters to You | `how-to-work-out-your-values` | how to identify your personal values | Purpose | A values exercise in the same shape as the why exercise, not a list of adjectives. Link how-to-find-your-why. |
 | queued | Why Your Goals Keep Changing | `why-your-goals-keep-changing` | why do my goals keep changing | Purpose | Changing goals is often a values problem wearing a discipline costume. Link how-to-set-goals-that-give-you-energy. |
 
