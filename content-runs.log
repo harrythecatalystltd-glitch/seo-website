@@ -390,3 +390,69 @@ would stop this recurring.
 
 Skipped or blocked: none.
 Queued rows remaining: 20.
+
+2026-12-11  Friday weekly run (scheduled task catalyst-method-weekly-blogs-2, started by hand)
+==========================================================================================
+Preconditions: no parent-run lock present, on main, pull up to date, no
+uncommitted changes to lib/manual-posts.ts, CONTENT-PLAN.md or public/blog/.
+
+New posts
+  why-motivation-fails  "Why Motivation Does Not Last (and What to Rely On Instead)"
+    https://www.thecatalystmethod.co.uk/blog/why-motivation-fails
+    2502 words, grade 3.3, 10 links. Title led by the target search rather
+    than the plan's working title.
+  keep-going-when-nobody-notices  "How to Keep Going When Nobody Notices the Work"
+    https://www.thecatalystmethod.co.uk/blog/keep-going-when-nobody-notices
+    2246 words, grade 3.5, 12 links.
+
+Refreshes
+  how-to-keep-a-promise-to-yourself
+    Old: "How to Keep a Promise to Yourself (Even When You Don't Feel Like It)"
+    New: "How to Keep Promises to Yourself (Even on Hard Days)"
+    Baseline (plan row, 28 days): 257 impressions, 2 clicks, position 8.6.
+    Dashboard today only returns the top 25 pages: 9 impressions, 0 clicks,
+    position 1.2, so the plan row baseline is the one to compare against.
+    Gate before: FAIL, 1053 words, 6 H2, 8 links, grade 5.8, no FAQ schema.
+    Gate after: PASS, 2309 words, 11 H2, 12 links, grade 4.6, 6 FAQs.
+    Inbound links added: how-to-stop-doubting-yourself,
+    how-to-start-again-after-stopping.
+  what-is-self-belief
+    Old: "What Is Self-Belief? Why It Is Not the Same as Confidence"
+    New: "What Is Self-Belief? Self-Belief vs Confidence, Explained"
+    Baseline (plan row, 28 days): 192 impressions, 1 click, position 8.2.
+    Not in the dashboard's top 25 pages today.
+    Gate before: FAIL, 2075 words, 9 H2, 10 links, grade 6.3, one FAQ answer
+    (double vs single quotes) not matching its schema.
+    Gate after: PASS, 2668 words, 12 H2, 10 links, grade 5.8, 7 FAQs. Added a
+    plain answer after the TL;DR, a side by side belief vs confidence
+    section, a story section and a what does not work section.
+    Inbound links added: you-are-enough, self-belief-exercises.
+    (self-worth-vs-self-esteem-vs-confidence was tried first but already
+    fails the gate in HEAD, 1132 words and no FAQ schema, so the link was
+    undone and the post left exactly as it was. It needs its own refresh.)
+  Both images regenerated at their existing paths.
+
+Gate: all 8 posts PASS (2 new, 2 refreshed, 4 link hosts).
+Section 10: pass for all four.
+  Beliefs         Traceable to 3, 4, 12, 14, 17, 18, 19, 20, 21, 24, 28 to 30.
+  Traps           Discipline, push through, affirmations, fake it, 5am, big
+                  overhaul, desperate wanting all named as not working.
+  Sequence        All four teach catch it, let it go, ask what's true, then act.
+  THE WORK        Named in both new posts, work always paired with letting go
+                  of the result, God/universe/divine offered openly.
+  Story bank      Used only: six years from the first kid as capacity, back
+                  once out of the toddler years, the stuck-years symptoms
+                  (stressed, busy brain, low confidence, doubting himself,
+                  snapping at his wife and taking it out on the kids), what
+                  changed (calmer, happier, present with the kids), 6 or 6:30
+                  and 20/20/20, the before-bed fallback, kids as his why, the
+                  joint travel leap of faith in canonical wording, performing
+                  as people-pleasing, checklist line 5. Two lines that went
+                  beyond the bank were rewritten before the gate ran.
+  Support         GP or trained professional line in all four, alongside not
+                  instead of. No meditation taught at length.
+  Five minutes    Only ever with "on a genuinely hard day" and "back to twenty".
+
+Build: green. Commit d83f037, pushed to origin main.
+Skipped or blocked: none.
+Queued new-post rows remaining: 18.
