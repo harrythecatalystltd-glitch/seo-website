@@ -456,3 +456,28 @@ Section 10: pass for all four.
 Build: green. Commit d83f037, pushed to origin main.
 Skipped or blocked: none.
 Queued new-post rows remaining: 18.
+
+==== 2026-12-11 manual refresh: feeling-stuck-in-life (asked for by Harry) ====
+Refresh   /blog/feeling-stuck-in-life
+  Old title  Feeling Stuck in Life? Here Is What Actually Helped Me Move
+  New title  Feeling Stuck in Life? What Got Me Moving After Six Years
+  Baseline   28 days: 609 impressions, 0 clicks, position 66.1
+             90 days: 1,540 impressions, 1 click, position 70.7
+  Gate       before FAIL (1194 words, 6 H2, 9 links, no FAQ schema, desc 178)
+             after  PASS (2502 words, 11 H2, 14 links, grade 4.9)
+  Angle      Re-angled for busy parents (capacity not failure, stuck-years
+             symptoms, what changed), still open to anyone stuck. Added signs,
+             why parents get stuck, where to start with no time, what doesn't
+             work, where I am now, 6-question FAQ with schema. Old "Then I had
+             two kids" wording replaced. Image regenerated with the new title.
+  Inbound    how-to-start-again-after-stopping, why-discipline-is-a-negative-mindset
+Gate: all 3 posts PASS. Build: green.
+Section 10: pass.
+  Beliefs    2, 3, 11, 17, 21, 22, 23, 24, 27.
+  Traps      Overhaul, discipline/push through, find your purpose, think
+             positive, 5am all named as not working.
+  Sequence   Let go, check the story, then act, stated in that order.
+  Story bank Only bank facts. Two lines that went beyond it were rewritten
+             before publishing.
+  Support    GP, midwife or health visitor, NHS 111, Samaritans, alongside.
+  Five mins  Only with "genuinely hard day" and "back to twenty".

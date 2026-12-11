@@ -810,53 +810,98 @@ export const manualPosts: ManualPost[] = [
   },
   {
     slug: 'feeling-stuck-in-life',
-    title: 'Feeling Stuck in Life? Here Is What Actually Helped Me Move',
-    description: 'Stuck is not the same as lost. Here is what feeling stuck in life actually means, why it happens, and the small, practical things that helped me move again after six years of it.',
+    title: 'Feeling Stuck in Life? What Got Me Moving After Six Years',
+    description: 'Feeling stuck in life is not the same as being lost. The signs, why it happens, why parents get stuck so easily, and what got me moving again.',
     category: 'Personal Development',
     publishedAt: '2026-01-29',
-    readingTime: 9,
+    updatedAt: '2026-12-11',
+    readingTime: 13,
     image: '/blog/feeling-stuck-in-life.jpg',
     html: `
-<p>Feeling stuck doesn&apos;t look like a crisis from the outside. Nothing dramatic happens. You just go through the motions, low mood, further from yourself than you realise, for far longer than you&apos;d ever admit to anyone.</p>
+<p>Feeling stuck doesn't look like a crisis from the outside. Nothing dramatic happens. You just go through the motions, low, further from yourself than you realise, for far longer than you'd ever admit to anyone.</p>
 
-<p>I lived in that exact state for six years. Here is what I now think stuck actually is, why it happens, and what genuinely moved me again.</p>
+<p>I lived in that state for six years. They were the years my kids were small. Here is what I now think stuck actually is, why it happens, and what got me moving again.</p>
 
 <div style="background:rgba(255,215,0,0.06);border:1px solid rgba(255,215,0,0.22);border-radius:14px;padding:24px 28px;margin:32px 0;">
   <p style="font-family:'Montserrat',sans-serif;font-size:0.68rem;font-weight:800;letter-spacing:0.14em;text-transform:uppercase;color:#FFD700;margin:0 0 14px;">TL;DR</p>
-  <p style="margin:0;color:rgba(255,255,255,0.82);line-height:1.85;">Stuck is not the same as lost. You&apos;re not confused about the big picture, you just can&apos;t seem to move from knowing to doing. I think this happens when you stop doing the daily work of letting go, so unreleased feelings quietly pile up until they&apos;re running the show. What moved me again wasn&apos;t one big insight, it was three things done daily: letting go of what I was carrying, seeing my situation more truthfully instead of through fear, and protecting a small amount of time each day to actually practise both.</p>
+  <p style="margin:0;color:rgba(255,255,255,0.82);line-height:1.85;">Stuck is not the same as lost. You're not confused about the big picture, you just can't move from knowing to doing. I think this happens when you stop doing the daily work of letting go, so small feelings quietly pile up until they're running the show. For parents, the daily work is often the first thing to go, because there is no room left for it. That is capacity, not failure. What moved me again was not one big insight. It was letting go of what I was carrying, seeing my situation more truthfully, and protecting twenty minutes a day to practise both.</p>
 </div>
+
+<p><strong>So what does feeling stuck in life actually mean?</strong> I think it means you know roughly where you want to be, but something heavier than logic keeps you where you are. Most of the time that weight is a pile of feelings you never got the chance to let go of. Take the weight off, and moving gets easier.</p>
 
 <div style="background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.1);border-radius:14px;padding:24px 28px;margin:32px 0;">
   <p style="font-family:'Montserrat',sans-serif;font-size:0.68rem;font-weight:800;letter-spacing:0.14em;text-transform:uppercase;color:rgba(255,255,255,0.4);margin:0 0 14px;">In this article</p>
   <ol style="margin:0 0 0 20px;padding:0;color:rgba(255,255,255,0.65);line-height:1.85;">
     <li style="margin-bottom:8px;"><a href="#stuck-not-lost">Stuck is not lost</a></li>
+    <li style="margin-bottom:8px;"><a href="#signs">The signs you're stuck, not just tired</a></li>
     <li style="margin-bottom:8px;"><a href="#why-it-happens">Why it happens</a></li>
+    <li style="margin-bottom:8px;"><a href="#parents">Why parents get stuck: capacity, not failure</a></li>
     <li style="margin-bottom:8px;"><a href="#six-years">The six years I lived this</a></li>
     <li style="margin-bottom:8px;"><a href="#what-moved-me">What actually moved me again</a></li>
-    <li style="margin-bottom:8px;"><a href="#values">Knowing what you&apos;re actually moving toward</a></li>
-    <li style="margin-bottom:0;"><a href="#faq-stuck">Common questions about feeling stuck</a></li>
+    <li style="margin-bottom:8px;"><a href="#no-time">Where to start when you have no time</a></li>
+    <li style="margin-bottom:8px;"><a href="#what-doesnt-work">What doesn't work</a></li>
+    <li style="margin-bottom:8px;"><a href="#values">Knowing what you're moving toward</a></li>
+    <li style="margin-bottom:8px;"><a href="#where-i-am-now">Where I am now</a></li>
+    <li style="margin-bottom:0px;"><a href="#faq-stuck">Common questions about feeling stuck</a></li>
   </ol>
 </div>
 
 <h2 id="stuck-not-lost">Stuck Is Not Lost</h2>
 
-<p>Being lost is not knowing where you want to go. Being stuck is knowing exactly where you want to go and still not moving. That distinction matters, because the advice for each one is completely different.</p>
+<p>Being lost is not knowing where you want to go. Being stuck is knowing roughly where you want to go and still not moving. That difference matters, because the help for each one is completely different.</p>
 
-<p>If you&apos;re lost, you need clarity. If you&apos;re stuck, more clarity usually won&apos;t help much, you probably already have it. What you need is to deal with whatever is actually blocking the movement, and in my experience that block is rarely logical.</p>
+<p>If you're lost, you need clarity. If you're stuck, more clarity usually won't help much. You probably have it already. What you need is to deal with whatever is actually blocking the movement, and in my experience that block is rarely logical.</p>
+
+<p>Stuck is not the same as lost. I say that a lot, because the people who feel stuck often decide they must be lost, and then go looking for a new purpose they never needed.</p>
+
+<h2 id="signs">The Signs You're Stuck, Not Just Tired</h2>
+
+<p>Tired gets better with a good night's sleep or a week off. Stuck doesn't. These are the signs I think are worth noticing:</p>
+
+<ul>
+<li>You know what you want to change, and you keep not starting.</li>
+<li>Every decision, even a small one, takes far longer than it should.</li>
+<li>Days blur together. You're getting through them rather than living them.</li>
+<li>Your fuse is shorter than it used to be, and you snap at the people closest to you.</li>
+<li>Your head is busy all the time, and you can't seem to clear it.</li>
+<li>You've started to doubt yourself in places you used to feel steady.</li>
+</ul>
+
+<p>None of these mean something is wrong with you. They mean something has been building up for a while. My own version of the list was stressed and overwhelmed, low, doubting myself, not sleeping well, and a busy brain I didn't know how to clear.</p>
+
+<p>If several of these are true for you and the low feeling is heavy, please read the question on depression in the FAQ below. Some of this needs a GP, not a blog post.</p>
 
 <h2 id="why-it-happens">Why It Happens</h2>
 
-<p>I think stuck happens when you stop doing the daily work of letting go, so the negative quietly piles up until it&apos;s running the show. It&apos;s almost never one big problem. It&apos;s small feelings, worries, disappointments, resentments, that never got fully felt and released, just carried forward and added to the pile, day after day, until moving feels impossible even though nothing catastrophic ever happened.</p>
+<p>I think stuck happens when you stop doing the daily work of letting go, so the negative quietly piles up until it's running the show. It's almost never one big problem. It's small feelings, worries, disappointments and resentments, that never got fully felt and let go. They just get carried forward and added to the pile, day after day.</p>
 
-<p>From the outside it can look like laziness or a lack of direction. It&apos;s neither. It&apos;s a resource problem, specifically your capacity to let go, quietly running on empty.</p>
+<p>From the outside it can look like laziness or a lack of direction. It's neither. It's a resource problem. Your capacity to let go is quietly running on empty.</p>
+
+<p>The energy behind a feeling is limited. It runs out if you stop fighting it. The trouble is that most of us never stop long enough to let that happen, so nothing runs out. It just stacks. I explain where those stacked feelings tend to sit in <a href="/blog/where-you-feel-feelings-in-your-body" style="color:#FFD700;">where you feel feelings in your body</a>.</p>
+
+<h2 id="parents">Why Parents Get Stuck: Capacity, Not Failure</h2>
+
+<p>If you're a parent, there is a very ordinary reason the pile grows faster. When life gets full, the practice is the first thing to go.</p>
+
+<p>With small kids there is no quiet hour in the morning, no walk on your own, no twenty minutes to sit still. Whatever kept you steady before kids gets squeezed out. Nobody decides it. There just isn't room.</p>
+
+<p>Then stuck follows from the practice stopping. That is a sequence, not a character flaw. It is not that you lost your willpower or stopped caring about yourself. Your capacity changed, and nothing changed with it.</p>
+
+<p>I want to be honest about the other half too. Sometimes the season has to change before the full practice can come back. But a smaller version is always available, even in the hardest stretch. Capacity explains why you stopped. It is never a reason to believe nothing can be done.</p>
+
+<p>Mums and dads both get this. If you've recently had a baby and the low feeling won't lift, please talk to your GP, midwife or health visitor, alongside anything here.</p>
 
 <h2 id="six-years">The Six Years I Lived This</h2>
 
-<p>Before I had kids, my wife and I got married, then we both quit our jobs and went travelling for six months. Meditation and looking inward changed how I saw everything, and I came home wanting to experience life, not just live it.</p>
+<p>Before I had kids, my wife and I got married. Then we both quit our jobs and went travelling for six months. We had no real plan. It was a big leap of faith, and we took it together. Meditation and looking inward changed how I saw everything, and I came home wanting to experience life, not just live it.</p>
 
-<p>Then I had two kids. I threw myself into being a parent, and the inner work, the meditation, the yoga, all of it fell away while I focused on them. About six years later, I was stuck. Low mood, going through the motions, further from that person I&apos;d become while travelling than I even realised.</p>
+<p>Then my first was born, and about three years later my second. I threw myself into being a parent, and the inner work, the meditation, the yoga, all of it, fell away.</p>
 
-<p>I tell the full story, and the three books that pulled me out of it, in <a href="/blog/3-books-that-changed-my-life" style="color:#FFD700;">3 Books That Pulled Me Out of Feeling Stuck</a>.</p>
+<p>For the six years since my first was born, the practice was gone, and I was stuck. Stressed and overwhelmed. A busy brain I didn't know how to clear. Low, low on confidence, doubting myself, not sleeping well. I snapped at my wife and took it out on the kids.</p>
+
+<p>Two kids under school age is a genuine limit on what you have left. I've only been able to take real action again because we're out of the toddler years, not because I finally found the discipline.</p>
+
+<p>I tell the full story, and the three books that pulled me back, in <a href="/blog/3-books-that-changed-my-life" style="color:#FFD700;">3 Books That Pulled Me Out of Feeling Stuck</a>.</p>
 
 <div style="border-radius:14px;overflow:hidden;background:#000;border:1px solid rgba(255,215,0,0.15);box-shadow:0 16px 48px rgba(0,0,0,0.4);margin:28px 0;">
   <div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;">
@@ -866,56 +911,98 @@ export const manualPosts: ManualPost[] = [
 
 <div style="background:linear-gradient(135deg,rgba(0,43,69,0.9),rgba(0,85,133,0.5));border:1.5px solid rgba(255,215,0,0.22);border-radius:16px;padding:28px 32px;margin:40px 0;text-align:center;">
   <p style="font-family:'Montserrat',sans-serif;font-size:1.05rem;font-weight:900;color:#fff;margin:0 0 10px;letter-spacing:-0.02em;">Want more of this kind of thing?</p>
-  <p style="font-size:0.875rem;color:rgba(255,255,255,0.6);margin:0 0 20px;line-height:1.75;">Start The Catalyst Method 30 Day Challenge in my free Skool group. Twenty minutes a day, with other people doing it too. No sales pitch, ever.</p>
+  <p style="font-size:0.875rem;color:rgba(255,255,255,0.6);margin:0 0 20px;line-height:1.75;">Start The Catalyst Method 30 Day Challenge in my free Skool group, with other busy parents doing it too. Twenty minutes a day, and day 1 is a goal you can feel and fully control. No sales pitch, ever.</p>
   <a href="https://www.skool.com/the-catalyst-method-6847/about" target="_blank" rel="noopener noreferrer" style="display:inline-flex;align-items:center;gap:8px;background:#FFD700;color:#002B45;border-radius:9px;padding:13px 26px;font-size:0.875rem;font-weight:800;font-family:'Montserrat',sans-serif;text-decoration:none;border-bottom:none;box-shadow:0 4px 20px rgba(255,215,0,0.32);">Start Your Free 30 Day Challenge</a>
 </div>
 
 <h2 id="what-moved-me">What Actually Moved Me Again</h2>
 
-<p>Not one big insight. Three ordinary things, done daily.</p>
+<p>Not one big insight. Three ordinary things, done daily, and the order matters.</p>
 
-<p><strong>Letting go of what I was carrying.</strong> Actually feeling the stacked-up, unreleased feelings instead of pushing them down or distracting from them, until the charge behind them ran out. I break the full technique down in <a href="/blog/how-to-let-go-of-negative-thoughts" style="color:#FFD700;">How I Let Go of Negative Thoughts and Feelings Every Day</a>.</p>
+<p><strong>First, letting go of what I was carrying.</strong> Actually feeling the stacked up feelings instead of pushing them down or scrolling past them, until the charge behind them ran out. Meditation was the main way I did this. I break the full technique down in <a href="/blog/how-to-let-go-of-negative-thoughts" style="color:#FFD700;">How I Let Go of Negative Thoughts and Feelings Every Day</a>.</p>
 
-<p><strong>Seeing my situation more truthfully.</strong> Realising that a lot of what felt stuck was a story built from fear and old perspective, not the actual truth of my life. I go into this in <a href="/blog/why-not-good-enough-is-a-false-reality" style="color:#FFD700;">Why &quot;Not Good Enough&quot; Is a False Reality</a>.</p>
+<p><strong>Then, seeing my situation more truthfully.</strong> A lot of what felt stuck was a story built from fear and old perspective, not the plain facts of my life. Something happened, and then I added a meaning on top. I go into this in <a href="/blog/why-not-good-enough-is-a-false-reality" style="color:#FFD700;">Why &quot;Not Good Enough&quot; Is a False Reality</a>.</p>
 
-<p><strong>Protecting time to actually practise both.</strong> None of this works as a one-off. I built it into a small daily routine, which I cover fully in <a href="/blog/morning-routine-that-changed-my-life" style="color:#FFD700;">The Morning Routine That Actually Changed My Life</a>, so letting go and seeing clearly became a practice, not just something I remembered when things got bad.</p>
+<p><strong>Then, protecting time to practise both.</strong> None of this works as a one-off. I built it into a small daily routine, which I cover in <a href="/blog/morning-routine-that-changed-my-life" style="color:#FFD700;">The Morning Routine That Actually Changed My Life</a>, so letting go became a practice, not something I remembered when things got bad.</p>
 
-<h2 id="values">Knowing What You&apos;re Actually Moving Toward</h2>
+<p>Why that order? If you try to think your way to a better mood before you've let the feeling go, you're just hiding it under a nicer sentence. If you push into action while the feeling is still loud, you're pushing against it the whole way. Clear the feeling. Check the story. Then act.</p>
 
-<p>Letting go clears the weight. It doesn&apos;t automatically tell you which direction to move in once you can move again. That part comes from getting honest about what you actually value, rather than what looks good or what you think you&apos;re supposed to want.</p>
+<h2 id="no-time">Where to Start When You Have No Time</h2>
 
-<p>For me that meant noticing the difference between decisions that made me feel stronger and clearer, and ones that made me feel smaller and tighter, and letting that guide me instead of habit or other people&apos;s expectations. If overthinking every decision, even small ones, is part of what&apos;s keeping you stuck, my <a href="/overthinking-and-decision-coaching" style="color:#FFD700;">overthinking and decision-making coaching</a> page goes into that specifically.</p>
+<p>If you're a busy parent, the obvious answer is "I don't have time for any of this". I know. Having no room for it is exactly why the practice stopped for me.</p>
+
+<p>So start smaller than you think you need to. Twenty minutes a day, of one thing that means something to you. Meditation, a walk with no phone, reading. I explain why twenty in <a href="/blog/the-20-minute-rule-for-self-belief" style="color:#FFD700;">The 20-Minute Rule</a>.</p>
+
+<p>I get up at 6 or 6:30, not 5am. The clock time does not matter. What matters is protecting the time before the day claims it. If the morning is gone, the same twenty minutes before bed counts. That is a real version, not a failure.</p>
+
+<p>The bar is twenty minutes, every day. On a genuinely hard day, with a poorly child or no sleep, do five minutes rather than nothing, then go back to twenty the next day. If even that feels too big right now, <a href="/blog/when-20-minutes-feels-like-too-much" style="color:#FFD700;">what to do when your 20 minutes feels like too much</a> is for you.</p>
+
+<p>Miss a day? Carry on with the next one. You never start again from day one. If you've stopped altogether, <a href="/blog/how-to-start-again-after-stopping" style="color:#FFD700;">how to start again after stopping</a> walks through it.</p>
+
+<h2 id="what-doesnt-work">What Doesn't Work</h2>
+
+<p>Some of the standard advice for feeling stuck made things worse for me, so I'll be straight about it.</p>
+
+<p><strong>A big overhaul.</strong> New job, new routine, new everything, all at once. Overhauls run on motivation, and motivation dips. When it dips, you feel more stuck than before.</p>
+
+<p><strong>Being harder on yourself.</strong> "Push through" and "no excuses" treat you like an enemy you have to manage. I think <a href="/blog/why-discipline-is-a-negative-mindset" style="color:#FFD700;">discipline is a negative mindset</a>. It works for a few weeks, then it cracks, and you decide the crack proves something about you. It doesn't.</p>
+
+<p><strong>Going off to find your purpose.</strong> If you're stuck rather than lost, you don't need to find anything. Nothing is missing. It's blocked, not gone.</p>
+
+<p><strong>Thinking positive.</strong> Covering a heavy feeling with a nice thought, before you've let it go, is suppression wearing a nicer outfit. The feeling is still there underneath.</p>
+
+<p>And I don't always get it right myself. Letting go took me weeks of practice before it started to feel natural, and I still don't always manage it.</p>
+
+<h2 id="values">Knowing What You're Actually Moving Toward</h2>
+
+<p>Letting go clears the weight. It doesn't automatically tell you which way to move once you can. That part comes from getting honest about what you actually value, rather than what looks good or what you think you're supposed to want.</p>
+
+<p>For me that meant noticing the difference between decisions that made me feel stronger and more open, and ones that made me feel smaller and tighter, and letting that guide me instead of habit or other people's expectations. If overthinking every decision is part of what's keeping you stuck, my page on <a href="/overthinking-and-decision-coaching" style="color:#FFD700;">overthinking and second-guessing every decision</a> goes into that.</p>
+
+<p>For me, the biggest part was simple. My two kids are my why. I want to give them as many experiences as I can, and half of that is an afternoon at the park with nothing planned and no phone in my hand. I couldn't do that properly while I was stuck.</p>
+
+<h2 id="where-i-am-now">Where I Am Now</h2>
+
+<p>Meditation, letting go and a few positive daily habits are what got it sorted for me. I'm much happier and calmer now. I'm present with the kids, and I often feel joy at the small things.</p>
+
+<p>I'm not telling you that to promise you the same. Your life isn't mine, and I can't promise anyone an outcome. I'm telling you because six years in, I would have liked to know that drift is reversible.</p>
+
+<p>I'm still doing the work, every day. It is like going to the gym. The value is in the routine, not in any single session.</p>
 
 <h2 id="faq-stuck">Common Questions About Feeling Stuck</h2>
 
 <div style="margin:8px 0 0;">
 
   <div style="border-bottom:1px solid rgba(255,255,255,0.08);padding:22px 0;">
-    <p style="font-family:'Montserrat',sans-serif;font-size:1rem;font-weight:800;color:#fff;margin:0 0 10px;line-height:1.4;">How do I know if I&apos;m stuck or actually lost?</p>
-    <p style="color:rgba(255,255,255,0.65);line-height:1.85;margin:0;">If you can describe what you want but can&apos;t seem to move toward it, that&apos;s stuck. If you genuinely don&apos;t know what you want, that&apos;s closer to lost, and it usually needs clarity work first, values, priorities, what actually matters to you, before the letting-go work will feel useful.</p>
+    <p style="font-family:'Montserrat',sans-serif;font-size:1rem;font-weight:800;color:#fff;margin:0 0 10px;line-height:1.4;">How do I know if I'm stuck or actually lost?</p>
+    <p style="color:rgba(255,255,255,0.65);line-height:1.85;margin:0;">If you can describe what you want but can't seem to move toward it, that's stuck. If you genuinely don't know what you want, that's closer to lost. Lost usually needs some honest thinking about what matters to you first. Stuck usually needs the weight taken off before anything else will help.</p>
   </div>
-
   <div style="border-bottom:1px solid rgba(255,255,255,0.08);padding:22px 0;">
-    <p style="font-family:'Montserrat',sans-serif;font-size:1rem;font-weight:800;color:#fff;margin:0 0 10px;line-height:1.4;">How long does it usually take to feel unstuck?</p>
-    <p style="color:rgba(255,255,255,0.65);line-height:1.85;margin:0;">For me it wasn&apos;t sudden. Small shifts started within weeks of going back to daily practice, but genuinely feeling like myself again took months. Six years of stacked-up feelings don&apos;t clear in a weekend, and I&apos;d be wary of anything that promises they will. If you want somewhere concrete to start that daily practice, <a href="/blog/the-20-minute-rule-for-self-belief" style="color:#FFD700;">The 20-Minute Rule</a> is the simplest version I know.</p>
+    <p style="font-family:'Montserrat',sans-serif;font-size:1rem;font-weight:800;color:#fff;margin:0 0 10px;line-height:1.4;">Why do I feel stuck in life as a parent?</p>
+    <p style="color:rgba(255,255,255,0.65);line-height:1.85;margin:0;">I think it is usually capacity, not failure. When the kids are small, the things that kept you steady are the first things to go, because there is no room left for them. Stuck follows from that, quietly. It is a sequence, not a verdict on you, and a smaller version of the practice is always available, even in a full season.</p>
   </div>
-
+  <div style="border-bottom:1px solid rgba(255,255,255,0.08);padding:22px 0;">
+    <p style="font-family:'Montserrat',sans-serif;font-size:1rem;font-weight:800;color:#fff;margin:0 0 10px;line-height:1.4;">How long does it take to feel unstuck?</p>
+    <p style="color:rgba(255,255,255,0.65);line-height:1.85;margin:0;">I can't give you a timeline, and I'd be wary of anyone who does. For me it was not sudden. It came back in small pieces once the daily practice came back, and I am still doing the work now. Six years of stacked up feelings do not clear in a weekend.</p>
+  </div>
   <div style="border-bottom:1px solid rgba(255,255,255,0.08);padding:22px 0;">
     <p style="font-family:'Montserrat',sans-serif;font-size:1rem;font-weight:800;color:#fff;margin:0 0 10px;line-height:1.4;">Is feeling stuck the same as depression?</p>
-    <p style="color:rgba(255,255,255,0.65);line-height:1.85;margin:0;">They can look similar and sometimes overlap, but they&apos;re not automatically the same thing. If low mood is severe, persistent, or affecting your ability to function, please speak to a GP or a trained mental health professional. I&apos;m not medically trained, and what I write about is self-work, not a substitute for clinical support when it&apos;s needed.</p>
+    <p style="color:rgba(255,255,255,0.65);line-height:1.85;margin:0;">They can look similar and sometimes overlap, but they are not automatically the same thing. If low mood is severe, lasts, or stops you functioning, please speak to your GP, alongside anything you read here. If you are a new parent, your midwife or health visitor can help too. If you are struggling to cope or feel unsafe, call NHS 111 or the Samaritans on 116 123.</p>
   </div>
-
   <div style="border-bottom:1px solid rgba(255,255,255,0.08);padding:22px 0;">
     <p style="font-family:'Montserrat',sans-serif;font-size:1rem;font-weight:800;color:#fff;margin:0 0 10px;line-height:1.4;">Do I need to make a big life change to get unstuck?</p>
-    <p style="color:rgba(255,255,255,0.65);line-height:1.85;margin:0;">Not necessarily, and I&apos;d actually caution against a dramatic change made from a stuck, low place, since it&apos;s hard to tell the difference between a genuine new direction and an escape from feelings you haven&apos;t let go of yet. Doing the inner work first usually makes the right next step much clearer.</p>
+    <p style="color:rgba(255,255,255,0.65);line-height:1.85;margin:0;">Not necessarily, and I'd be careful about a big change made from a stuck, low place. It is hard to tell a real new direction from an escape from feelings you haven't let go of yet. Doing the inner work first usually makes the right next step much clearer.</p>
   </div>
-
   <div style="padding:22px 0 0;">
-    <p style="font-family:'Montserrat',sans-serif;font-size:1rem;font-weight:800;color:#fff;margin:0 0 10px;line-height:1.4;">Can I work through feeling stuck without a coach or therapist?</p>
-    <p style="color:rgba(255,255,255,0.65);line-height:1.85;margin:0;">I did, and everything on this site is what actually worked for me doing exactly that. If you want support alongside it, I&apos;m always happy to <a href="https://www.skool.com/the-catalyst-method-6847/about" target="_blank" rel="noopener noreferrer" style="color:#FFD700;">talk it through in my free Skool group</a>, no pitch, just a real reply.</p>
+    <p style="font-family:'Montserrat',sans-serif;font-size:1rem;font-weight:800;color:#fff;margin:0 0 10px;line-height:1.4;">Can I work through feeling stuck on my own?</p>
+    <p style="color:rgba(255,255,255,0.65);line-height:1.85;margin:0;">I did, and everything on this site is what worked for me doing exactly that. If you want company while you do it, the <a href="https://www.skool.com/the-catalyst-method-6847/about" target="_blank" rel="noopener noreferrer" style="color:#FFD700;">free Skool group</a> has other parents doing the same twenty minutes a day. And if you would rather just talk it through, <a href="/contact" style="color:#FFD700;">send me a message</a> and I will reply myself.</p>
   </div>
 
 </div>
+
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I know if I'm stuck or actually lost?", "acceptedAnswer": {"@type": "Answer", "text": "If you can describe what you want but can't seem to move toward it, that's stuck. If you genuinely don't know what you want, that's closer to lost. Lost usually needs some honest thinking about what matters to you first. Stuck usually needs the weight taken off before anything else will help."}}, {"@type": "Question", "name": "Why do I feel stuck in life as a parent?", "acceptedAnswer": {"@type": "Answer", "text": "I think it is usually capacity, not failure. When the kids are small, the things that kept you steady are the first things to go, because there is no room left for them. Stuck follows from that, quietly. It is a sequence, not a verdict on you, and a smaller version of the practice is always available, even in a full season."}}, {"@type": "Question", "name": "How long does it take to feel unstuck?", "acceptedAnswer": {"@type": "Answer", "text": "I can't give you a timeline, and I'd be wary of anyone who does. For me it was not sudden. It came back in small pieces once the daily practice came back, and I am still doing the work now. Six years of stacked up feelings do not clear in a weekend."}}, {"@type": "Question", "name": "Is feeling stuck the same as depression?", "acceptedAnswer": {"@type": "Answer", "text": "They can look similar and sometimes overlap, but they are not automatically the same thing. If low mood is severe, lasts, or stops you functioning, please speak to your GP, alongside anything you read here. If you are a new parent, your midwife or health visitor can help too. If you are struggling to cope or feel unsafe, call NHS 111 or the Samaritans on 116 123."}}, {"@type": "Question", "name": "Do I need to make a big life change to get unstuck?", "acceptedAnswer": {"@type": "Answer", "text": "Not necessarily, and I'd be careful about a big change made from a stuck, low place. It is hard to tell a real new direction from an escape from feelings you haven't let go of yet. Doing the inner work first usually makes the right next step much clearer."}}, {"@type": "Question", "name": "Can I work through feeling stuck on my own?", "acceptedAnswer": {"@type": "Answer", "text": "I did, and everything on this site is what worked for me doing exactly that. If you want company while you do it, the free Skool group has other parents doing the same twenty minutes a day. And if you would rather just talk it through, send me a message and I will reply myself."}}]}
+</script>
 
 <div style="background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.08);border-radius:14px;padding:24px 28px;margin:40px 0 0;">
   <p style="font-family:'Montserrat',sans-serif;font-size:0.88rem;font-weight:800;color:#fff;margin:0 0 6px;">Written by Harry</p>
@@ -3453,7 +3540,7 @@ export const manualPosts: ManualPost[] = [
 
 <p>Nobody can carry that for long. So you crack, and the crack is not small, because you are not just eating something. You are getting out from under weeks of being policed.</p>
 
-<p>Then you are back to old habits, plus a fresh piece of evidence that you cannot do this.</p>
+<p>Then you are back to old habits, plus a fresh piece of evidence that you cannot do this. Do that enough times and you can end up <a href="/blog/feeling-stuck-in-life" style="color:#FFD700;">feeling stuck in life</a>, knowing exactly what to do and sure you are not the kind of person who does it.</p>
 
 <p>Same story with plans, routines and January resolutions. The pattern is not the plan being wrong. It is the engine being wrong. There is more on why big overhauls collapse in <a href="/blog/micro-habits-vs-big-life-changes" style="color:#FFD700;">micro habits vs big life changes</a>.</p>
 
@@ -10838,7 +10925,7 @@ export const manualPosts: ManualPost[] = [
 
 <p>My first was born about six years ago, and for the six years since, the practice was gone. The meditation, the yoga, all of the inner work. I threw myself into being a parent, and it fell away.</p>
 
-<p>I was stuck in those years. Low mood, going through the motions, further from the person I had become while travelling than I realised.</p>
+<p>I was stuck in those years. Low mood, going through the motions, further from the person I had become while travelling than I realised. I wrote about what <a href="/blog/feeling-stuck-in-life" style="color:#FFD700;">feeling stuck in life</a> actually is, and why parents get there so easily, in its own post.</p>
 
 <p>There was no single dramatic cause. With two kids under school age, the practice was the first thing to go, and stuck followed from it stopping.</p>
 
