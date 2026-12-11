@@ -5,10 +5,11 @@ import BioBlock from '@/components/BioBlock'
 import CtaButtons from '@/components/CtaButtons'
 import RelatedPosts from '@/components/RelatedPosts'
 import PillarCrossLinks from '@/components/PillarCrossLinks'
+import ParentSection from '@/components/ParentSection'
 
 export const metadata: Metadata = {
   title: 'Self-Belief Coaching | Build Unshakable Self-Belief',
-  description: 'Self-belief coaching for people who know what they want but do not trust themselves to go get it. Free, honest, and built from real lived experience.',
+  description: 'Self-belief help for busy parents who know what they want but no longer trust themselves to go and get it. Free, honest, and built from a dad\'s real lived experience.',
   robots: { index: true, follow: true },
   alternates: { canonical: 'https://www.thecatalystmethod.co.uk/self-belief-coaching' },
   openGraph: {
@@ -101,12 +102,18 @@ export default function SelfBeliefCoachingPage() {
             What&apos;s Actually Helped Me Build Mine Back.
           </h2>
           <p style={{ fontSize: '0.95rem', color: 'rgba(255,255,255,0.65)', lineHeight: 1.85, maxWidth: 640, marginBottom: 20 }}>
-            It wasn&apos;t a mindset shift I read once and applied. Before kids, I quit my job and travelled for six months, and meditation and looking inward changed how I saw everything. Then two kids came along, the inner work fell away, and six years later I was stuck and low. Going back to it, through Letting Go, Truth vs Falsehood and The 5am Club, is what actually rebuilt my self-belief. Not one big insight, small repeated proof: noticing the difference between a thought that makes me feel stronger and one that makes me feel smaller, and taking that seriously every day, not just when it&apos;s convenient.
+            It wasn&apos;t a mindset shift I read once and applied. Before kids, my wife and I both quit our jobs and went travelling for six months, and meditation and looking inward changed how I saw everything. Then my first was born, the inner work fell away, and for the six years since I was stuck and low. Going back to it, through Letting Go, Truth vs Falsehood and The 5am Club, is what actually rebuilt my self-belief. Not one big insight, small repeated proof: noticing the difference between a thought that makes me feel stronger and one that makes me feel smaller, and taking that seriously every day, not just when it&apos;s convenient.
           </p>
           <p style={{ fontSize: '0.95rem', color: 'rgba(255,255,255,0.65)', lineHeight: 1.85, maxWidth: 640 }}>
             None of it requires certainty first. That&apos;s the part most people get stuck on. You don&apos;t need to feel sure to start trusting yourself again. You need to start, and let the trust catch up.
           </p>
         </div>
+
+        <ParentSection heading="Self-Belief When You're a Busy Parent">
+          <p style={{ marginBottom: 20 }}>When my first was born, the meditation, the yoga and the reading all fell away. It wasn&apos;t a decision. There just wasn&apos;t room. For the six years after, I doubted myself, felt low, and snapped at my wife and took it out on the kids.</p>
+          <p style={{ marginBottom: 20 }}>I don&apos;t think that was a lack of willpower. Two kids under school age is a real limit on what you have left. The practice was the first thing to go, and my self-belief went with it.</p>
+          <p style={{ margin: 0 }}>What brought it back was small: twenty minutes a day of something that meant something to me, kept as a promise to myself. Self-belief, for me, is just the belief that I&apos;ll do what I said I&apos;d do. I wrote the long version in <Link href="/blog/feeling-stuck-in-life" style={{ color: 'var(--gold)' }}>Feeling Stuck in Life</Link>.</p>
+        </ParentSection>
 
         <div style={{ padding: '64px 0 0' }}>
           <div style={{

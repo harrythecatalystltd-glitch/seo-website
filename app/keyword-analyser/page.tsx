@@ -5,7 +5,8 @@ import KeywordAnalyser from '@/components/KeywordAnalyser'
 export const metadata: Metadata = {
   title: 'Free Keyword Difficulty Checker for UK Small Businesses | The Catalyst Method',
   description: 'Free keyword difficulty checker for UK small businesses. See who is ranking, score competition 0-100, get People Also Ask questions, and get headline ideas ranked by your realistic chance of ranking on Google.',
-  robots: { index: true, follow: true },
+  // Off topic for a busy parents site, so kept but out of search (11 December 2026).
+  robots: { index: false, follow: true },
   alternates: { canonical: 'https://www.thecatalystmethod.co.uk/keyword-analyser' },
   openGraph: {
     type: 'website',

@@ -5,10 +5,11 @@ import BioBlock from '@/components/BioBlock'
 import CtaButtons from '@/components/CtaButtons'
 import RelatedPosts from '@/components/RelatedPosts'
 import PillarCrossLinks from '@/components/PillarCrossLinks'
+import ParentSection from '@/components/ParentSection'
 
 export const metadata: Metadata = {
   title: 'Overcome Self-Doubt Coaching | Self-Doubt to Self-Belief',
-  description: 'Stuck in a loop of self-doubt? Coaching to help you trust your own judgement again. Practical, honest, and free, not just positive thinking.',
+  description: 'Stuck in a loop of self-doubt as a parent? Help to trust your own judgement again. Practical, honest and free, from a dad who has been there.',
   robots: { index: true, follow: true },
   alternates: { canonical: 'https://www.thecatalystmethod.co.uk/overcome-self-doubt-coaching' },
   openGraph: {
@@ -107,6 +108,12 @@ export default function OvercomeSelfDoubtPage() {
             It&apos;s slow, ordinary work. It&apos;s also the only thing that&apos;s actually worked for me.
           </p>
         </div>
+
+        <ParentSection heading="Self-Doubt as a Parent">
+          <p style={{ marginBottom: 20 }}>Parenting is a daily invitation to doubt yourself. Too strict, too soft, doing too little, losing your temper too often. When my kids were small, the doubting voice was loud most days.</p>
+          <p style={{ marginBottom: 20 }}>I think the feeling that you&apos;re a bad parent is a false reality, the same as any other <Link href="/blog/why-not-good-enough-is-a-false-reality" style={{ color: 'var(--gold)' }}>not good enough</Link> thought. It&apos;s built from tiredness and old fears, not evidence. You are enough as you are. For me, the doubt only got quieter once I stopped arguing with it and let it go.</p>
+          <p style={{ margin: 0 }}>If the low feeling won&apos;t lift, or you think it could be postnatal depression, please talk to your GP or health visitor, alongside this.</p>
+        </ParentSection>
 
         <div style={{ padding: '64px 0 0' }}>
           <div style={{

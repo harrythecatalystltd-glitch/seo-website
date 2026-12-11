@@ -89,7 +89,7 @@ Hard requirements, all enforced by the quality gate in Phase 6:
 - At least five internal links, worked into sentences, never "click here". Include the cluster
   pillar named in the plan row, at least two related blog posts, and one standard CTA.
 - Names at least one thing that does not work, or something Harry still gets wrong.
-- No pricing, no booking, no pitch. The free Skool group is the only CTA (since 10 December 2026). No email series sign-up, no `/contact` link or "get in touch", no "Contact Me" buttons, no WhatsApp, no phone number.
+- No pricing, no booking, no pitch. The free Skool group is the only CTA (since 10 December 2026). No email series sign-up. A plain text link to `/contact` is fine (since 11 December 2026), never a button. No "Contact Me" buttons, no WhatsApp, no phone number.
 - Nothing invented. Every personal fact comes from the story bank in Section 3.
 - First person, hedged honestly. "I think", never "research proves".
 
@@ -152,7 +152,7 @@ searches that clearly belong to this post.
   never shorter than it was.
 - **FAQ:** at least five questions, visible text and `FAQPage` schema matching word for word.
   Add the structure from Phase 4 if the post is missing any of it: TL;DR, contents list anchored
-  to every H2, the Skool CTA, the "Written by Harry" box. A refreshed post with an old email series or `/contact` link gets it changed to the Skool group.
+  to every H2, the Skool CTA, the "Written by Harry" box. A refreshed post with an old email series link gets it changed to the Skool group. A `/contact` text link can stay.
 - Everything in Phase 4's hard requirements applies, including the story bank. A refresh is not
   a licence to add new personal detail.
 - `readingTime` updated to body words / 200.

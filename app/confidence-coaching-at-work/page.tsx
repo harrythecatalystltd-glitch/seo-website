@@ -5,10 +5,11 @@ import BioBlock from '@/components/BioBlock'
 import CtaButtons from '@/components/CtaButtons'
 import RelatedPosts from '@/components/RelatedPosts'
 import PillarCrossLinks from '@/components/PillarCrossLinks'
+import ParentSection from '@/components/ParentSection'
 
 export const metadata: Metadata = {
   title: 'Confidence Coaching for Work | Overcome Imposter Syndrome',
-  description: 'Feel like a fraud at work, or stuck and unsure how to move forward? Confidence coaching built for real career situations, not generic self-help.',
+  description: 'Feel like a fraud at work, or like you\'re failing at work and at home? Confidence help for working parents, built for real situations, not generic self-help.',
   robots: { index: true, follow: true },
   alternates: { canonical: 'https://www.thecatalystmethod.co.uk/confidence-coaching-at-work' },
   openGraph: {
@@ -107,6 +108,12 @@ export default function ConfidenceAtWorkPage() {
             None of it is complicated. It just has to be done on purpose, because it won&apos;t happen by accident.
           </p>
         </div>
+
+        <ParentSection heading="Confidence at Work When You're Also a Parent">
+          <p style={{ marginBottom: 20 }}>Plenty of working parents feel like they&apos;re failing at two jobs at once. Half a job at work because of the kids, and half a job at home because of work.</p>
+          <p style={{ marginBottom: 20 }}>My own version was quieter. Twelve years in the same line of work, on and off, and a slow fade I mistook for how work was supposed to feel.</p>
+          <p style={{ margin: 0 }}>I think both feelings are verdicts, not facts. What happened is that you did a day&apos;s work and a day&apos;s parenting with the time you had. The story about failing at both is something your head added on top. If it feels more like <Link href="/blog/burnout-and-self-belief" style={{ color: 'var(--gold)' }}>burnout</Link> and it&apos;s severe, please speak to your GP, alongside anything here.</p>
+        </ParentSection>
 
         <div style={{ padding: '64px 0 0' }}>
           <div style={{

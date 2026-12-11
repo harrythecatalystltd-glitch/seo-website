@@ -2,7 +2,7 @@
 
 **Owner:** Harry · thecatalystmethod.co.uk
 **Status:** Canonical. This document wins over any other brief, skill, or draft.
-**Last updated:** 3 December 2026
+**Last updated:** 11 December 2026
 
 ---
 
@@ -418,6 +418,17 @@ check any new timeline claim against them first.
    - *Truth vs Falsehood* (Hawkins), put life in context, put him properly back on the path.
    - *The 5am Club* (Robin Sharma), turned the first two into an actual daily practice.
 
+   **Three more books Harry has read and recommends (Harry, 10 December 2026).** Not part of the
+   three-book origin story above, so never write them into it or say they pulled him out of the
+   stuck years. They go on the reading list.
+   - *Autobiography of a Yogi*, Paramahansa Yogananda.
+   - *God Talks With Arjuna: The Bhagavad Gita*, Paramahansa Yogananda's translation and commentary.
+   - *The Holy Science*, Swami Sri Yukteswar (Yogananda's own teacher).
+
+   **Where to start, in his words:** *Letting Go* first, then *Autobiography of a Yogi*. No story
+   or reason is confirmed for any of the three, so describe the books plainly and do not say what
+   they did for him. Ask.
+
 9. **Work:** same line of work for **twelve years, on and off, with the travel gap in the
    middle**. Quietly lost interest. No breakdown, no signed-off-sick moment. A slow fade he
    mistook for how work was supposed to feel. This was burnout in its quiet form.
@@ -490,12 +501,47 @@ above, and the strongest tangible outcome the Skool copy has.
 - **20 minutes** meditation focused on letting go (not general clear-your-mind).
 - **20 minutes** yoga.
 - **20 minutes** reading books that help him grow. Not news, not email.
+- **Walking and reading are his every day activities.** He does both, every day (Harry, 9 December
+  2026). Use this when he talks about his own "twenty", for example on Day 2 of the Skool challenge.
+  No duration or time of day is confirmed for the walk, so do not state one.
 - **Fallback:** if the morning is gone, the same work before bed. Twenty minutes of letting-go
   meditation at the end of a hard day keeps the practice alive. This is a valid version, not a
   failure.
 - Meditation method: sit in a chair or on a cushion, hands face up on the lap, eyes closed,
   breathe normally, **count every breath to ten**, then start again. When you lose count, smile
   and go back to one.
+
+### The meditation set up (Harry, 10 December 2026)
+
+Harry's own set up, given for the meditation set up guide (`skool/guides/meditation-setup.html`). He
+wants it used every time someone sits, so they are safe, comfortable, and fully awake and aware of
+what is happening in their body. Two photos of him in each posture are in `skool/guides/img/`.
+
+- **The basics, every time:** back straight, head level, eyes closed and looking upwards, towards
+  the sky. The eyes can feel a little sore at first. To find the direction: open the eyes, look up,
+  then close them.
+- **Why look up:** it is a signal to the brain that you plan to stay awake, because when we go to
+  sleep our eyes go down. This is his reasoning, so write it in his voice, not as science.
+- **Falling asleep** is common when starting out, and a good sign, because you are relaxing. If it
+  happens, open the eyes, still looking upwards, then carry on.
+- **Option 1, what Harry does:** sits on a cushion, a **zafu**. Any cushion works. It tilts the
+  pelvis so the hips and back sit straight and you do not fall backwards. Legs crossed **side by
+  side, not on top of each other**. A cushion under one knee is fine, so you can sit for longer.
+- **Option 2, a chair:** comfortable enough that you will not get a sore bum, with a cushion on it if
+  needed. **Back off the chair, not against it.** Spine straight, arms back, head in straight
+  alignment.
+- **Hands face up on the legs.** This brings the shoulder blades together and makes long sits far
+  more comfortable. **Mandatory, in his words.** Rounded shoulders mean pain in the middle of the
+  shoulders at some point in the sit. **He learned that the hard way.** No more detail than that is
+  confirmed, so do not invent an incident.
+- Set it up right from the start, as you mean to go on. The more you sit, the more comfortable it
+  gets, and the back gets used to it.
+- He said the chair set up means you will not hurt your back or have back issues long term. That is
+  his view, not a health claim. Hedge it in copy and never promise it (Section 7).
+
+**Day 11 matches this (Harry, 10 December 2026).** The Day 11 guide, its video layout and the Classroom
+plan used to say "eyes closed, or look at the floor". All three now say eyes closed, looking up, and Day 11
+points at the set up guide. Never offer "look down" as an option again.
 
 ### The mental state checklist (eight lines, verbatim)
 
@@ -641,9 +687,12 @@ Every long-form post follows this shape:
 2. **TL;DR** box, one dense paragraph, the whole argument in plain terms
 3. **In this article** contents list
 4. H2 sections, each one idea, each ending with something to actually do
-5. One inline CTA block ("Want more of this kind of thing?") pointing at the free email series, or at
-   the free Skool group to start the 30 Day Challenge (allowed since 3 December 2026).
-   No "Contact Me" buttons and no WhatsApp or phone number anywhere (removed 20 October 2026)
+5. One inline CTA block ("Want more of this kind of thing?") pointing at the free Skool group, to start
+   the 30 Day Challenge. The Skool group is the only button. **Since 11 December 2026 a post may also
+   link `/contact` as a plain text link** ("send me a message", "get in touch"), for readers who do not
+   want to join anything. Never a button, never a second CTA block, and the post template already adds
+   one quiet "Rather just send me a message?" line under every post. No email series sign-up, no
+   "Contact Me" buttons and no WhatsApp or phone number anywhere (removed 20 October 2026)
 6. Internal links to at least three other posts, worked into the sentence, never a bare list
 7. **Common questions about X**, a genuine FAQ with honest answers, including the awkward ones
 8. Sign-off: "Written by Harry. Just sharing what has helped me on my own journey."
@@ -683,9 +732,13 @@ Google searchers, not therapy seekers.
 **The Skool group audience: busy parents** (confirmed by Harry, 3 December 2026). The Skool group
 (Section 9) is focused on busy parents, mums and dads, because that is Harry's own story: the six stuck
 years were the parent years. Same method, same beliefs, same voice, aimed at the parent who is stressed,
-overwhelmed, not sleeping, snapping at the people they love and has put themselves last. The website
-audience above is unchanged. The two overlap: a busy parent is usually also the overthinker who feels
-stuck rather than lost.
+overwhelmed, not sleeping, snapping at the people they love and has put themselves last. The two overlap:
+a busy parent is usually also the overthinker who feels stuck rather than lost.
+
+**Since 11 December 2026 the website leads with busy parents too** (Harry: "now we have a specific niche,
+it is still confidence etc but with the frame of busy parents"). The homepage, the four pillar pages and
+the About page speak to parents first. The three problems above stay as the homepage's problem cards,
+framed for a parent. Older posts written for the general overthinker stay as they are.
 
 Show mums and dads. Harry's story is a dad's, and most parents in this space are mums. Never write the
 group as dads only.
@@ -800,7 +853,27 @@ and it is in line with his free promise. To keep it that way:
   was removed from the About page on 3 December 2026 and replaced with "No sales pitch, ever." The blog
   index still says "not to sell you anything" (`app/blog/page.tsx`), which is loose rather than false. Flagged for the next website edit; Harry has
   asked for no website changes for now.
-- The price and the format of the session are not set in this document yet. Do not state them.
+- The price of the session is not set in this document yet. Do not state it.
+- It is one hour, booked through Cal.com (Harry, 9 December 2026): https://cal.com/harry-snape-ytnj1y/1-1-session.
+  Slots are **12pm and 6pm, Monday to Friday** (UK time), no other times. The event is hidden from the public
+  Cal.com page and has no payment attached yet, so the link only goes to people who ask for a session.
+
+**The free 30 Minute Unlock Call** (Harry, 9 December 2026). A free thirty minute call with Harry, listed
+in the Skool Classroom. Cover: `skool/cover/classroom-unlock-call.png`. Free means free, so the same rules
+as everything else apply:
+
+- **It is not a discovery call or a clarity call.** Those are banned above because they exist to lead to a
+  sale. This one never does. It is never used to pitch the paid 1-1 session or The Catalyst 12, during the
+  call or after it.
+- Listed, never pushed. No countdowns, no limited slots, no scarcity, no invites timed to challenge days.
+- It never promises an outcome. "Unlock" means helping someone see what is already there (belief 11), never
+  "I will fix you" or "I will make you happy".
+- "No sales pitch, ever" stays true and stays in the copy.
+- It is booked through **Cal.com** (Harry, 9 December 2026): https://cal.com/harry-snape-ytnj1y/unlock-call.
+  Only one slot is offered, **12pm, Monday to Friday** (UK time), so at most one call a day. No other times.
+
+*Still open:* the Section 10 checklist only allows the weekly tips and the Skool group as CTAs. Until Harry
+says otherwise, the call is not added as a CTA on the website or in posts. It lives in the Classroom.
 
 **The paid 12-week group course** (Harry, 4 December 2026). A paid course in the Skool group's Classroom:
 twelve weeks, a lesson each week plus a live group call with Harry every week. Name: **The Catalyst 12**.
@@ -900,7 +973,10 @@ silently for every user.
 - Mental state checklist guide: https://docs.google.com/document/d/1vdNy0gSSkoDWnzp3MUPr9Eeh_4a-P-Qb/edit?usp=sharing
 
 **The reading list** sits at the end of the challenge. Nine books. Six read, three on Harry's own
-to-read list, and the copy says which is which. **No affiliate links, by decision**, because
+to-read list, and the copy says which is which. **Since 10 December 2026 the full list is twelve books: nine read, three
+to-read**, with Autobiography of a Yogi, God Talks With Arjuna and The Holy Science added, and a
+"start here" of Letting Go then Autobiography of a Yogi. It lives in the Skool PDF
+`skool/guides/reading-list.html`. The website guide and `30-DAY-CHALLENGE-COPY.md` still carry the nine. **No affiliate links, by decision**, because
 earning off a recommendation sits badly next to "I will never sell you anything." Keep book titles
 as plain text.
 
@@ -967,10 +1043,33 @@ Linked from the website since 3 December 2026, every link opening the group's Ab
 - Inside the menu, the About page CTA, the footer's "30 Day Challenge" link, and the homepage line under
   the email sign-up ("Twenty minutes a day, free, in my Skool group with other parents doing it too.").
 
-The menu no longer has Contact or the old "30 Day Challenge" link to the email sign-up page, and the
-footer no longer has Contact. The URL lives in one place, `lib/links.ts`. The `/contact` and
-`/30-day-challenge` pages still exist: a few posts link to `/contact`. Nothing on the homepage links to
-`/30-day-challenge` any more.
+**Since 10 December 2026, every call to action on the website points to the Skool group, and nothing
+else** (Harry: "update the website in general to only point to skool"). The email series sign-up forms
+on the homepage and blog posts, the "Get the Free Email Series" buttons, the menu's Free Email Series
+link, the tool pages' email links, the old challenge sign-up form, and every "get in touch" link to
+`/contact` now go to the Skool group instead. The `/self-belief-email-series`, `/30-day-challenge` and
+`/contact` pages still exist for anyone who lands on them from search or an old link, but nothing on the
+site links to them. The weekly email itself is not cancelled: existing subscribers are untouched, and the
+terms page still describes it. Do not add an email sign-up back to the site without Harry saying so. (The
+contact link came back on 11 December 2026, as a text link only. See below.)
+
+**YouTube** (Harry, 10 December 2026): https://www.youtube.com/@Harrysnape_1. Linked in the site footer and
+listed as `sameAs` in the homepage and About page schema, from `lib/links.ts`. It is a profile link, not a
+call to action: CTAs still go only to the Skool group.
+
+**The contact page is back (Harry, 11 December 2026).** Joining Skool means making an account, which is a
+big ask for a stressed parent who only wants to ask one question. So `/contact` (the form, replied to by
+Harry within one business day) is linked again as the quiet second option: Contact in the menu and footer,
+and a "Rather just send me a message?" text link in the homepage's Talk It Through card, the homepage's final
+CTA, the About page and under every blog post. The Skool group stays the only gold button. The Unlock Call
+is still not a website CTA.
+
+**Pages retired on 11 December 2026:** `/30-day-challenge` (the old MailerLite sign-up) and
+`/self-belief-email-series` now redirect to the homepage challenge section, because both offered the old
+email sign-ups that clash with the Skool group. The full guide at `/30-day-challenge/guide` stays. The
+keyword checker and the two YouTube tools are kept but set to noindex and taken out of the sitemap, because
+they are off topic. The off-topic teachers' post `bringing-classes-rosters-and-schedules-into-one-place` was
+removed and redirects to `/blog`. The URL lives in one place, `lib/links.ts`.
 
 The offer stack's versions of things are **not** used in the group: not "The 30-Day Calm Reset" (it is
 The Catalyst Method 30 Day Challenge), not ten minutes a day (it is twenty, with five only on a genuinely hard day), not a
@@ -1016,7 +1115,8 @@ Run this on every piece before it goes out. Every line must pass.
 **Model**
 - [ ] No pricing, no booking, no pitch, no funnel
 - [ ] "No sales pitch, ever" or equivalent is present
-- [ ] The only CTAs are the free weekly tips and the free Skool group ("Start Your 30 Day Challenge").
+- [ ] The only CTA button is the free Skool group ("Start Your 30 Day Challenge"). A plain text link to
+      `/contact` is allowed (since 11 December 2026), never a button. No email series sign-up.
       No "Contact Me" button, no WhatsApp, no phone number, no link to the paid 1-1 session
 
 **Craft**
@@ -1031,6 +1131,13 @@ Run this on every piece before it goes out. Every line must pass.
 
 | Date | Change |
 |---|---|
+| 11 Dec 2026 | On Harry's instruction, after a whole-site SEO and CTA review. Section 5: the website now leads with busy parents too. Sections 4, 9 and 10: `/contact` is linked again as a quiet text link (menu, footer, homepage, About, under every post), never a button; Skool stays the only CTA button. `/30-day-challenge` and `/self-belief-email-series` redirect to the homepage, the three tools are noindexed, the teachers' rosters post is removed. Parent plan, both pipelines and the post checker changed to match. Homepage, pillar pages and About page reframed for parents. |
+| 10 Dec 2026 | On Harry's instruction. The website points only to the Skool group. Every email series button and form, the menu link, the tool pages' links and every `/contact` link in posts and pages now go to Skool. Section 4 blog structure, Section 9 and the Section 10 CTA line changed to match, along with the weekly blog routine and the post checker. Old pages kept but unlinked. |
+| 10 Dec 2026 | On Harry's instruction. Section 3: three books he has read added to the reading list (Autobiography of a Yogi, Yogananda's God Talks With Arjuna, Sri Yukteswar's The Holy Science), with his start order, Letting Go then Autobiography of a Yogi. The Easwaran Gita stays on the to-read list. Section 9 updated. Built as the Skool reading list PDF. |
+| 10 Dec 2026 | On Harry's instruction. Day 11 changed to match the set up: "Close your eyes and look up" in `skool/guides/build.py` (PDF rebuilt), `skool/challenge-video-layouts.md` and `skool/30-day-challenge-classroom.md`. The Section 3 conflict note closed. |
+| 10 Dec 2026 | On Harry's instruction. Section 3: his meditation set up added (back straight, head level, eyes closed looking up, the zafu with legs side by side, the chair with the back off it, hands face up as a must, and that he learned about rounded shoulders the hard way). Used in the new meditation set up guide PDF. Possible conflict with the Day 11 guide's "or look at the floor" logged, not changed. `LINKEDIN-BIBLE.md` still does not exist, so nothing to mirror. |
+| 9 Dec 2026 | On Harry's instruction. Section 8: a free 30 Minute Unlock Call added to the Skool Classroom, with its cover. Recorded as not a discovery or clarity call: it never leads to a pitch for the 1-1 or The Catalyst 12. Booked through Cal.com (decided the same day). Number of calls not set. Not a website or post CTA until Harry says so. |
+| 9 Dec 2026 | On Harry's instruction. Section 3, the daily practice: walking and reading are his every day activities, and he does both daily. No walk duration confirmed. Used in the Day 2 video layout in `skool/challenge-video-layouts.md`. `LINKEDIN-BIBLE.md` does not exist in the repo yet, so there was nothing to mirror. |
 | 4 Dec 2026 | On Harry's instruction: the "not a trained life coach or counsellor" line is dropped everywhere ("everyone knows that"). Sections 3, 4, 7, 8 and the Section 10 checklist changed, the blog sign-off shortened, and the check in `scripts/check-posts.mjs` and the skool-group-review skill removed. The professional support line, the meditation safety note and "never promise an outcome" all stay. Removed from the Skool copy and the day 1 guide. The live website still has it until it is edited. |
 | 4 Dec 2026 | On Harry's instruction. Section 9: the Skool Classroom gets its own hands-on shape of the 30 Day Challenge (act first, meditation from day 11, letting go on day 21, habits on day 25). His choices: day 30 points only to free next steps, never The Catalyst 12; chat check-ins are "share, not prove"; phone off at 9pm and tidying are top of the habit list, not mandatory. The website and email version keeps the old shape. |
 | 4 Dec 2026 | On Harry's instruction. `30-DAY-CHALLENGE-COPY.md` made ready for the Skool Classroom: the five-minute lines rewritten to belief 21 (twenty every day, five only on a genuinely hard day, and "five every day counts as finishing" removed), the five "Email or WhatsApp" boxes now DM in Skool, the time line says it grows from day 17, days 27 to 30 repeat the day 17 stop signals, and day 31 points at THE WORK and Guided Meditation. Section 9's shrink rule line changed to match. The website guide, FAQ and emails still carry the old wording. |

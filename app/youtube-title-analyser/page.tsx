@@ -5,7 +5,8 @@ import YouTubeAnalyser from '@/components/YouTubeAnalyser'
 export const metadata: Metadata = {
   title: 'Free YouTube Title Analyser for UK Creators | The Catalyst Method',
   description: 'Free YouTube title analyser. See what title patterns dominate the top 10 results for any keyword, spot the gaps, and get 10 ready-to-use title ideas ranked by how crowded the format already is.',
-  robots: { index: true, follow: true },
+  // Off topic for a busy parents site, so kept but out of search (11 December 2026).
+  robots: { index: false, follow: true },
   alternates: { canonical: 'https://www.thecatalystmethod.co.uk/youtube-title-analyser' },
   openGraph: {
     type: 'website',

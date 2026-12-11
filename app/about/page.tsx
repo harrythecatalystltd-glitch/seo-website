@@ -1,17 +1,18 @@
 import type { Metadata } from 'next'
+import Link from 'next/link'
 import SiteNav from '@/components/SiteNav'
 import { SKOOL_URL, YOUTUBE_URL } from '@/lib/links'
 
 export const metadata: Metadata = {
-  title: 'About Me | The Catalyst Method',
-  description: 'Why this site exists: my own story of losing myself, finding the inner work again, and wanting to give back what helped me. Free, always.',
+  title: 'About Harry | A Dad Who Got Stuck and Found a Way Back',
+  description: 'Six stuck years as a busy parent: stressed, low and snapping at the people I love. What got me out, and why I give it all away for free.',
   robots: { index: true, follow: true },
   alternates: { canonical: 'https://www.thecatalystmethod.co.uk/about' },
   openGraph: {
     type: 'website',
     url: 'https://www.thecatalystmethod.co.uk/about',
-    title: 'About Me | The Catalyst Method',
-    description: 'Why this site exists: my own story of losing myself, finding the inner work again, and wanting to give back what helped me.',
+    title: 'About Harry | A Dad Who Got Stuck and Found a Way Back',
+    description: 'Six stuck years as a busy parent, what got me out, and why I give it all away for free.',
     images: [{ url: 'https://www.thecatalystmethod.co.uk/harry.png' }],
     siteName: 'The Catalyst Method',
   },
@@ -29,7 +30,7 @@ const schema = {
       email: 'hey@thecatalystmethod.co.uk',
       image: 'https://www.thecatalystmethod.co.uk/harry.png',
       sameAs: [YOUTUBE_URL, SKOOL_URL],
-      description: 'Shares free tips on confidence, self-belief and letting go of the thoughts that keep people stuck, drawn from his own experience with inner work rather than formal training.',
+      description: 'A UK dad of two who shares free help for busy parents on confidence, self-belief and letting go of the thoughts that keep people stuck, drawn from his own experience with inner work rather than formal training.',
     },
     {
       '@type': 'AboutPage',
@@ -117,16 +118,22 @@ export default function AboutPage() {
             Somewhere in those six months, meditation and looking inward instead of outward changed how I saw everything. I came home wanting to experience life, not just live it.
           </p>
           <p style={{ marginBottom: 24 }}>
-            Then I had two kids. I threw myself into being a parent, and the inner work, the meditation, the yoga, all of it, fell away while I focused on them.
+            Then my first was born, and about three years later my second. I threw myself into being a parent, and the inner work, the meditation, the yoga, all of it, fell away.
           </p>
           <p style={{ marginBottom: 24 }}>
-            About six years later, I was stuck. Low mood, going through the motions, further from that person I&apos;d become while travelling than I realised.
+            For the six years since my first was born, the practice was gone, and I was stuck. Stressed and overwhelmed. A busy brain I didn&apos;t know how to clear. Low, doubting myself, not sleeping well. I snapped at my wife and took it out on the kids. I was further from the person I&apos;d become while travelling than I realised.
+          </p>
+          <p style={{ marginBottom: 24 }}>
+            I don&apos;t think that was a lack of willpower. Two kids under school age is a real limit on what you have left, and the practice was the first thing to go. It&apos;s only now we&apos;re out of the toddler years that I&apos;ve had the room to take real action again.
           </p>
           <p style={{ marginBottom: 24 }}>
             So I went back to it. Back to meditation and looking inward, trying to reach a higher level of happiness, get back to enjoying life, and let go of the ego that had built back up.
           </p>
           <p style={{ marginBottom: 24 }}>
             That&apos;s when I read <em>Letting Go</em>. It changed my whole perspective on life. Then <em>Truth vs Falsehood</em>, which put me properly back on the path of working on myself.
+          </p>
+          <p style={{ marginBottom: 24 }}>
+            Meditation, letting go and a few positive daily habits are what got it sorted. I&apos;m much happier and calmer now. I&apos;m present with the kids, and I often feel joy at the small things. I&apos;m still doing the work, every day.
           </p>
         </div>
       </section>
@@ -247,6 +254,9 @@ export default function AboutPage() {
               Start Your 30 Day Challenge
             </a>
           </div>
+          <p style={{ fontSize: '0.88rem', color: 'rgba(255,255,255,0.55)', marginTop: 22, marginBottom: 0, position: 'relative' }}>
+            Rather just send me a message? <Link href="/contact" style={{ color: 'var(--gold)', fontWeight: 600, textDecoration: 'none' }}>I reply myself →</Link>
+          </p>
         </div>
       </section>
     </>

@@ -237,12 +237,13 @@ function checkPost(post, routes, allSlugs) {
       break
     }
   }
-  // Since 10 December 2026 every CTA points at the Skool group, and nothing else (bible, Section 9).
+  // The Skool group is the only CTA button (bible, Section 9). Since 11 December 2026 a plain text link
+  // to /contact is allowed again, so only the retired email sign-up pages fail here.
   if (!/skool\.com\/the-catalyst-method-6847/.test(html)) {
     fails.push('Skool group CTA missing.')
   }
-  if (/self-belief-email-series|href=["']\/contact["'\/]|href=["']\/30-day-challenge["'\/]/.test(html)) {
-    fails.push('Link to the email series, /contact or /30-day-challenge found. The site points only to the Skool group since 10 December 2026.')
+  if (/self-belief-email-series|href=["']\/30-day-challenge["'\/]/.test(html)) {
+    fails.push('Link to the email series or /30-day-challenge found. Both redirect to the homepage since 11 December 2026.')
   }
   if (/>\s*Contact Me\s*</i.test(html) || /whatsapp|wa\.me/i.test(html)) {
     fails.push('Contact Me button or WhatsApp found. Both were removed from the site on 20 October 2026.')

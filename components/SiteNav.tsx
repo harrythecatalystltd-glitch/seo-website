@@ -48,6 +48,10 @@ export default function SiteNav() {
           <BoltIcon />
           Blog
         </Link>
+        <Link href="/contact" className="nav-link" onClick={() => setOpen(false)}>
+          <BoltIcon />
+          Contact
+        </Link>
         <a
           href={SKOOL_URL}
           className="nav-link nav-cta"

@@ -30,7 +30,7 @@ export default function ConditionalFooter() {
           ))}
         </div>
         <div style={{ display: 'flex', justifyContent: 'center', gap: '24px', flexWrap: 'wrap' as const, marginBottom: '14px' }}>
-          {([['/', 'Home'], ['/about', 'About'], ['/blog', 'Blog'], [SKOOL_URL, '30 Day Challenge'], [YOUTUBE_URL, 'YouTube']] as [string, string][]).map(([href, label]) => (
+          {([['/', 'Home'], ['/about', 'About'], ['/blog', 'Blog'], ['/contact', 'Contact'], [SKOOL_URL, '30 Day Challenge'], [YOUTUBE_URL, 'YouTube']] as [string, string][]).map(([href, label]) => (
             <a key={href} href={href} {...(href.startsWith('http') ? { target: '_blank', rel: 'noopener noreferrer' } : {})} style={{ color: 'rgba(255,255,255,0.45)', textDecoration: 'none', fontSize: '0.8rem', fontWeight: 600, fontFamily: "'Montserrat', sans-serif", letterSpacing: '0.06em', textTransform: 'uppercase' as const }}>
               {label}
             </a>

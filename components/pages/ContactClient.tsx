@@ -78,12 +78,13 @@ export default function ContactClient() {
         <div className="hero-inner">
           <div className="brand-tag">
             <svg viewBox="0 0 18 30"><path fill="currentColor" d={BOLT} /></svg>
-            The Catalyst Method | Get In Touch
+            Just Send Me a Message
           </div>
-          <h1>Talk to Me About<br /><em>Confidence &amp; Self-Belief</em></h1>
+          <h1>Stretched Thin?<br /><em>Just Send Me a Message.</em></h1>
           <p className="subtitle">
-            Stuck overthinking a decision, or just want a second opinion?
-            Fill in the form and I&apos;ll reply myself within one business day.
+            No group to join and nothing to sign up for. Tell me what&apos;s going on, whether
+            it&apos;s the snapping, the overwhelm or just feeling a bit lost as a parent, and
+            I&apos;ll reply myself within one business day. No sales pitch, ever.
           </p>
         </div>
       </section>
@@ -96,7 +97,7 @@ export default function ContactClient() {
           {[
             { icon: '⚡', label: 'Response time', value: 'Within 1 business day' },
             { icon: '📍', label: 'Based in', value: 'United Kingdom' },
-            { icon: '✉', label: 'Email us direct', value: 'hey@thecatalystmethod.co.uk' },
+            { icon: '✉', label: 'Email me direct', value: 'hey@thecatalystmethod.co.uk' },
           ].map(item => (
             <div key={item.label} className="contact-info-item">
               <span className="contact-info-icon">{item.icon}</span>
@@ -132,7 +133,7 @@ export default function ContactClient() {
             <>
               <div className="contact-card-header">
                 <h2>Send Me a Message</h2>
-                <p>Tell me what&apos;s going on and what you&apos;d find helpful.</p>
+                <p>A few lines is plenty. Write it how you&apos;d say it to a friend.</p>
               </div>
 
               <form onSubmit={submit} noValidate className="contact-form">
@@ -190,7 +191,7 @@ export default function ContactClient() {
                     <><svg viewBox="0 0 18 30" width="11"><path fill="currentColor" d={BOLT} /></svg>Send My Message</>
                   )}
                 </button>
-                <p className="contact-privacy">We&apos;ll never share your details. One reply, no spam.</p>
+                <p className="contact-privacy">I&apos;ll never share your details. A real reply from me, not a funnel.</p>
               </form>
             </>
           )}

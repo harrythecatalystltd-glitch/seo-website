@@ -5,7 +5,8 @@ import YouTubeDescriptionGenerator from '@/components/YouTubeDescriptionGenerato
 export const metadata: Metadata = {
   title: 'Free YouTube Description Generator | The Catalyst Method',
   description: 'Free YouTube description generator. Paste your video title and tags and get a complete, SEO-optimised YouTube description — with above-the-fold preview, timestamps placeholder, and hashtags — ready to copy and paste.',
-  robots: { index: true, follow: true },
+  // Off topic for a busy parents site, so kept but out of search (11 December 2026).
+  robots: { index: false, follow: true },
   alternates: { canonical: 'https://www.thecatalystmethod.co.uk/youtube-description-generator' },
   openGraph: {
     type: 'website',

@@ -7,12 +7,12 @@ import { manualPosts } from '@/lib/manual-posts'
 import { SEOBOT_DATE_OVERRIDES } from '@/lib/seobot-overrides'
 import { RELEVANT_SEOBOT_SLUGS } from '@/lib/relevant-blog-slugs'
 
-// Every call to action on the site points at the Skool group (CONTENT-BIBLE.md, Section 9). SeoBot
-// articles arrive as HTML from its API, so any old email series or contact link in them is
-// rewritten here as well.
+// The Skool group is the site's only CTA button (CONTENT-BIBLE.md, Section 9). SeoBot articles
+// arrive as HTML from its API, so any old email series or challenge sign-up link in them is
+// rewritten here. /contact links are left alone: the contact page is linked again since 11 December 2026.
 function pointLinksAtSkool(html: string): string {
   return html.replace(
-    /href=(["'])\/(?:self-belief-email-series|contact|30-day-challenge)\/?\1/g,
+    /href=(["'])\/(?:self-belief-email-series|30-day-challenge)\/?\1/g,
     `href="${SKOOL_URL}" target="_blank" rel="noopener noreferrer"`,
   )
 }
@@ -167,12 +167,20 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
     description: article.description,
     image: absoluteImageUrl(article.image),
     url: `https://www.thecatalystmethod.co.uk/blog/${slug}`,
-    // Posts from March 2026 onwards carry no date, so Google has none to show in results
-    ...(article.publishedAt && article.publishedAt < '2026-03-01' && {
+    // Every post carries its real dates (the pre-March 2026 rule only ever applied to SeoBot
+    // dates, which lib/seobot-overrides.ts already handles). Refreshes set updatedAt, which
+    // becomes dateModified here (11 December 2026).
+    ...(article.publishedAt && {
       datePublished: article.publishedAt,
       dateModified: article.updatedAt || article.publishedAt,
     }),
-    author: { '@type': 'Organization', name: 'The Catalyst Method' },
+    // A named person, linked to the About page's Person schema, rather than the business.
+    author: {
+      '@type': 'Person',
+      '@id': 'https://www.thecatalystmethod.co.uk/#person',
+      name: 'Harry',
+      url: 'https://www.thecatalystmethod.co.uk/about',
+    },
     publisher: {
       '@type': 'Organization',
       name: 'The Catalyst Method',
@@ -250,6 +258,10 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
               <svg viewBox="0 0 18 30" aria-hidden="true"><path d="M13 0L3 16h6L4 30 16 13h-6z" /></svg>
               Start Your Free 30 Day Challenge
             </a>
+            <p style={{ fontSize: '0.82rem', color: 'rgba(255,255,255,0.5)', marginTop: '18px', marginBottom: 0 }}>
+              Rather just send me a message?{' '}
+              <Link href="/contact" style={{ color: 'var(--gold)', fontWeight: 600, textDecoration: 'none' }}>I reply myself →</Link>
+            </p>
           </div>
 
           <div style={{ marginTop: '32px', paddingTop: '24px', borderTop: '1px solid rgba(255,255,255,0.1)' }}>

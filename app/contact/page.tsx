@@ -2,15 +2,15 @@ import type { Metadata } from 'next'
 import ContactClient from '@/components/pages/ContactClient'
 
 export const metadata: Metadata = {
-  title: 'Contact The Catalyst Method | Confidence & Self-Belief Coaching',
-  description: 'Get in touch about confidence, self-belief or decision-making coaching. No sales pitch, just a real reply.',
+  title: 'Contact Harry | The Catalyst Method',
+  description: 'Stressed, overwhelmed or snapping more than you want to? Send me a message and I will reply myself within one business day. No sales pitch, ever.',
   robots: { index: true, follow: true },
   alternates: { canonical: 'https://www.thecatalystmethod.co.uk/contact' },
   openGraph: {
     type: 'website',
     url: 'https://www.thecatalystmethod.co.uk/contact',
-    title: 'Contact The Catalyst Method | Confidence & Self-Belief Coaching',
-    description: 'Get in touch about confidence, self-belief or decision-making coaching. No sales pitch, just a real reply.',
+    title: 'Contact Harry | The Catalyst Method',
+    description: 'Send me a message and I will reply myself within one business day. No sales pitch, ever.',
     images: [{ url: 'https://www.thecatalystmethod.co.uk/mainlogo.png' }],
     siteName: 'The Catalyst Method',
   },
@@ -34,7 +34,7 @@ export default function ContactPage() {
         '@id': 'https://www.thecatalystmethod.co.uk/contact',
         url: 'https://www.thecatalystmethod.co.uk/contact',
         name: 'Contact The Catalyst Method',
-        description: 'Get in touch with The Catalyst Method about confidence, self-belief and decision-making coaching.',
+        description: 'Send Harry a message. A real reply within one business day, no sales pitch.',
         publisher: { '@id': 'https://www.thecatalystmethod.co.uk/#organization' },
       },
       {

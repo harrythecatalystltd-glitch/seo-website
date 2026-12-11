@@ -4,24 +4,28 @@ import SiteNav from '@/components/SiteNav'
 import BioBlock from '@/components/BioBlock'
 import { SKOOL_URL, YOUTUBE_URL } from '@/lib/links'
 import { getRelevantArticles } from '@/lib/get-relevant-articles'
+import { manualPosts } from '@/lib/manual-posts'
+
+// The busy parents hub post. Linked from the homepage only once the parent run has published it.
+const PARENT_HUB = manualPosts.find(p => p.slug === 'overwhelmed-as-a-parent')
 
 export const metadata: Metadata = {
-  title: 'Confidence & Self-Belief Coaching | The Catalyst Method',
-  description: 'Confidence and self-belief coaching for people who overthink every decision. Start with a free 30 Day Challenge. No sales pitch, ever.',
+  title: 'Confidence & Calm for Busy Parents | The Catalyst Method',
+  description: 'Stressed, overwhelmed, snapping more than you want to? Free confidence and self-belief help for busy mums and dads, from a dad who has been there.',
   robots: { index: true, follow: true },
   alternates: { canonical: 'https://www.thecatalystmethod.co.uk/' },
   openGraph: {
     type: 'website',
     url: 'https://www.thecatalystmethod.co.uk/',
-    title: 'Confidence & Self-Belief Coaching | The Catalyst Method',
-    description: 'Confidence and self-belief coaching for people who overthink every decision. A free 30 Day Challenge, no sales pitch.',
-    images: [{ url: 'https://www.thecatalystmethod.co.uk/og', width: 1200, height: 630, alt: 'The Catalyst Method, confidence and self-belief coaching' }],
+    title: 'Confidence & Calm for Busy Parents | The Catalyst Method',
+    description: 'Free confidence and self-belief help for busy mums and dads, from a dad who has been there. A free 30 Day Challenge, no sales pitch.',
+    images: [{ url: 'https://www.thecatalystmethod.co.uk/og', width: 1200, height: 630, alt: 'The Catalyst Method, confidence and calm for busy parents' }],
     siteName: 'The Catalyst Method',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Confidence & Self-Belief Coaching | The Catalyst Method',
-    description: 'Confidence and self-belief coaching for people who overthink every decision. A free 30 Day Challenge, no sales pitch.',
+    title: 'Confidence & Calm for Busy Parents | The Catalyst Method',
+    description: 'Free confidence and self-belief help for busy mums and dads, from a dad who has been there. A free 30 Day Challenge, no sales pitch.',
     images: ['https://www.thecatalystmethod.co.uk/og'],
   },
 }
@@ -38,7 +42,7 @@ const schema = {
       url: 'https://www.thecatalystmethod.co.uk',
       logo: { '@type': 'ImageObject', url: 'https://www.thecatalystmethod.co.uk/mainlogo.png' },
       email: 'hey@thecatalystmethod.co.uk',
-      description: 'Confidence and self-belief coaching for people who overthink every decision.',
+      description: 'Free confidence and self-belief help for busy parents who feel stressed, overwhelmed and stuck.',
       areaServed: { '@type': 'Country', name: 'United Kingdom' },
       sameAs: [YOUTUBE_URL, SKOOL_URL],
     },
@@ -73,12 +77,12 @@ export default async function HomePage() {
         <div className="hero-inner">
           <div className="brand-tag">
             <svg viewBox="0 0 18 30"><path fill="currentColor" d={BOLT} /></svg>
-            Confidence &amp; Self-Belief Coaching
+            Confidence &amp; Self-Belief for Busy Parents
           </div>
 
-          <h1>Confidence &amp; Self-Belief Coaching for People Who <em>Overthink</em> Every Decision.</h1>
+          <h1>Confidence &amp; Calm for Busy Parents Who Feel <em>Stretched Thin.</em></h1>
           <p className="subtitle" style={{ marginBottom: 38 }}>
-            Coaching for people who second-guess every decision. Start with my free 30 Day Challenge, twenty minutes a day.
+            For six years after my first was born I was stressed, doubting myself, snapping at my wife and taking it out on the kids. This is what helped me. Start with my free 30 Day Challenge, twenty minutes a day.
           </p>
 
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: 14, justifyContent: 'center' }}>
@@ -90,6 +94,7 @@ export default async function HomePage() {
 
           <div className="input-meta" style={{ marginTop: 28 }}>
             <span className="input-meta-item">Free 30 Day Challenge</span>
+            <span className="input-meta-item">For mums and dads</span>
             <span className="input-meta-item">No sales pitch</span>
           </div>
         </div>
@@ -135,7 +140,7 @@ export default async function HomePage() {
                 &ldquo;Great content, really helpful to me personally in a time when I felt stuck and low. Can&apos;t thank them enough, and all for free!&rdquo;
               </p>
               <p style={{ fontSize: '0.72rem', color: 'rgba(255,215,0,0.4)', marginTop: 6 }}>
-                — Stresslessedu Education, Google Review
+                Stresslessedu Education, Google Review
               </p>
             </div>
           </div>
@@ -148,16 +153,16 @@ export default async function HomePage() {
             Sound Familiar?
           </div>
           <h2 style={{ fontFamily: "'Montserrat',sans-serif", fontSize: 'clamp(1.5rem,3.5vw,2.3rem)', fontWeight: 900, letterSpacing: '-0.03em', lineHeight: 1.1, marginBottom: 16 }}>
-            Why You Keep <em>Talking Yourself Out of It.</em>
+            Why It All Feels <em>So Heavy Right Now.</em>
           </h2>
           <p style={{ fontSize: '0.95rem', color: 'rgba(255,255,255,0.58)', lineHeight: 1.82, maxWidth: 560, marginBottom: 44 }}>
-            Here&apos;s what I actually think is going on, based on what pulled me out of six stuck years myself. Not a diagnosis, just my honest read on it.
+            Here&apos;s what I actually think is going on, based on my own six stuck years as a parent. Not a diagnosis, just my honest read on it.
           </p>
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: 12 }}>
             {[
-              { n: '01', title: 'You Overthink Every Decision', text: 'I think this is your mind defending a position, needing to be certain, needing to be right, rather than actually weighing the choice. That need for certainty is a feeling you haven’t let go of yet, not a fact about the decision. The moment you stop needing to be certain first is the moment you can move.', href: '/overthinking-and-decision-coaching' },
-              { n: '02', title: 'Self-Doubt Drowns Out What You Know', text: 'I think self-doubt is a false reality, not a true one, a leftover perspective built from old fears rather than evidence about who you are. The truth is steadier than the doubt makes it feel: you are enough as you are. You only start to feel that once you let the doubt go instead of arguing with it.', href: '/overcome-self-doubt-coaching' },
-              { n: '03', title: 'You Feel Stuck, Not Lost', text: 'I think stuck happens when you stop doing the daily work of letting go, so the negative quietly piles up until it is running the show. I lived this for six years. It wasn’t one big problem, just small feelings I never released, stacking until moving felt impossible.', href: '/self-belief-coaching' },
+              { n: '01', title: 'Your Head Never Switches Off', text: 'Every decision, from what is for tea to the school form, gets turned over again and again. I think this is your mind needing to be certain and needing to be right, rather than actually weighing the choice. That need is a feeling you haven’t let go of yet, not a fact about the decision. I had a busy brain I didn’t know how to clear.', href: '/overthinking-and-decision-coaching' },
+              { n: '02', title: 'You Doubt Yourself as a Parent', text: 'I think self-doubt is a false reality, a leftover perspective built from old fears rather than evidence about who you are. The feeling that you are getting it all wrong is loud, but loud is not the same as true. You are enough as you are. You start to feel that once you let the doubt go instead of arguing with it.', href: '/overcome-self-doubt-coaching' },
+              { n: '03', title: 'You Feel Stuck, Not Lost', text: 'When my kids were small, the meditation and everything that kept me steady was the first thing to go. Stuck followed. Small feelings I never let go of stacked up until they were running the show. That is a full life, not a flaw in you, and drift is reversible.', href: '/self-belief-coaching' },
             ].map(c => (
               <div key={c.n} style={{ background: 'rgba(255,255,255,0.05)', border: '1.5px solid rgba(255,255,255,0.1)', borderRadius: 14, padding: '28px 22px' }}>
                 <div style={{ fontFamily: "'Montserrat',sans-serif", fontSize: '0.62rem', fontWeight: 800, letterSpacing: '0.14em', textTransform: 'uppercase', color: 'var(--gold)', marginBottom: 14 }}>{c.n}</div>
@@ -168,6 +173,17 @@ export default async function HomePage() {
             ))}
           </div>
         </div>
+
+        {/* ── PARENT HUB (shows once published) ── */}
+        {PARENT_HUB && (
+          <div style={{ padding: '40px 0 0' }}>
+            <Link href={`/blog/${PARENT_HUB.slug}`} style={{ display: 'block', textDecoration: 'none', color: 'inherit', background: 'rgba(255,215,0,0.06)', border: '1.5px solid rgba(255,215,0,0.32)', borderRadius: 14, padding: '24px 22px' }}>
+              <div style={{ fontFamily: "'Montserrat',sans-serif", fontSize: '0.62rem', fontWeight: 800, letterSpacing: '0.14em', textTransform: 'uppercase', color: 'var(--gold)', marginBottom: 10 }}>Start here if you&apos;re a parent</div>
+              <div style={{ fontFamily: "'Montserrat',sans-serif", fontSize: '1.05rem', fontWeight: 800, lineHeight: 1.3, marginBottom: 8 }}>{PARENT_HUB.title}</div>
+              <span style={{ fontSize: '0.8rem', color: 'var(--gold)', fontWeight: 700 }}>Read it →</span>
+            </Link>
+          </div>
+        )}
 
         {/* ── FLAGSHIP: 3 BOOKS ── */}
         <div style={{ padding: '76px 0 0' }}>
@@ -222,7 +238,7 @@ export default async function HomePage() {
 
         {/* ── ABOUT ME ── */}
         <div style={{ padding: '76px 0 0' }}>
-          <BioBlock reason="A few years ago I got stuck, low mood, going through the motions, and went back to the inner work that had changed me once before. This site is what came out of it. Free, always, because giving this away is part of my own journey too." />
+          <BioBlock reason="When my kids were small I got stuck. Stressed, low, short with the people I love. Meditation, letting go and a few positive daily habits got it sorted, and I&apos;m still doing the work. This site is what came out of it. Free, always, because giving this away is part of my own journey too." />
         </div>
 
         {/* ── HOW I CAN HELP ── */}
@@ -235,7 +251,7 @@ export default async function HomePage() {
             Two Ways to <em>Get Started.</em>
           </h2>
           <p style={{ fontSize: '0.95rem', color: 'rgba(255,255,255,0.58)', lineHeight: 1.82, maxWidth: 560, marginBottom: 44 }}>
-            No products to buy and no pressure. Start the free challenge, and message me in the group whenever you want a second opinion or some real support.
+            No products to buy and no pressure. Start the free challenge with other parents, or just send me a message.
           </p>
 
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(290px, 1fr))', gap: 16 }}>
@@ -243,7 +259,7 @@ export default async function HomePage() {
               <div style={{ fontFamily: "'Montserrat',sans-serif", fontSize: '0.66rem', fontWeight: 800, letterSpacing: '0.14em', textTransform: 'uppercase', color: 'var(--gold)', marginBottom: 10 }}>Free</div>
               <div style={{ fontFamily: "'Montserrat',sans-serif", fontSize: '1.4rem', fontWeight: 900, letterSpacing: '-0.02em', marginBottom: 10 }}>The 30 Day Challenge</div>
               <p style={{ fontSize: '0.85rem', color: 'rgba(255,255,255,0.6)', lineHeight: 1.78, marginBottom: 20 }}>
-                One small thing every day for thirty days, in my free Skool group. Practical steps you can use the same day, not theory.
+                One small thing every day for thirty days, in my free Skool group, built for busy parents. Practical steps you can use the same day, not theory.
               </p>
               <ul style={{ listStyle: 'none', margin: '0 0 26px', padding: 0, flex: 1 }}>
                 {['Twenty minutes a day', 'A short video and guide for each step', 'Free, with no sales pitch, ever'].map(f => (
@@ -263,7 +279,7 @@ export default async function HomePage() {
               <div style={{ fontFamily: "'Montserrat',sans-serif", fontSize: '0.66rem', fontWeight: 800, letterSpacing: '0.14em', textTransform: 'uppercase', color: 'rgba(255,255,255,0.5)', marginBottom: 10 }}>Direct</div>
               <div style={{ fontFamily: "'Montserrat',sans-serif", fontSize: '1.4rem', fontWeight: 900, letterSpacing: '-0.02em', marginBottom: 10 }}>Talk It Through With Me</div>
               <p style={{ fontSize: '0.85rem', color: 'rgba(255,255,255,0.6)', lineHeight: 1.78, marginBottom: 20 }}>
-                If you want to talk something through, DM me in the Skool group. No sales script, just a real reply from me.
+                If you&apos;d rather not join anything, send me a message and I&apos;ll reply myself, usually within one business day. Already in the Skool group? DM me there.
               </p>
               <ul style={{ listStyle: 'none', margin: '0 0 26px', padding: 0, flex: 1 }}>
                 {['A real reply, not a funnel', 'We figure out what’s actually blocking you', 'No pressure, no obligation'].map(f => (
@@ -273,6 +289,9 @@ export default async function HomePage() {
                   </li>
                 ))}
               </ul>
+              <Link href="/contact" style={{ fontSize: '0.88rem', color: 'var(--gold)', fontWeight: 700, textDecoration: 'none', textAlign: 'center' }}>
+                Send me a message →
+              </Link>
             </div>
           </div>
         </div>
@@ -338,6 +357,9 @@ export default async function HomePage() {
                   Start Your Free 30 Day Challenge
                 </a>
               </div>
+              <p style={{ fontSize: '0.85rem', marginTop: 18, marginBottom: 0 }}>
+                Rather just send me a message? <Link href="/contact" style={{ color: 'var(--gold)', fontWeight: 600, textDecoration: 'none' }}>I reply myself →</Link>
+              </p>
             </div>
           </div>
         </div>

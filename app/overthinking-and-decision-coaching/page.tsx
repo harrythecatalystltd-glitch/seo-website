@@ -5,10 +5,11 @@ import BioBlock from '@/components/BioBlock'
 import CtaButtons from '@/components/CtaButtons'
 import RelatedPosts from '@/components/RelatedPosts'
 import PillarCrossLinks from '@/components/PillarCrossLinks'
+import ParentSection from '@/components/ParentSection'
 
 export const metadata: Metadata = {
   title: 'Overthinking Coach | Stop Second-Guessing Every Decision',
-  description: 'Coaching for people stuck overthinking every decision, big or small. Learn to trust your judgement and move forward, without needing to fix every worry first.',
+  description: 'Stuck overthinking every decision, from the school form to your career? Help for busy parents to trust their judgement and move forward, without fixing every worry first.',
   robots: { index: true, follow: true },
   alternates: { canonical: 'https://www.thecatalystmethod.co.uk/overthinking-and-decision-coaching' },
   openGraph: {
@@ -107,6 +108,12 @@ export default function OverthinkingCoachingPage() {
             Needing to be certain almost always makes me feel smaller. That&apos;s usually the sign I&apos;m not actually deciding anymore. I&apos;m just defending a position.
           </p>
         </div>
+
+        <ParentSection heading="Overthinking as a Parent">
+          <p style={{ marginBottom: 20 }}>Becoming a parent multiplies the decisions. Food, sleep, school, screens, whose turn it is. When I was in the thick of it I had a busy brain I didn&apos;t know how to clear, and every small choice felt like it might be the wrong one.</p>
+          <p style={{ marginBottom: 20 }}>I think a lot of that is the same need for certainty, just with higher stakes attached. There&apos;s rarely a perfect answer with kids, so waiting to feel sure means waiting forever.</p>
+          <p style={{ margin: 0 }}>What helped me was letting the worried feeling go first, then making the call with what I actually knew. It took me weeks of practice, and I still don&apos;t always manage it. If your head feels full by tea time, <Link href="/blog/decision-fatigue-explained" style={{ color: 'var(--gold)' }}>decision fatigue</Link> might be part of it.</p>
+        </ParentSection>
 
         <div style={{ padding: '64px 0 0' }}>
           <div style={{

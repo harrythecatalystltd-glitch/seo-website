@@ -43,7 +43,7 @@ for the plan to be topped up. Refill it by running fresh keyword research agains
 - **Every post carries the personal angle.** The differentiator found in both rounds of
   keyword research is that nobody else in this niche writes from lived experience with a
   named method. A post that could have been written by any coach has missed the point.
-- **Nothing is sold.** The free Skool group is the only CTA (since 10 December 2026). No email series sign-up, no `/contact` link, no "Contact Me" buttons, no WhatsApp, no phone number.
+- **Nothing is sold.** The free Skool group is the only CTA (since 10 December 2026). No email series sign-up. A plain text link to `/contact` is fine (since 11 December 2026), never a button. No "Contact Me" buttons, no WhatsApp, no phone number.
 
 ---
 
@@ -59,6 +59,7 @@ the refresh worked.
 | refreshed 2026-12-11 | `what-is-self-belief` | what is self-belief | 192 impressions, 1 click, position 8.2 | Fails the gate on one FAQ answer that does not match its schema. Fix that. Rework title and description for clicks. Add a plain section on self-belief vs confidence, it ranks 9 for "belief vs confidence". |
 | queued | `map-of-consciousness-explained-simply` | map of consciousness | 186 impressions, 1 click, position 6.9 | Only 1,085 words, no FAQ schema, meta description 217 characters. 305 impressions at position 11 over 120 days for "map of consciousness", plus "hawkins ladder". Section 7 applies hard: not science, no numbers for people, no muscle testing. |
 | queued | `first-instinct-or-think-it-through` | first instinct meaning | 107 impressions, 0 clicks, position 7 | Passes the gate. Zero clicks from page one is a title and description problem. Answer "what does first instinct mean" in plain words near the top. |
+| queued | `feeling-stuck-in-life` | feeling stuck in life | 1,540 impressions, 1 click, position 70.7 (90 days, taken 11 December 2026, not 28) | **Exception to the 5 to 15 rule, agreed by Harry 11 December 2026**, because it has the most demand on the site and ranks far too low. Re-angle for busy parents: the six stuck years were the parent years, so use the bible's stuck years symptoms and "What changed" lists, belief 24 (capacity, not failure), and link the parent hub `overwhelmed-as-a-parent` if live. Keep it for anyone stuck, not parents only. Check the title against what ranks on page one. |
 
 Statuses: `queued`, `refreshed YYYY-MM-DD`, `blocked: reason`, `skip`.
 

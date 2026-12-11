@@ -14,6 +14,11 @@ const nextConfig: NextConfig = {
   },
   async redirects() {
     return [
+      // Retired 11 December 2026: both offered the old email sign-ups, which clash with the Skool group.
+      { source: '/30-day-challenge', destination: '/#challenge', permanent: true },
+      { source: '/self-belief-email-series', destination: '/#challenge', permanent: true },
+      // Off-topic teachers' post, removed 11 December 2026.
+      { source: '/blog/bringing-classes-rosters-and-schedules-into-one-place', destination: '/blog', permanent: true },
       {
         source: '/refunds-policy',
         destination: '/terms-and-conditions',
