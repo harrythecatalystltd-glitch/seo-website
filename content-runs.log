@@ -502,3 +502,12 @@ Section 10: pass.
   Skipped or blocked: none. content-research/reddit-parenting-confidence committed
               with the post (pipeline Phase 8, first run).
   Parent rows queued: 56
+
+2026-12-15  Parent blog run (scheduled, duplicate firing at 09:38)  no post
+  Today's parent post (overwhelmed-as-a-parent, commit 17542c5) was already
+  published at 09:37 by the earlier run. One post per weekday, so this firing
+  published nothing. Next queued row, how-to-stop-yelling-at-your-kids, left
+  queued for the next weekday run.
+  Gate: not run. Build: not run.
+  Skipped or blocked: whole run skipped as a duplicate of today's run.
+  Parent rows queued: 56
