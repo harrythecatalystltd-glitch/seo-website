@@ -481,3 +481,24 @@ Section 10: pass.
              before publishing.
   Support    GP, midwife or health visitor, NHS 111, Samaritans, alongside.
   Five mins  Only with "genuinely hard day" and "back to twenty".
+
+2026-12-15  Parent blog run (scheduled, unattended, first parent run)  commit 17542c5
+  overwhelmed-as-a-parent  2833 words, grade 3.7, 13 links
+    Overwhelmed as a Parent? What Actually Helped Me After Six Stuck Years
+  Gate: pass (first attempt). Build: green.
+  Section 10:
+  Congruence  Beliefs 23, 24, 2, 3, 10, 11. Sequence let go, check story, then act.
+              THE WORK pillars in order, paired with "put in the work". No 3x a day.
+  Story bank  Only bank facts: symptoms list, snapping fact word for word, chaos
+              period, out of the toddler years, 20/20/20, 6 or 6:30, What changed
+              as his own, never promised. Two lines softened before publish.
+  Voice       Zero em/en dashes, UK spelling, hedged, "what I do not think works"
+              plus "I still do not always catch it".
+  Boundaries  GP, health visitor, midwife, NHS 111, Samaritans 116 123, alongside.
+              Postnatal paragraph. Meditation stop signals plus link.
+  Model       Skool CTA only button, "No sales pitch, ever", /contact as text link.
+  Parent      Mums and dads, parent's own state only, no Reddit quotes or numbers,
+              five-minute rule only in body with "back to twenty".
+  Skipped or blocked: none. content-research/reddit-parenting-confidence committed
+              with the post (pipeline Phase 8, first run).
+  Parent rows queued: 56
