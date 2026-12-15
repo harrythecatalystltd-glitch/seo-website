@@ -11576,4 +11576,277 @@ export const manualPosts: ManualPost[] = [
 </div>
 `,
   },
+  {
+    slug: 'overwhelmed-as-a-parent',
+    title: 'Overwhelmed as a Parent? What Actually Helped Me After Six Stuck Years',
+    description: 'Feeling overwhelmed as a parent is not proof you are failing. What I think is really going on, why small things tip you over, and what helped me after six stuck years.',
+    category: 'Parenting',
+    publishedAt: '2026-12-15',
+    readingTime: 14,
+    image: '/blog/overwhelmed-as-a-parent.jpg',
+    html: `
+<p>For about six years, I was overwhelmed most days and did not have a word for it.</p>
+
+<p>My first was born, then my second, and for a long stretch we had two kids under school age. My head was busy all the time. I was tired, low and short with the people I love most.</p>
+
+<p>I snapped at my wife and took it out on the kids. That is the honest version, and I am not going to dress it up.</p>
+
+<p>If you are reading this because today was one of those days, this is what I wish someone had told me. Not a list of tips. What I think was actually going on, and what helped.</p>
+
+<div style="background:rgba(255,215,0,0.06);border:1px solid rgba(255,215,0,0.22);border-radius:14px;padding:24px 28px;margin:32px 0;">
+  <p style="font-family:'Montserrat',sans-serif;font-size:0.68rem;font-weight:800;letter-spacing:0.14em;text-transform:uppercase;color:#FFD700;margin:0 0 14px;">TL;DR</p>
+  <p style="margin:0;color:rgba(255,255,255,0.82);line-height:1.85;">Feeling overwhelmed as a parent is not proof you are failing. I think it is what happens when life is full and the daily thing that used to clear your head is the first thing to go. The feelings you never get to let go of pile up, and then something small tips you over. What helped me was meditation first, then THE WORK: catching the feeling, letting it go in my body, checking what is actually true, and protecting twenty minutes a day that are mine. It did not happen fast, I cannot promise you a timeline, and I am still doing it. If you are struggling to cope, speak to your GP or health visitor, alongside this.</p>
+</div>
+
+<div style="background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.1);border-radius:14px;padding:24px 28px;margin:32px 0;">
+  <p style="font-family:'Montserrat',sans-serif;font-size:0.68rem;font-weight:800;letter-spacing:0.14em;text-transform:uppercase;color:rgba(255,255,255,0.4);margin:0 0 14px;">In this article</p>
+  <ol style="margin:0 0 0 20px;padding:0;color:rgba(255,255,255,0.65);line-height:1.85;">
+    <li style="margin-bottom:8px;"><a href="#what-it-looked-like">What overwhelm looked like for me</a></li>
+    <li style="margin-bottom:8px;"><a href="#capacity">Capacity, not failure</a></li>
+    <li style="margin-bottom:8px;"><a href="#small-things">Why small things tip you over</a></li>
+    <li style="margin-bottom:8px;"><a href="#what-helped">What helped: meditation first</a></li>
+    <li style="margin-bottom:8px;"><a href="#in-the-moment">What to do in the moment it hits</a></li>
+    <li style="margin-bottom:8px;"><a href="#twenty-minutes">Twenty minutes that are yours</a></li>
+    <li style="margin-bottom:8px;"><a href="#what-doesnt-work">What I do not think works</a></li>
+    <li style="margin-bottom:8px;"><a href="#does-it-get-easier">Does it get easier?</a></li>
+    <li style="margin-bottom:8px;"><a href="#more-support">When you need more than this</a></li>
+    <li style="margin-bottom:0;"><a href="#faq-overwhelmed">Common questions about feeling overwhelmed as a parent</a></li>
+  </ol>
+</div>
+
+<h2 id="what-it-looked-like">What Overwhelm Looked Like for Me</h2>
+
+<p>Nothing dramatic happened. That is part of why it took me so long to see it.</p>
+
+<p>There was no single bad day. There was just a long run of days that all felt a bit too much.</p>
+
+<p>Looking back, this is what it was:</p>
+
+<ul style="color:rgba(255,255,255,0.75);line-height:1.85;margin:0 0 20px 20px;">
+  <li>Stressed and overwhelmed, most of the time.</li>
+  <li>A busy brain I did not know how to clear.</li>
+  <li>Feeling low, with low confidence.</li>
+  <li>Doubting myself.</li>
+  <li>Problems with sleep.</li>
+  <li>Feeling fat.</li>
+  <li>Snapping at my wife, and taking it out on the kids and my wife.</li>
+</ul>
+
+<p>None of those on their own would have made me stop and think. Together, they were a person running on empty.</p>
+
+<p>If some of that list sounds like you, mum or dad, I want to say one thing before anything else. It does not mean you are a bad parent. It does not mean something is wrong with you as a person.</p>
+
+<p>I think it means something specific has stopped happening. The next section is what.</p>
+
+<h2 id="capacity">Capacity, Not Failure</h2>
+
+<p>Before kids, I meditated. I did yoga. I spent time looking inward, and I was happier and more myself for it.</p>
+
+<p>Then my first was born, and all of that fell away. Not because I decided to stop. There was simply no room left for it.</p>
+
+<p>Two kids under school age is a genuine limit on what one person can hold. The practice was the first thing to go. And I think the stuck, low, overwhelmed version of me followed from the practice stopping.</p>
+
+<p>That is a sequence, not a character flaw.</p>
+
+<p>I think that matters a lot, because a lot of overwhelmed parents tell themselves the opposite story. Other people cope. Other people manage. So the problem must be me.</p>
+
+<p>I do not think it is you. I think the season is full, and the thing that used to keep your head clear was the first thing the season took.</p>
+
+<p>Here is the honest part, though. Capacity explains why the practice stopped. It does not mean nothing can be done until the kids are older. A smaller version is nearly always possible. I will come back to that.</p>
+
+<p>I wrote more about this pattern, and the six years I lived it, in <a href="/blog/feeling-stuck-in-life" style="color:#FFD700;">feeling stuck in life</a>.</p>
+
+<p><strong>Try this:</strong> say it plainly to yourself once today. "This is a full season. It is not a verdict on me."</p>
+
+<h2 id="small-things">Why Small Things Tip You Over</h2>
+
+<p>A lot of parents say the thing that finally sets them off is tiny. Spilled milk. Shoes that will not go on. One more question at the wrong moment.</p>
+
+<p>Then the guilt arrives, because it was such a small thing. Why did I react like that?</p>
+
+<p>Here is what I think is going on.</p>
+
+<p>Every day you feel things. Frustration, worry, tiredness, a flash of fear, a moment of feeling not good enough. Most of them you never get the chance to feel properly. You push them down and get on with the next job.</p>
+
+<p>They do not disappear. They pile up.</p>
+
+<p>So by the time the milk spills, you are not reacting to the milk. You are reacting to the whole day, maybe the whole week, all landing on one small moment.</p>
+
+<p>The milk is just the last thing on the pile.</p>
+
+<p>That is why "try to be more patient" never worked for me. Patience is not the problem. The pile is the problem. And the way to make the pile smaller is to let go of what is on it, a bit at a time, every day.</p>
+
+<p>If anger is the feeling that keeps tipping you over, <a href="/blog/what-to-do-with-anger-you-cannot-act-on" style="color:#FFD700;">what to do with anger you cannot act on</a> goes deeper into that one.</p>
+
+<div style="background:linear-gradient(135deg,rgba(0,43,69,0.9),rgba(0,85,133,0.5));border:1.5px solid rgba(255,215,0,0.22);border-radius:16px;padding:28px 32px;margin:40px 0;text-align:center;">
+  <p style="font-family:'Montserrat',sans-serif;font-size:1.05rem;font-weight:900;color:#fff;margin:0 0 10px;letter-spacing:-0.02em;">Want more of this kind of thing?</p>
+  <p style="font-size:0.875rem;color:rgba(255,255,255,0.6);margin:0 0 20px;line-height:1.75;">Start The Catalyst Method 30 Day Challenge in my free Skool group, with other busy parents doing it too. Day 1 is a goal you can feel and fully control. Twenty minutes a day. No sales pitch, ever.</p>
+  <a href="https://www.skool.com/the-catalyst-method-6847/about" target="_blank" rel="noopener noreferrer" style="display:inline-flex;align-items:center;gap:8px;background:#FFD700;color:#002B45;border-radius:9px;padding:13px 26px;font-size:0.875rem;font-weight:800;font-family:'Montserrat',sans-serif;text-decoration:none;border-bottom:none;box-shadow:0 4px 20px rgba(255,215,0,0.32);">Start Your Free 30 Day Challenge</a>
+</div>
+
+<h2 id="what-helped">What Helped: Meditation First</h2>
+
+<p>I did not get out of it with willpower. I did not find some new level of discipline. I want to be clear about that, because it would be an easy story to tell.</p>
+
+<p>I started taking real action again once we were out of the toddler years. And the main thing was meditation.</p>
+
+<p>Not general clear-your-mind meditation. Meditation focused on letting go.</p>
+
+<p>The way I do it is simple. Sit in a chair or on a cushion. Hands face up on your lap. Close your eyes. Breathe normally and count every breath up to ten, then start again at one. When you lose count, and you will, smile and go back to one.</p>
+
+<p>When a feeling turns up while you sit, you do not fight it. You notice where it sits in your body, and you let it be there until it runs out.</p>
+
+<p>One honest note. Sitting still can bring things up, and some people feel worse before they feel better. If you get panic that will not settle, feel detached from yourself, start reliving trauma, or find you cannot sleep or function, stop and get support. For anything milder, go shorter and gentler. <a href="/blog/why-meditation-makes-you-feel-worse" style="color:#FFD700;">Why meditation can make you feel worse</a> explains what is normal and what is not.</p>
+
+<p>Alongside the meditation, I went back to what I now call THE WORK. Three pillars, in this order:</p>
+
+<p><strong>Thoughts.</strong> Guarding my mind. Letting negative thoughts go first, then replacing them with something true.</p>
+
+<p><strong>Lifestyle.</strong> Being kind to other people and to myself. Moving every day, eating well, as much sleep as I can get, less screen time, some silence. Held out of self-respect, not as a set of rules.</p>
+
+<p><strong>Meditation.</strong> Sitting, noticing how I feel, and letting it go.</p>
+
+<p>The whole idea underneath it is this. Put in the work. Let go of the result. Take what comes.</p>
+
+<p>The full technique for letting go is in <a href="/blog/how-to-let-go-of-negative-thoughts" style="color:#FFD700;">how I let go of negative thoughts and feelings every day</a>.</p>
+
+<h2 id="in-the-moment">What to Do in the Moment It Hits</h2>
+
+<p>Meditation is the daily part. But overwhelm does not wait for you to sit down. It turns up at teatime, at bedtime, in the car.</p>
+
+<p>This is the short version I use. It takes about a minute.</p>
+
+<p><strong>1. Catch it.</strong> Notice the feeling before you start the story about it. Your chest goes tight. Your jaw sets. That is the moment. Name it. Frustration. Fear. Tired.</p>
+
+<p><strong>2. Let it go.</strong> Find where it sits in your body. Chest, stomach, throat. Do not argue with it, and do not push it down. Just let it be there. The energy behind a feeling runs out if you stop fighting it.</p>
+
+<p><strong>3. Ask what is true.</strong> What actually happened? A cup got knocked over. What did your head add on top? "I can never get anything right. Nobody helps. This is my whole life now." Which one are you reacting to?</p>
+
+<p>Then you respond. Not perfectly. Just from a slightly calmer place than you were in a minute ago.</p>
+
+<p>The order matters. If you try to think your way to a nicer thought before the feeling has gone, you are just hiding it under a nicer sentence. Let it go first. Then check the story.</p>
+
+<p>If you are not sure where feelings sit, <a href="/blog/where-you-feel-feelings-in-your-body" style="color:#FFD700;">where you feel feelings in your body</a> walks through it.</p>
+
+<p><strong>Try this:</strong> next time you feel it rising, just do step one. Name it out loud, quietly. That is enough to start.</p>
+
+<h2 id="twenty-minutes">Twenty Minutes That Are Yours</h2>
+
+<p>The in-the-moment steps help. But on their own, I do not think they change much. What changed things for me was doing something for myself every day, whether the day went well or not.</p>
+
+<p>My version is twenty minutes of letting-go meditation, twenty minutes of yoga and twenty minutes of reading. I get up at 6 or 6:30 to do it. Not 5am. I walk and read every day too.</p>
+
+<p>That is mine. It does not have to be yours.</p>
+
+<p>Yours might be a walk with no phone. Reading. Moving your body. Sitting quietly in the car before you go in. The only rule is that it means something to you, because forced self-improvement rarely lasts past day three.</p>
+
+<p>If the morning is gone, do it before bed. Twenty minutes at the end of a hard day still keeps it alive. For me that is not a failure. It is a valid version.</p>
+
+<p>The bar is twenty minutes, every day. On a genuinely hard day, when twenty feels impossible, do five minutes rather than nothing, then go back to twenty the next day. Never nothing. That is how it survives a season like this one.</p>
+
+<p>It is like going to the gym. The value is in the routine, not in any single session.</p>
+
+<p>I wrote the whole idea up in <a href="/blog/the-20-minute-rule-for-self-belief" style="color:#FFD700;">the 20-minute rule</a>, and the hard-day version in <a href="/blog/when-20-minutes-feels-like-too-much" style="color:#FFD700;">what to do when your 20 minutes feels like too much</a>.</p>
+
+<h2 id="what-doesnt-work">What I Do Not Think Works</h2>
+
+<p>A few things that look like answers, and in my experience are not.</p>
+
+<p><strong>Promising to do better tomorrow.</strong> Bedtime guilt, a big promise, then the same thing the next day. That is discipline, and I think discipline is a negative mindset. It runs on forcing yourself, and force runs out. I explain why in <a href="/blog/why-discipline-is-a-negative-mindset" style="color:#FFD700;">why being disciplined is a negative mindset</a>.</p>
+
+<p><strong>Venting it out.</strong> It feels good for a minute. But venting manages a feeling. It does not remove it.</p>
+
+<p><strong>Scrolling to escape.</strong> I understand why the phone comes out the second the kids are down. It is the only quiet you get. But escape is another way of managing a feeling, not letting it go, and it rarely leaves you rested.</p>
+
+<p><strong>Waiting for the season to end before doing anything.</strong> The season does change. But the smaller version is available now.</p>
+
+<p>And to be straight with you, I still do not always catch it. Some days the feeling wins before I notice it. I am still doing the work. This is where I am, not a finished cure.</p>
+
+<h2 id="does-it-get-easier">Does It Get Easier? My Honest Answer</h2>
+
+<p>This is the question most overwhelmed parents seem to be asking underneath everything else.</p>
+
+<p>My honest answer is that I cannot promise you a timeline. I do not know your life, your kids or your support.</p>
+
+<p>What I can tell you is what happened to me.</p>
+
+<p>Once I got back to meditation, letting go and positive daily habits, things shifted. I feel much happier and calmer now. I am present with the kids. I often feel joy at the small things. My outlook has moved a long way towards feeling grateful and content.</p>
+
+<p>Rather than chasing things outside me to feel better, I look inward now.</p>
+
+<p>Those are my results, not a promise about yours. But I do believe the calm was not something I had to go and find. It was already there, underneath the pile. Letting go is how I stopped blocking it.</p>
+
+<p>Stuck is not the same as lost. And I think overwhelm is not the same as failing.</p>
+
+<p>If burnout is closer to how you feel, <a href="/blog/burnout-and-self-belief" style="color:#FFD700;">burnout isn't just tiredness</a> is worth reading next.</p>
+
+<h2 id="more-support">When You Need More Than This</h2>
+
+<p>What I share is what has helped me. It is not medical help, and I cannot diagnose anything.</p>
+
+<p>If you feel low most days, cannot sleep even when you get the chance, or cannot cope, please speak to your GP. If you have a baby or a young child, your health visitor is there for you too. Midwives can help in the early weeks.</p>
+
+<p>Postnatal depression, anxiety and rage are common, in mums and in dads. They are not a character flaw, and they are treatable. Get that support first, and do this alongside it, never instead of it.</p>
+
+<p>If you are struggling to cope right now, call NHS 111. If you feel unsafe, or you just need to talk to someone, Samaritans are there day and night on 116 123.</p>
+
+<p>And if you have a worry about your child's health or behaviour, your GP, health visitor or school is the right place to start. I only write about the parent's side.</p>
+
+<p>If you would rather not join anything and just want to ask me something, you can <a href="/contact" style="color:#FFD700;">send me a message</a>. I reply myself.</p>
+
+<h2 id="faq-overwhelmed">Common Questions About Feeling Overwhelmed as a Parent</h2>
+
+<div style="margin:8px 0 0;">
+
+  <div style="border-bottom:1px solid rgba(255,255,255,0.08);padding:22px 0;">
+    <p style="font-family:'Montserrat',sans-serif;font-size:1rem;font-weight:800;color:#fff;margin:0 0 10px;line-height:1.4;">Is it normal to feel overwhelmed as a parent all the time?</p>
+    <p style="color:rgba(255,255,255,0.65);line-height:1.85;margin:0;">It is very common, and it does not mean you are a bad parent. I felt it for about six years while my kids were small. I think it often happens when life is full and the daily thing that used to clear your head is the first thing to go. If it feels constant and heavy, speak to your GP or health visitor as well.</p>
+  </div>
+
+  <div style="border-bottom:1px solid rgba(255,255,255,0.08);padding:22px 0;">
+    <p style="font-family:'Montserrat',sans-serif;font-size:1rem;font-weight:800;color:#fff;margin:0 0 10px;line-height:1.4;">Why do small things make me lose it with my kids?</p>
+    <p style="color:rgba(255,255,255,0.65);line-height:1.85;margin:0;">My honest read is that you are not reacting to the small thing. Feelings you never got the chance to let go of pile up through the day, and the small thing is just the last one on the pile. Being more patient rarely fixes it. Letting go of a bit of the pile every day does more.</p>
+  </div>
+
+  <div style="border-bottom:1px solid rgba(255,255,255,0.08);padding:22px 0;">
+    <p style="font-family:'Montserrat',sans-serif;font-size:1rem;font-weight:800;color:#fff;margin:0 0 10px;line-height:1.4;">Does parenting get easier as the kids get older?</p>
+    <p style="color:rgba(255,255,255,0.65);line-height:1.85;margin:0;">I cannot promise you a timeline. For me, real change started once we were out of the toddler years, because there was room again for the practice. But I do not think you have to wait. A smaller version of the daily work is available now, even in the hardest season.</p>
+  </div>
+
+  <div style="border-bottom:1px solid rgba(255,255,255,0.08);padding:22px 0;">
+    <p style="font-family:'Montserrat',sans-serif;font-size:1rem;font-weight:800;color:#fff;margin:0 0 10px;line-height:1.4;">How do I find time for myself when I have no time at all?</p>
+    <p style="color:rgba(255,255,255,0.65);line-height:1.85;margin:0;">Not an hour. Twenty minutes, every day, before the day claims it or after the kids are in bed. It has to be something that means something to you, like a walk with no phone or reading. On a genuinely hard day, do a smaller version rather than nothing, then go back to twenty.</p>
+  </div>
+
+  <div style="border-bottom:1px solid rgba(255,255,255,0.08);padding:22px 0;">
+    <p style="font-family:'Montserrat',sans-serif;font-size:1rem;font-weight:800;color:#fff;margin:0 0 10px;line-height:1.4;">Is feeling overwhelmed the same as parental burnout?</p>
+    <p style="color:rgba(255,255,255,0.65);line-height:1.85;margin:0;">Not always, and I am not the person to tell you which one you have. Overwhelm can come and go with a bad week. If you feel exhausted, detached or low most days and it is not lifting, please speak to your GP. Do this alongside that support, never instead of it.</p>
+  </div>
+
+  <div style="padding:22px 0 0;">
+    <p style="font-family:'Montserrat',sans-serif;font-size:1rem;font-weight:800;color:#fff;margin:0 0 10px;line-height:1.4;">What should I do if I feel like I cannot cope?</p>
+    <p style="color:rgba(255,255,255,0.65);line-height:1.85;margin:0;">Speak to someone today. Your GP or health visitor is the first call, and NHS 111 is there if you need help now. If you feel unsafe or just need to talk, Samaritans are free, day and night, on 116 123. Feeling like this is not a character flaw, and asking for help is not failing.</p>
+  </div>
+
+</div>
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Is it normal to feel overwhelmed as a parent all the time?","acceptedAnswer":{"@type":"Answer","text":"It is very common, and it does not mean you are a bad parent. I felt it for about six years while my kids were small. I think it often happens when life is full and the daily thing that used to clear your head is the first thing to go. If it feels constant and heavy, speak to your GP or health visitor as well."}},
+{"@type":"Question","name":"Why do small things make me lose it with my kids?","acceptedAnswer":{"@type":"Answer","text":"My honest read is that you are not reacting to the small thing. Feelings you never got the chance to let go of pile up through the day, and the small thing is just the last one on the pile. Being more patient rarely fixes it. Letting go of a bit of the pile every day does more."}},
+{"@type":"Question","name":"Does parenting get easier as the kids get older?","acceptedAnswer":{"@type":"Answer","text":"I cannot promise you a timeline. For me, real change started once we were out of the toddler years, because there was room again for the practice. But I do not think you have to wait. A smaller version of the daily work is available now, even in the hardest season."}},
+{"@type":"Question","name":"How do I find time for myself when I have no time at all?","acceptedAnswer":{"@type":"Answer","text":"Not an hour. Twenty minutes, every day, before the day claims it or after the kids are in bed. It has to be something that means something to you, like a walk with no phone or reading. On a genuinely hard day, do a smaller version rather than nothing, then go back to twenty."}},
+{"@type":"Question","name":"Is feeling overwhelmed the same as parental burnout?","acceptedAnswer":{"@type":"Answer","text":"Not always, and I am not the person to tell you which one you have. Overwhelm can come and go with a bad week. If you feel exhausted, detached or low most days and it is not lifting, please speak to your GP. Do this alongside that support, never instead of it."}},
+{"@type":"Question","name":"What should I do if I feel like I cannot cope?","acceptedAnswer":{"@type":"Answer","text":"Speak to someone today. Your GP or health visitor is the first call, and NHS 111 is there if you need help now. If you feel unsafe or just need to talk, Samaritans are free, day and night, on 116 123. Feeling like this is not a character flaw, and asking for help is not failing."}}
+]}
+</script>
+
+<p>If you want somewhere to start, the free Skool group is full of parents doing the same twenty minutes a day, and nobody there is keeping score.</p>
+
+<div style="background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.08);border-radius:14px;padding:24px 28px;margin:40px 0 0;">
+  <p style="font-family:'Montserrat',sans-serif;font-size:0.88rem;font-weight:800;color:#fff;margin:0 0 6px;">Written by Harry</p>
+  <p style="font-size:0.82rem;color:rgba(255,255,255,0.45);margin:0;line-height:1.7;">Just sharing what has helped me on my own journey. For more free guides on confidence, self-belief and letting go, <a href="/blog">visit the blog</a>. To read the full story, see the <a href="/about">about page</a>.</p>
+</div>
+`,
+  },
 ]

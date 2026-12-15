@@ -1,0 +1,1489 @@
+# Reddit scrape digest
+
+Generated from raw.json. 294 posts, 1469 comments.
+Usernames are left out on purpose. Excerpts are for research only and must never be quoted in a post.
+
+## r/Parenting (59 posts)
+
+- **How the heck are we all ok with this scam??** (5362 upvotes, 839 comments)
+  - I feel like borderline every parent I know (except maybe two generationally wealthy families) has to work. Dual-income households just to stay afloat. That’s not exactly breaking news. But what is insane is what that actually looks like day to day. We work full-time jobs, which m
+  - > Totally agree, specially the “kids are always sick” part I feel like to add to the little time we have with him most of it is tending to his aches plus getting us sick. I’ve been dealing with so much 
+  - > Then throw in after school activities 🫠🫠🫠
+  - > This has been going on for at least the past 30 years. They're is a concerted effort to destroy small business and the middle class in the U.S. It doesn't help that we all feed the monster because it'
+- **First time hosting a non-Indian playdate for my 5yo—need a quick etiquette sanity check!** (4866 upvotes, 392 comments)
+  - Hi everyone, My husband and I were born and raised in India, and we moved to the US about a decade ago. We have a 5-year-old son who was born here and is currently in preschool. He has a wonderful best friend from school—a really sweet African American boy. They adore playing tog
+  - > you're so nice and part of the point of a playdate is that kids learn that other families live differently from theirs. whatever you usually do in your own home would be super welcome for my kids to e
+  - > This is so sweet! My daughter is five & this is the first year we’ve done drop off play dates , but they’ve really only been to families that we know well. I think hosting at a park or your home is fi
+  - > Please don't feel the need to "Americanize" for the sake of others in your own home. As a kid I loved going to friends' houses and experiencing their culture. My favorite house to go to in elementary 
+- **Letting him fail is........devastating** (4320 upvotes, 490 comments)
+  - Today of all days, my 15 year old is going to find out what failing looks like and it is destroying me on the inside. It has been a struggle since the end of pre-school care (5th grade) to get my child up for the day and to the bus on time. I would have thought it would get easie
+  - > My son is brilliant but now struggling in college, after struggling but being propped up by us in high school. We should have let him fail much earlier. You're doing the right thing. Parenting is so h
+  - > Less than a mile? I am surprised you ever drove him.
+  - > That's a tough lesson but now is the best time to learn it. Props to you both for being clear and firm. Building the foundations for him to be a responsible and accountable adult
+- **My husband dressed our 18 year old like when he was a toddler.** (3874 upvotes, 97 comments)
+  - It was snowing heavily, and we were worried about the road conditions. Our son grudgingly agreed to let his dad drive him to his part time job. Jokingly, my husband grabbed my son's jacket and put it on him and buttoned him up much like when our son was a wee little guy. Amidst m
+  - > It’s definitely hard to appreciate it all when you’re going through it. The days are long, but the years are short ❤️
+  - > You're a good parent. My parents couldn't wait for me to move out, my mum found me a flat I couldn't afford and my dad promised to pay my rent until I could afford it (I was on an apprenticeship wage)
+  - > My son is also 18. I get sad and then tell myself we did it, this was our job and they are 18. I also think about myself getting older and say “the alternate is much worse”
+- **None of my daughter's friends showed up to her birthday party** (3755 upvotes, 487 comments)
+  - I had her pass out invitations at school, the party was a craft party at Michael's to tie-dye t-shirts and make friendship bracelets. Some RSVP'd, some did not. But nobody she invited showed up to her 11th birthday today and she was just watching the door and crying. Luckily my o
+  - > People are rude, self centered, and thoughtless. There’s a reason we stopped doing birthday parties very early on. I’m sorry this happened to your daughter but I’m glad her sister was able to get frie
+  - > Ugh that’s so sad to me. This is why I always allow my kids to go to all the birthday parties. My husband rolls his eyes but I don’t care, my kid is going lol. And if my kid can’t, I make sure it gets
+  - > This is such a rough age. Old enough to want to do something, and RSVP for it, but young enough to have no control over their own lives. Your older daughter and her friends are heros! If you can, I wo
+- **My son has told me he is Gay.** (3635 upvotes, 283 comments)
+  - I have no one to tell, because he's asked me not to tell anyone. He told me he had a secret about himself he wanted to tell me, (I knew straightaway what it was, as I had wondered about him). He found it really difficult to say the words and he wanted me to say it for him. I said
+  - > Your son will remember this day and the way you made him feel for the rest of his life. Great job mom!!!
+  - > That’s amazing. You missed the chance to write on the post it note “hi gay, I’m mom” but ok
+  - > Well done mama. Your son is so lucky to have you
+- **Why is my teenager standing over my bed like a sleep paralysis demon at 2am?** (3635 upvotes, 193 comments)
+  - All day, I was asking what's going on. (Eye roll..."nothing... god mom..." Are you hungry? "Nooooooo mooooommmm... Leave me ALONE." 2am I hear him breathing. He's just standing over my bed (he's 6'3" at 14 if that matters). 'Mommmmm.... I need to talk to you and I'm hungry' So, a
+  - > He's probably pushing away his negative thoughts during the day and when he tries to sleep they pop up again because there's less distraction. You're a good mom for taking the time to listen to him wh
+  - > It’s the teenage equivalent of ‘mom I think I gotta fro up’
+  - > Ah, teenagers. They're so full of emotion and there's so much to untangle in their brains. It really is a tough time to grow through. As much as I love my sleep, I'd get up and have a snack with my te
+- **Can I Brag about my 17 yo for a moment ?** (3532 upvotes, 177 comments)
+  - The wife and I have 3 boys 17, 11 & 9. We live in Australia. All our kids are pretty good kid and somehow we’ve managed to escape the horrible teenager stage. It pretty much manages his own schedule and we often say he’s wise beyond his years and people are amazed to find often h
+  - > It's awesome when your kids show you the adults they're growing into. 💜
+  - > Really enjoyed reading this. Sounds like you and your wife taught him well - and I’m sure your younger kids will remember this and the comfort his older brother was able to bring during this tumultuou
+  - > Kid deserves a new surf board
+- **How do you cope with the bittersweet ache of watching your child(ren) grow** (3436 upvotes, 464 comments)
+  - My son is almost two. I take him to the park often, around sunset time. Occasionally the sunset rays will light up his little face, and each time I see him, it looks a little bit different each time 🥹. A little less chunky. A little more hair. Less babble. More words. I do live 
+  - > My daughter just turned 19 and my son is 16. I use to think like you do, that they are growing up and up miss them when they were babies, toddlers, etc. I’m just so happy with the people that they are
+  - > Tonight my 16 year old daughter had a marching band performance. She drove herself and a friend. My husband and my 11 year old son drove to the high school and I met them there after work. As we all l
+  - > im waiting to read the comments😅 my son just turned 7 and i cry every time i look at his baby pics. im so blessed to watch him grow but it does hurt🥹🥲
+- **Anyone else’s parents turn complete strangers when they became grandparents? (Funny)** (2902 upvotes, 209 comments)
+  - I don’t recognize my parents anymore. My 2.5 year old spent the night at their house not too long ago. She told me that my son woke up at 2:45 am and asked her for pancakes. AND SHE MADE THEM!!! I can’t tell you how fast I would have been sent back to bed! He gets to color with m
+  - > Well, there is that saying...: If you raise your children, you'll spoil your grandchildren. If you spoil your children, you'll raise your grandchildren.
+  - > Omg yes. The best is when you tease your parents about it and they say that they were always this nice when you were growing up
+  - > Reminds me of an old joke: "My children love my mother, and I tell my children, that is not the same woman I grew up with... That is an old woman trying to get into heaven now."
+- **Things to do NOW to set up your kids for success/happiness LATER: The Master List** (2854 upvotes, 680 comments)
+  - I just saw a video of a guy saying his mom signed him up for Delta rewards when he was 7, and now he is almost a million-miler in his 20s. Lets all drop our collective tips below for little things we can do now that will set our kids up to have a little more success or happiness 
+  - > Talk to them like people right from the start, always try to answer questions fully and correctly.
+  - > I secured my child’s name in an email address . I send her emails when I think of it. Of little pictures. Of things going on her life. One day I’ll get to give it to her.
+  - > If you have good credit, add them as an authorized user to your credit card when they’re in their teens. You don’t have to actually give them the card, but their credit score will go up just by being 
+- **Clap for me. Weaned my kid off of Youtube.** (2835 upvotes, 432 comments)
+  - Youtube is the devil and I knew I needed to get my child off of it before school started. Her behavior has changed for the better and her attention span and focus have improved as well. It was rough for awhile. She was addicted! I wish I had never let her watch, but it seemed har
+  - > We have always been what I think is lenient about screen time and YouTube was the first thing we took away and were most serious about. I’ll never forget it took about 2 weeks for them to stop acting 
+  - > I need to wean myself off it lol
+  - > The hardest obstacle for us doing this is the whole other kids can watch it so and so parents don’t care our oldest (13)was called a loser by their friend because they are not allowed to have any type
+- **Had the best parental Christmas I've ever had** (2796 upvotes, 53 comments)
+  - Possibly the best Christmas my whole life. My daughter 5 woke me up saying that presents were here and she was on the good list. We went downstairs and my severely autistic son called me and my husband Mommy and Daddy for only the second time in his entire life. He opened present
+  - > How wonderful! Thanks for sharing your joy.
+  - > I’m so happy for your family. I would have cried, honestly that’s so sweet. It sounds like a perfect day. I’ll always remember my oldest rolling over for the very first time on Christmas. The best par
+  - > That sounds wonderful! My 5 year old was thrilled that Santa ate his cookies and only left some crumbs and a little bit of milk. That cemented Santa for him for sure. The magic in his eyes and voice w
+- **I'm sick of "fun zone" places forcing us to purchase their socks** (2721 upvotes, 275 comments)
+  - My kids a while back wanted to go to Sky Zone and we had to purchase their socks at $5 each... $10 with 2 kids just on socks. We hated it so much there and don't plan on going back.. so $10 down the drain. Later on my son got invited to a new place called Slick City and also requ
+  - > I've never had them check the socks. I just say we have socks already, ha kids loves it here! And wander off and put whatever grippy socks I have on kid
+  - > I agree. I also hate that it becomes an organizational task for me. Now I have to find the correct jump zone socks for everyone every time or pay a $10 penalty. I have a whole drawer end that is jump 
+  - > Honestly it's probably both a liability thing and a cash grab. Their insurance company probably wants to guarantee the socks worn are ones they approve of, and they can't do that with outside socks.
+- **Classes cancelled for my 6yo because of ICE** (2632 upvotes, 482 comments)
+  - Hi, I’ve never posted here before but am open to feedback. My wife and I are between 38-41 and have a 6yo daughter in Minneapolis. Since you are all on Reddit I’m sure everyone is aware that ICE is in full force here. What you may not know is that schools have been cancelled beca
+  - > I’m not sure I 100% agree with this but I saw someone on here say they told their kids that they can talk to cops if they need help but to be a healthy amount of suspicious if a cop talks to you first
+  - > Tell em no one ever said “fuck the fire dept”
+  - > You shouldn’t teach kids to trust ALL uniformed police officers implicitly. Trust is earned. All strangers present danger - police or not. Always teach them to openly communicate with you or another a
+- **Husband passed away when baby was three weeks old. How do single parents do anything.** (2177 upvotes, 634 comments)
+  - My 30 F and Husband 32 M tried conceiving for years. We finally were successful this last year and our beautiful little son was born in early December. Unfortunately for my little family my husband died 3 weeks later due to an unknown heart condition. It was sudden and unexpected
+  - > I'm in a similar boat. Mom died when my girl was 2 months. Now, she's 2 years old. It was a long 2 years, but you will heal slowly, even on days you think nothing is worth it. I'm so sorry to hear wha
+  - > I’m surprised this isn’t written here, so I guess I get to write it. IT IS 100% OKAY TO OUT YOUR SON DOWN IF YOU’VE HIT YOUR LIMIT. I’m not just writing this for you, but other’s in your situation. He
+  - > We were never meant to raise babies alone. For thousands of years we lived in villages surrounded by family and friends to help out with raising children. I'm not sure what country you're in but are t
+- **58 minutes as a tantrum hostage** (1545 upvotes, 133 comments)
+  - 58 damn minutes!!!!! My 4 yo screamed, yelled insults, went through all the stages of grief frontwards and backwards, and screeched empty threats for 58 minutes. I watched emotionless as my child called me every foul name he could think of, some I'm not even sure are dictionary-f
+  - > Tbh sounds like you nailed it.
+  - > I'm so proud of you internet stranger! I've done similar with my daughter when she was around that age, she's now almost 9 and we have other behavior issues, but honestly, we keep hearing that she's o
+  - > Ooof. He will sleep hard tonight after that. You did good.
+- **I kind of regret mine and my wife's "if you ask for a book we will always buy it rule".** (1257 upvotes, 533 comments)
+  - My wife and I have had a rule since our oldest children were born, in order to help raise kids who love reading we made a rule that if our kids ask for a book, we will always buy the book (As long as the book is age appropriate obviously). This has worked for years, we go to the 
+  - > I mean no offense, it was well intended, but that's a really short -sighted rule. I'm just surprised you made it this far tbh. Any of my brothers and I would have put my parents into debt just going t
+  - > Minority here, but I don’t think 20 books for the summer is a lot for even just one person, much less at least six kids who need different age ranges.
+  - > My parents had a similar rule (and I was also homeschooled!) except it was ONE book. Ie if we go to the bookstore pick out one book.
+- **Visiting kindergartens for my kid made me so sad** (903 upvotes, 397 comments)
+  - We are an immigrant family in the USA. Me and my husband didn’t go to school here, and the education system here feels very complex to me. Our child currently goes to an outdoor play school for preschool. He will stay there this year and for kindergarten too. We love the school a
+  - > I’m not from the US but 30 minutes being the only break for the whole day seems extremely low for this age. Where I am schools usually run from 9-3:30ish for all grades (some schools start earlier and
+  - > Every school is different and largely depends on what state you live in. I am a teacher and my kids went to public school. I never have seen anything like you describe here but we live in a great stat
+  - > Every school and district and state will be different. There is no single standard. Can’t speak to what you’re seeing but it’s definitely not what I see where I am in CA.
+- **I feel horrible** (762 upvotes, 79 comments)
+  - My 5yo daughter was drawing with dry erase markers on my cream fabric chairs and got the markers on the fabric. I immediately reacted and yelled because she’s been told before about coloring with them and it’s impossible to remove from fabric. I told her to go upstairs to her roo
+  - > When she wakes up, you tell her that you love her and you apologize for yelling. You say she made a mistake by coloring on furniture when she knew she should have only colored on paper and you made a 
+  - > OMG, my heart. My 2 year old did the exact same thing (minus the sweet drawing) and I'm not at all proud of how I reacted. Other commenters are right - repair is all you can do now. She will forgive y
+  - > The best parenting advice I ever got was about WHY to childproof your home. Yes, safety obviously, but more importantly day-to-day: it's so you don't have to tell them "no". This includes white furnit
+- **Watching my daughter be a mom** (725 upvotes, 84 comments)
+  - I'm just blown away by what a great mom my daughter is. Finishing up a family vacation with her, son in law and my 9 month old granddaughter (first grandchild). And he is an awesome dad. The thing that makes me both in awe and also a little ashamed is how in tune she is with her 
+  - > You sound like a great mom. And it sounds like you did your best with the knowledge that you had and that’s all anyone can ask of a parent!
+  - > You are selling yourself WAY short. Your daughter is a great mom because of you, not in spite of you. Sounds like you did great! And remember, as someone with parents still alive and young children, m
+  - > For what it’s worth, I see the value in your approach. Love that you see the beauty in your daughter’s approach too, but as a parent, I think I want to start teaching my kids to cope with frustration 
+- **Working from home as a parent feels like failing two jobs at once** (685 upvotes, 236 comments)
+  - I had a work call I couldn’t miss and thought I planned it well. Camera on, kid fed, toys ready. Five minutes in my child had a full meltdown over something small and there was no stopping it. I was stuck on mute trying to calm him down while also pretending to be fully present i
+  - > You can't work and take care of a child. Your either not doing one or the other.
+  - > I work from home and my child is in daycare. It’s the best, no commute, house to myself. It’s the best balance for me. When you work from home with kids, either your work or kid suffer, usually both.
+  - > Well yeah…because you can’t do two jobs at the same time?
+- **I'm just at a loss at the moment with my kids** (661 upvotes, 290 comments)
+  - My kids are 9 and 11. We dont have the pristine clean house but I try to keep it presentable. I have yelled. Helped. Asked nice. Played games everything to get them to just pickup after themselves. They never stick with their chores so I'm just saying pickup after your own self. 
+  - > Simple, they don't get to do anything until chore ABC is done. No media time, no playing with friends, etc. They can mope around all they want, IDGAF.
+  - > I think it’s reasonable to say they can’t do XYZ or whatever the plan is for the day until their rooms are picked up. Not sure what motivates them but (my kids are younger) maybe they need to have the
+  - > There’s no cheat code. You just have to get them to do it. And not “put this away later,” or “you didn’t put this away,” and then you do it. If they leave something out, have them put it away as soon 
+- **I almost lost my child and I cannot get over it** (604 upvotes, 333 comments)
+  - I can’t stop thinking about how close we came to losing our toddler and I feel completely traumatised. I really need some support from other parents because I honestly don’t know how to get my brain to stop going over this. My son is 2.5 and we recently got him out of his crib an
+  - > I’ve always struggled with intrusive thoughts, and last week I was waiting behind another car at a red light when my seven year old asked me to hand him something. As I was handing it to him, the car 
+  - > My daughter almost drowned in front of me in my uncle's pool when she was around 5. I was in the pool playing volleyball with my cousins. My mother and grandfather were sitting on the deck at a table 
+  - > Ugh I feel you. My son fell down the stairs when he was 18 months old. He was luckily fine but I still replay the moment in my head when I can’t sleep at night and he’s 8 now. I went to the dr and got
+- **Was I too harsh?** (557 upvotes, 130 comments)
+  - My daughter is almost 4 and very in tune with her emotions. We are on vacation to an all inclusive and she’s been quite wild.. yelling and crying to get what she wants. 2 nights ago, her grandma bought her a bracelet and she THREW down screaming and crying because her sister had 
+  - > It sounds like she needed to go to the room and chill. She’s been overstimulated for days. It might be a good idea to start building quiet time into trips. Like, when you know there’s a foam party at 
+  - > I bet that she's 10000% overstimulated. On vacation, all inclusive, outside all day, parties, up late = overreacting and breakdowns. With our three kids, we have to bake rest time into vacations, or w
+  - > Why gentle.parenting "but" .... Gentle parenting doesn't mean no boundaries or rules She had the choice to apply sunscreen or go.back to the room Since she didn't choose the sunscreen, she went back t
+- **Daughter Won’t get a Full-time Job** (553 upvotes, 355 comments)
+  - My daughter is 21 years old and living at home. She dropped out of school this past fall because she said she was feeling too overwhelmed. Just a little background: from the start, she didn’t really want to go to school. But she had a scholarship and I think she just didn’t have 
+  - > One of my childhood friends decided college was not for him anymore, he was around middle of architecture degree, his mother said ok, but you can’t drive my car and won’t give you any money or buy eve
+  - > Make her pay for her own expenses. Turn off her cell phone. Take her off your insurance. Get her a lease at your home with rent owed. If you own her car, take it away. ETA: These things don't need to 
+  - > Does she understand how future will look like without college degree or skill? what are her passion or interests
+- **I yelled at my daughter (playfully) and now she's obsessed.** (530 upvotes, 13 comments)
+  - This is just a cute story. My daughter is 10 and was refusing to go to bed. I got frustrated and said, "oh my god, go to sleep you intolerable little elf!" Which she absolutely loved. To the point that she's modified her gaming handles to "Intolerable Elf". It's probably going to
+  - > I called my two year old a little goblin when she undid her brother's koosh ball. She replied "a princess goblin!" So yeah, three years later, she's "Goblin Princess, the Undoer"
+  - > My 13yo's gamer tag is something to do with potatoes because that's been her nickname for a lot of years, and her sister was appalled that she didn't have a 'vegetable name'. So she's Turnip.
+  - > I love that story and it made me smile. My dad accidentally called my 2 year old girls “little shits” and I laughed so hard because that’s exactly what they were being. Thankfully they didn’t repeat t
+- **How do you teach your child to “read the room”?** (514 upvotes, 104 comments)
+  - My five year old is a typical kid - bright, sensitive, intelligent, and also self absorbed. I want to explain situational awareness and understanding the room atmosphere but in ways that don’t include yelling or screaming. Example: dealing with crying baby’s blowout diaper with a
+  - > I use the expression "read the room " with early elementary so just a year or two older. In the first half of the year I say something like, "can you match what we're doing? That's called read the roo
+  - > “When you see that I’m very busy with something important, please wait until I finish unless it’s an emergency.” And then teach the concept of emergencies . We tend to use “crying, bleeding, throwing 
+  - > Teach them about using their senses! What do you see right now? You can see that I’m in the middle of washing baby. What do you hear? Baby is crying and upset. I need to finish washing baby, I can hel
+- **How do I talk to my kids about what’s going on in the US (ICE killings, fascist takeover)?** (506 upvotes, 200 comments)
+  - I’m feeling extremely lost and sad and scared. I’m confident that I’m raising kind and empathetic little humans. But mostly, I’m panicking that my kids (11 and 13) are going to become brainwashed and get caught up in the wrong ideologies in the future if I don’t educate them. For
+  - > In my experience, if you aren't talking to your 13-year-old about something, someone else is. That could be their friends at school, their algorithm, their extended family, the radio, etc;. If you wan
+  - > You tell them the truth. It sounds like you're trying to protect them from being sad and angry and scared. But think about that for a minute. The truth is they SHOULD be sad, angry, and scared. It wil
+  - > we have been open and upfront with questions, particularly our 7 year old. We have been increasingly nervous as our community school has immigrant families. It's only a matter of time.
+- **My daughter (5yo) is so freaking mean to me. I'm getting so tired of it** (506 upvotes, 397 comments)
+  - Edit: thank you so much to everyone who took time to reply. Even the people just "gently" calling me weak, as if I don't get enough abuse from inside the house lol. I took a little time to be vulnerable and now I'm going to read my sweet little girl a bedtime story. I'm sure this
+  - > I say this with empathy, but for god's sake, this is not a democracy. You are a parent, not her friend. Discussions are for later, after the behaviour has been resolved, and you're discussing new ways
+  - > When my kid was headed this way, I thought about what I’d want her to do/say if someone was treating her as badly as she was treating me. That helped convince me not to just take the abuse - because I
+  - > Edit: thank you so much to everyone who took time to reply. Even the people just "gently" calling me weak, as if I don't get enough abuse from inside the house lol. I am beginning to think you have a 
+- **Family disgusted with bedtime** (480 upvotes, 690 comments)
+  - My in laws are night owls. They have always been appalled by our son's early schedule. They have other grandchildren that are allowed to stay up half the night and sleep half the day and that works great for them. My son on the other hand is a demon child if he doesn't get enough
+  - > 6pm start for bedtime seems early enough that it's not really compatible with sharing a house. If you need to stick to that I'd look into other accommodations . My kids need a lot of sleep but we do a
+  - > My sister raised her kids like yours. Especially her oldest two. From the other side of the equation while I didn’t throw a fit about it and I do respect other people’s parenting, it was really frustr
+  - > Are you preventing other people from having late dinners with needing to do your bedtime routine at 6 pm? My kid is also has high sleep needs so I get needing to do what works for you, but on a vacati
+- **Wanting help from my mom vs mother in law, husband upset** (438 upvotes, 147 comments)
+  - Im a FTM with a 4 week old newborn. It’s been a big adjustment having a baby and I’ve struggled with a lot of post partum anxiety. My newborn had some breathing issues and was hospitalised so that didn’t help with my anxiety. My mom has been great, I’ve had her staying at our hom
+  - > I suggest a reframe: it’s not your job to include your MIL. It’s your husband’s job. He needs to find times when HE is taking care of the baby and can involve his mom. He needs to do this planning and
+  - > If your husband wants his mom to help, then she can come help HIM. You don’t have to invite your MIL to assist you. You let her visit and hangout with the baby- that’s plenty. If he wants her to have 
+  - > You’re not wrong. And I’m giving him the “You gotta be shittin me dude” face. Hey husband, This is her mother. They’ve known each other since birth. And you want her to have the same relationship with
+- **Trick or Treat** (431 upvotes, 754 comments)
+  - Is it socially acceptable to go Trick or Treating with an 8 month baby even though everyone knows that the baby can’t eat candy? I thought it was but I was speaking to another mom and she said that it’s kind of ridiculous that I would take candy from other kids. So I just wanted 
+  - > We did a reverse trick-or-treat when our son was a baby. We brought baked goods to our neighbors so we could have an excuse to show off our baby’s cute puppy costume, lol.
+  - > Yes. No one cares. I love seeing little babies. Why does it matter who is eating the candy I bought to give away in the first place? That woman just sounds like she enjoys complaining
+  - > Everyone loves seeing your baby. They will be so delighted. Go show that baby and enjoy your candy. You earned it.
+- **how to deal with pathological lying in kids??** (419 upvotes, 108 comments)
+  - My 11 yr old daughter has been giving me and my wife grief for the past 3 years lying about very dangerous things. Some of these lies include: 1. telling us her uncle (who babysits) was starving her 2. telling her uncle/other family that I was abusive 3. telling people that I’m l
+  - > I read that we should give them as few opportunities as possible to lie because it just reinforces the behavior. If you see that she did not brush her hair, don't ask her if she did it, instead, tell 
+  - > I feel like I used to be that kid to some extent. Some of those lies are nothing I would have thought of! But it could have been I had not been in those types of situations. But I also was pretty path
+  - > You need to look into why an 11 yo would use such extreme means to get your attention
+- **Upset I DID NOT go to work** (397 upvotes, 77 comments)
+  - I work. My husband stays home with our toddler. This is how it's been since he was born. We have no family and no support. Like most people were just doing the best we can. My three year old turns four in January so he is a "big 3", he understands the simple concept of "moms at w
+  - > Aw bless him, seems like it's not that he doesn't like you but that he does like his predictable routine. Next time let him know the night before when you are not going to work the next day. Also ask 
+  - > Maybe he’s just used to the routine? I do see how that bothers you though.
+  - > My son is older, but he likes it when I go to work because then the dog sleeps with him instead of me. Lol
+- **It took 25 minutes to put shoes on this morning. The shoes take 10 seconds to put on.** (396 upvotes, 102 comments)
+  - My 4 year old stood in the doorway holding one shoe like it was a live crab and yelled I CANT the entire time. Not the wrong shoe, not an uncomfortable shoe, the same sneakers she wore yesterday with zero complaints. Then the second they were on she ran to the car happy as anythi
+  - > I unlocked getting out the door by just grabbing shoes and putting them on when we arrive where we are going- when she’s buckled in her car seat there’s no problems!
+  - > I once told mine that we were leaving in two minutes- shoes or no shoes, wouldn't it be weird to be the only kid without shoes on? I bet she wouldn't be allowed on the playground without shoes. (I was
+  - > My mother once brought my brother to preschool in his pajamas because he “couldn’t” get dressed on time. She packed his clothes in his bag and explained the situation to his teacher. He changed his cl
+- **11 year old asked me not to drink** (395 upvotes, 269 comments)
+  - I have worked at a winery my kids whole lives. Im surrounded by wine and in a way my kids are too as they attend (family friendly) events at my job. Even with my job im Im not a huge drinker or wine snob but my husband and I have a Saturday night routine where we have a couple dr
+  - > From An 11 year old mind: If alcoholism runs in the family, then in his mind why would you drink? At what point does it become alcoholism? What makes you different from the grand parents?
+  - > I think your explanation of it makes you seem hypocritical to him. It’s a nuanced subject & im not sure how well you conveyed that to him. Kids don’t always understand nuance….
+  - > Maybe he’s noticing a change in your behavior when you drink that you don’t? I’ve been around people that think a drink or two doesn’t affect them but if you know them well there are slight changes no
+- **No Gifts Please on 4 year olds birthday party invite** (372 upvotes, 892 comments)
+  - We are throwing my almost 4 year old a birthday party this year. He’s the youngest in his preschool class so he’s been to a ton of parties over the last year. We have brought gifts to all of them. I can’t imagine getting 10-15 presents. Not only is that overwhelming but I find it
+  - > If you don’t want gifts, please explicitly say “no gifts please ” If you say “no gift is expected” I am bringing a gift because everybody else is too.
+  - > Is 4yo really into puppies and/or kittens? I've been to two parties for the younger crowd lately that said something to the effect of, 'in lieu of presents, please consider bringing a can of cat or do
+  - > I think your kid is going to be pretty upset if they’ve been giving gifts at all the other parties only to not have any show up at their own.
+- **Is it really that hard to not yell at your kid?** (362 upvotes, 404 comments)
+  - Hi parents! I’m a new mom. Like very new (my daughter is 3 days old). I grew up in a household where I was screamed at for everything - if i closed my door too hard, spilled water, “talked back,” etc. i remember always thinking to myself, “when i’m a parent, i’ll never yell at my
+  - > Every parent is going to lose their temper and say or do something they wish they hadn’t. It’s the apology and repair that is most important.
+  - > You don’t have to become your parents. My husband and I are cycle breakers with hitting our kids. That being said, the threenager to fucking-four phase is trial by fire. It’s not the accidental droppi
+  - > I yell when I'm not taking care of myself. Tired, hungry, overestimulated or in a bad thought pattern. If I take time to bring myself to the present and really be with my kid, I never yell. It's much 
+- **Mishandled Physical Confrontation With My Son?** (352 upvotes, 79 comments)
+  - So... this just happened. I have a set of chores I have set as an expectation for my son. It's literally just emptying the dishwasher and the recycling to the recycling bin. I don't feel like it's a lot to ask. I keep it light because he's in school - dual enrolled in college and
+  - > The lesson I learned when my son was a teen: (thanks to my wife who stuck w this hardheaded fool and trained him to be a good father). Hold your ground with reason, but not w emotion. Give the comment
+  - > Emptying the dishwasher and the recycling bin is a miniscule amount of chores for a teenager. I would have no problem not paying for phone or taking away car privileges, etc for a teen not doing anyth
+  - > When you told him to take it out, was it more like “Would you mind taking out the recycling” and he went nuts on you, or “Goddammit, I asked you take out the trash and you never do, why don’t you ever
+- **Mom's about to lose it over bathroom hygiene. Content warning: poop** (347 upvotes, 219 comments)
+  - I have reached the end of my patience with this issue so please bare with me because my rage is simmering at the surface barely contained. All advice welcome. My kids are 10 and about to be 8 (literally a week away). For the last several months, 1 of them has been doing a bad job
+  - > Every single time you find poop smeared ANYWHERE, you call both of them into the bathroom and have them both clean it/look around the bathroom for any other poop smears. Every single time. No one want
+  - > They clean it now.
+  - > Sounds like more supervision is required. Stand outside the bathroom while they go, once they’re done inspect it. If there’s poop smearing, make the offending child clean it up while you direct/watch.
+- **Does it get better? 13 year old daughter is so emotionally draining.** (337 upvotes, 87 comments)
+  - Parents of a 13 year old daughter in 7th grade here. I have never ever in my life been so mentally and emotionally exhausted than dealing with our 13yo daughter. I was warned that middle school is insane but this is past insanity. It’s like dealing with an emotional monster that 
+  - > I feel this. I really had to take a step back and reconsider how I was engaging with my kids. In a lot of ways, I was still almost robotically interacting with them the same way I would have when they
+  - > I have a really strong relationship with my 13YO daughter and even though my mom and I are super close now, it was really rocky when I was around that age. I learned a lot about what NOT to do, so I'm
+  - > I have two teens and while their lives can be pretty hard when they are figuring the world out, I do not find that they are "monsters" or have "zero sympathy". Can you tell us a little more about what
+- **The stress of managing your kids’ social lives** (333 upvotes, 198 comments)
+  - I have two young elementary school kids and I’m finding it overwhelming managing their social lives. Making sure they have a solid friend group, having an “in” with those parents, hosting (and getting invited) to play dates. I’m not even an introvert and have a good amount of fri
+  - > I feel this anxiety because I did poor socially for a lot of my life and want better for my own kids. But I’m introverted 😭😭 it helps to hear that we aren’t failing just because we don’t have play d
+  - > this is not your responsibility. let your kids make their own friends. they'll let you know if they want to get together outside of school.
+  - > We do a lot of legwork. Our oldest (10) is a nice, well-regarded kid but he has pretty low social battery and some avoidant tendencies. My youngest is a social butterfly. So we are putting in a lot of
+- **Advice: Sweet Little Girl turned to mean tween.** (301 upvotes, 82 comments)
+  - My 12 year old daughter has changed so much over the past year. As a kid she was so affectionate and sweet and needy for attention, closeness. She always had separation anxiety and needed constant comfort. This past year she’s done a 180. She’s distant, wants to be alone and want
+  - > You don’t have to tolerate meanness. Set a boundary and consequences. Enforce them. Every time. She can be moody and aloof and embarrassed of you, sure. Most teens go that route. But you can draw a li
+  - > The tween/teen years are hard. Hormones are awful and our kids come off sounding more rude than they think. You are right to try not to take it personally. Give her some space, don’t force things and 
+  - > I think you need to tell her this behaviour is not okay. wanting more independence and privacy as a tween is fine, but rolling eyes and rude faces and comments are not okay. tell her that she can stil
+- **My husband has this weird naive positivity about parenthood and it’s annoying.** (299 upvotes, 214 comments)
+  - We have a 4 month old boy, our first baby. My husband works from home, I’m with the baby all day. He does once in awhile take him and hold him to let me use the bathroom etc. while he’s working which I do appreciate. He has also been doing a full gut job bathroom renovation in ou
+  - > I think you need to take a break for a few hours out of the house without husbands or baby so that he sees how hard taking care of a baby is. If he never has to do it then of course he’s going to thin
+  - > The real issue here, as I read it, is that you are doing the overwhelming majority of the parenting (a 24/7 job) on the basis that he works for 8 hours 5 days a week. I’m going to hazard a guess that 
+  - > He sleeps in on weekends?! He can stfu. You really need to express all this to him and make him carry his weight. I also WFH but I can use the restroom whenever and take a lunch and spend time w my ch
+- **I never knew how awkward I am until I started involving myself in my 4 year olds school...** (299 upvotes, 68 comments)
+  - I think I've always had some level of social anxiety but I never knew the extent of it until I started involving myself in my 4 year old daughter's school. Drop off and pick up are tortuous for me because we need to park and walk up to the schools gate as they bring the kids out.
+  - > It's awkward as fuck for all of us, bud, but opportunities for parents to socialize are few and far between so you have to take what you can get.
+  - > Same! I feel like the majority of the parents feel super awkward and we are all just trying our best.
+  - > I often feel this way too! I really don’t chat much with other parents at school pickup but for birthday parties I feel like you can never go wrong just asking questions about the kids. “Which one is 
+- **How do I explain to my daughter that she can't make her own breakfast every morning?** (289 upvotes, 218 comments)
+  - My daughter will be 9 next month, but still technically 8. Its spring break and this allowed us some free time to bond, which is great, she's been loving it, I've been loving it, but this one thing is driving me crazy. She has always been the kid who strives for independence. The
+  - > Can she start making her breakfast earlier than you do? My soon to be 9 year old also loves to cook and makes his own breakfast on the weekends. The only rule is he has to start before mom/dad does. I
+  - > Can't she cook for herself, the toddler, and you? I guess I'm failing to see the issue same as her. 8 is definitely old enough to cook, and all you have to do is sit and supervise, right? I'd take tha
+  - > My 11 and 9 year olds have been making their own breakfast on the stovetop for several years. They are masters of scrambled eggs and they can flip a pancake better than I can. You may have to monitor 
+- **I Cannot Keep Up With My Child's Homework Expectations** (281 upvotes, 77 comments)
+  - I'm in the UK. In Primary School, my child got little to no homework and the changeover has been overwhelming. We're barely 4 weeks into high school, my child is stressed and overwhelmed and already onto her 3rd detention (the first was because she was a few minutes late to class
+  - > Call the school. Is there a year advisor for her year group? Please don’t suffer in silence, set up a call or a meeting to help you get ducks in a row etc I don’t think anyone wants her to be this str
+  - > I am currently going through the exact same thing with my son who has just started year 7. There are different emails and passwords for every different app. None of them are working. On top of that, h
+  - > We spent ages last night with my 11 year old trying to sort all his homework. None of the tasks are that much, but the way it’s being shared makes it feel like a lot more. For reasons I can’t fathom w
+- **One kid hates the elves, one kid loves them. What to do?** (279 upvotes, 273 comments)
+  - We have an 8 year old (Claire) and a six year old (Susan). Two years ago we purchased two elves at Claire’s request. Claire did not like her elf coming into her bedroom so we wrote them a list of rules and since then the elves only stay in our living room. They only do small, fun
+  - > Why can’t Susan’s elf be limited to her room?
+  - > I would usually say “you need to push your anxious kid through the hard things” but in this case, I think that’s unfair when her anxiety is actually based on a belief in something that doesn’t exist. 
+  - > do it. the elves are creepy. they make kids okay with weird surveillance (not a good thing in the modern day.) put the elves to bed as simple toys, explain that they can't really see them, and then fi
+- **Kids only want me and my mental health has deteriorated beyond repair** (263 upvotes, 151 comments)
+  - Kids are 6, 4, and 2. For over a year now all three only want me and not my husband. I get saddled with all the decision making, all the late night wake ups, all the staying home while they are sick because they throw a fit otherwise. My husband is a good father, he doesn’t do an
+  - > My spouse was in the military, so the kids just got used to mom being the only parent available at times. So when he was home they'd walk right by him - watching TV, doing nothing, whatever...and come
+  - > I mean, yeah, you know what you've got to do. You've got to step back, you've got to let him take the reigns even when they throw a fit. It's going to be a tougher time for him for a while because you
+  - > My kids were like this and the only thing that helped was me just leaving the house when I needed a break so they HAD to be with dad and the best part was I didn’t have to hear or see the melt downs. 
+- **Leaving kids home alone while sleeping…** (257 upvotes, 261 comments)
+  - I have 2 kids, ages 12male and 9female. I have reached the ages where I can leave them alone for short periods of time together while I go for a run down the street. Running is my preferred method of exercise, and this kind of freedom to not have to time my runs before my husband
+  - > Are you leaving her a note that you left to run at 6:30 and will be back at 6:50 and she is just hating being alone, or are you not telling her you are out and she is waking up and doesn't know where 
+  - > I would hear her discomfort and talk to her about ways to make this easier for her. How about 2 notes, one in her bedroom and one on the door? Can the note say the time you left and the time you'll be
+  - > I like the idea of waking her up and giving her the option to come with you. She'll probably learn fast that her cozy bed is a nicer place to be at 7 AM. Or she'll have a nice time biking with you and
+- **I keep yelling at my kids and I don’t like who I’m becoming as a parent** (243 upvotes, 119 comments)
+  - I have two kids (5 and 2), and I feel exhausted all the time. From morning to night it’s non-stop demands — food, toys, crying, messes. Even when I sit down, my mind never switches off. Lately, I’ve been losing my patience over small things and raising my voice more than I want t
+  - > Yeah I have been through this. What has been working is restarting skin to skin. I include cuddling in our routine. I do about 3-5 mins with each child in the morning after we wake up and play for a b
+  - > Tell us more about your situation. Are you home all day with both kids? Do you have a partner? If you would like some suggestions, more details would help.
+  - > I have 4 kids, they’re all teens and adults now. I screamed at them a lot and always felt bad. Having young kids is bloody hard and sometimes you just crack. It’s ok for your kids to see you vulnerabl
+- **Getting Nervous About Lack of RSVPs to My Daughter’s 8th Birthday Party** (237 upvotes, 385 comments)
+  - I’ll admit some of my anxiety is just that, mine and not my daughters’s. But I could use advice or feedback. I am a divorced dad of 3 grade school kids and promised each that they can have a friend birthday party when they turn 8. My oldest turns 8 in 3 1/2 weeks and she wanted a
+  - > No one RSVPs anymore. As a mom of 3 between 6-10yrs. It’s infuriating. Best practice I’ve learned is texting an electronic invite, of sending a mass email. We’d usually do that 3ish weeks ahead and I 
+  - > Every party we've ever gotten was sent a week in advance. I would assume it was sent far too early for people to keep track of and consider sending follow ups (or asking the teacher for advice).
+  - > This needed to be an evite. Those kids probably never gave it to their parents.
+- **Are 2 kids easier than 1?** (232 upvotes, 1235 comments)
+  - I need brutally honest answers from parents with more than one child. No sugarcoating. I’m overwhelmed and trying to figure out what I can actually handle. Is having two harder than one in ways people don’t talk about? Do you ever regret it? What breaks you day to day with two an
+  - > Uh easier? Not really they fuel each other and generate chaos. But the difficulty level from 1-2 isn’t as noticeable because you’re already doing most things and the world is built on family of fours.
+  - > Honestly? It depends on the kid and the context. I found going from 0 to 1 very hard and life altering, but was surprised at how easy 1 to 2 was. But then.. I was older, more accepting of how my life 
+  - > Harder in the earlier years, easier in the later years. Gotta choose your hard.
+- **Do parents normally allow their teens to do these things?** (195 upvotes, 376 comments)
+  - Do parents normally let their kids do these things or am I being too overprotective? So my 15 y/o son gets annoyed and upset with me when I don't let him do certain things. He says things like "You're so over protective and never let me do anything", "My friends' parents let them
+  - > “Wandering around town with no real plan” was a pretty common activity when I was 15. The first I’m with you, the second two I have some questions (hanging out in the park after dark isn’t great but I
+  - > Number 4 I would definitely allow. Number one I definitely would not. The other two would depend a lot on the individual kid and the area for me.
+  - > Number 1? No freaking way. The other ones? Of course! They need independence. If you don’t give permission when they tell you the plans, they will just stop telling you the plans.
+- **Burgled with a baby** (194 upvotes, 57 comments)
+  - I’m having a really hard night and could use some reassurance. We came home tonight and discovered our house had been burgled. When I went to put my newborn to sleep in his cot in our bedroom, our room had been turned upside down. The burglar took our wedding rings, couple jewler
+  - > My son, 5 now, was 2 when we had a home invasion. The men threw a rock through our sliding glass doors at around 2 am while we were all sleeping. I thank my lucky stars that we had a big dog who went 
+  - > Baby or not, it’s incredibly valid to feel violated because you were. I’d look at things like motion activated cameras so you have peace of mind going forward that at least you know what’s going on ar
+  - > I am so sorry that this happened. That is so scary and traumatizing. Only thing I can say is it's pretty rare for anyone to return following crimes.
+- **Screen Time Updates from AAP** (179 upvotes, 99 comments)
+  - Digital Ecosystems, Children, and Adolescents: Policy Statement Adding this to highlights for a while since there are often so many questions about screentime. What's okay, what's not okay, how to let your child have an appropriate relationship with screens and media. If you have
+  - > I think this part of the article should not have been left out: Heavier noneducational and solo screen media use is associated with delays in language, cognitive, social-emotional, executive functioni
+  - > Interesting of course. Wild to me the focus on girls in the 13 to 18 range. It’s hard to believe studies are not showing detrimental impacts to boys who spend so much time on screens doing video games
+  - > It is interesting that none of the negatives of screen time under 2 are listed
+- **Preteen's body hair and pool party, how to avoid self shame?** (178 upvotes, 108 comments)
+  - I'm reaching to you because I'm currently at a situation that I lack experience. Context: My ex-husband, my children's father, is currently committed to hospitalization for mental health concerns and is not available to help, this is also causing anxiety in our boys. He's usually
+  - > Give him options. You can help him shave the hair, he goes as is, or he wears a tshirt / rash guard. They are all fine solutions, let him pick which he prefers. Don’t be judgmental about which he pref
+  - > what about wearing a rash guard for sun protection? two birds one stone
+  - > Offer to use Nair or shave his back for the party. I was bullied relentlessly as a young girl for my hairy legs and my parents refused to let me shave. They made me a social pariah until high school.
+- **Parents of Teenagers: Child's friend's parents refusing to help drive** (176 upvotes, 213 comments)
+  - I (45F) am really torn. My 16 year old daughter has a best friend (17M) who lives a little over an hour away. They do not get to hang out much because my daughter is too new to driving to make that drive and her friend is unwilling to get his license. His parents absolutely refus
+  - > Theres nothing wrong with admitting circumstances are in the way of frequent visits. Its 2026, phones exist and are excellent at keeping people connected. Theyre also both almost adults, this feels li
+  - > It sounds like, regardless of their love/like for your child - they do not care. It sounds like the 17M also does not care about your child if he's unwilling to get his license. This young? I'd be mak
+  - > Sounds like you have to decide if you think the friendship is important enough to: do all the driving let her do the drive Is the drive particularly treacherous or just long? Maybe you guys do the dri
+
+## r/Mommit (55 posts)
+
+- **Over the entitlement of people thinking they are entitled to child-free airplanes** (2617 upvotes, 561 comments)
+  - A few weeks ago, I was flying from Narita to Seattle with my 7 year old. We were in premium economy in the bulkhead with a middle and aisle seat. We arrived before the window seat passenger so I got my kid settled and our things put away. My kid was happily enjoying skylaw rules 
+  - > I travel for work. A baby or kid has never: - Groped me - Patronized me - Talked at me incessantly (without invitation) - Gotten drunk and belligerent - Conducted a business call as the plane is taxii
+  - > No for real. I’d rather sit next to a crying baby than a man. Also I just came back from vacation and there was a baby who cried the whole plane ride but my noice cancellation headphones helped me and
+  - > Like me and many other people say, Children are an oppressed minority, they’re the most used for political purposes yet are the least to gain. In every category children are marginalized and looked do
+- **Lost my husband, due with baby #2** (1974 upvotes, 103 comments)
+  - Updated: Thank you so much for the kind words. I’m overwhelmed by the love and thoughtfulness you have all shared. I am in so much pain every single second of the day and long to see/talk/touch him again. He is the person I trusted most and leaned on with everything. He is my per
+  - > I am so sorry for your heartbreaking loss.
+  - > I’m so sorry for your loss. When I lost my husband, there were a lot of Facebook groups I joined that helped. One I know of is specifically for being widowed while pregnant. Some of the other groups a
+  - > Words are insufficient, I'm so sorry... r/GriefSupport helped me so much when I lost my parents, I hope they can offer you some comfort and support. Wishing you and your little ones the absolute best 
+- **My husband hit me last night** (1762 upvotes, 752 comments)
+  - I just....I need to talk to someone, anyone about it. We've been together for almost 15 years and married for 12. We have four kids between the ages of 9 and 2. He's always been my rock and my best friend and I never thought I'd have to deal with something like this. He's trying 
+  - > Tell your parents now.
+  - > He hit you. It is over. It is time to leave. It is unsafe, no matter if he apologizes. He hit you. You, the wife. He is no longer your rock. He is a threat.
+  - > He did it once he'll do it again. He wants to move, you don't. Let him.
+- **Hot take? The internet has unleashed a bunch of monster parents** (1724 upvotes, 437 comments)
+  - Okay I’m on one today, but I genuinely cannot stand reading another post or comment from a parent with such an extreme superiority complex. If your child has a snotty nose (yes, this is the post that sent me over the edge), it doesn’t mean you’re a bad parent. If your child has a
+  - > It is because nuance is dead. This is true of everything. Dog ownership, reading, crafting, DnD, videogames. Everything is a hot take with zero nuance(even this statement right here, oh the irony)
+  - > I’m with you. People have gotten so incredibly judgmental. I saw that snotty nose post lol. There was a comment in another sub criticizing a mom for listening to audio books while she took her 12 week
+  - > Once I saw a scathing post about parents on their phones at the playground. It genuinely caused me to lose it because I’M that parent on their phone at the playground. Why? Because it was the only pla
+- **My babysitter left handprint bruises all over my toddlers butt.** (1711 upvotes, 392 comments)
+  - UPDATE: I just watched her get arrested! 🤩 Update again: she was charged with battery; moderate bodily harm and neglect of dependent. They are both felonies. She also has to stay overnight at jail to see the judge in the morning, so I hope she enjoys her jail dinner and rough co
+  - > That’s horrendous. No one should let a toddler near a rodent ball it’s a recipe for disaster. That was her negligence
+  - > As hard as it will be - Do not speak to or interact with the neighbor or her family in any way. You ending up in jail too is not going to help get justice for your child. She's a dangerous person who 
+  - > You have a lot more paitence than I do.
+- **Mommit changed my life in an unexpected way.** (1628 upvotes, 104 comments)
+  - Just coming on here to say that I made a post about a month or two ago regarding the issue my husband and I are having about whether or not to enroll our little one in public school or homeschool (jury is still out on that). In this post I explained that my husband drives and I d
+  - > That is amazing!!! I hope you are proud of the immense courage and determination you displayed. Way to go Mama!!!
+  - > Good job!!! It takes a lot of character to hear and consider difficult feedback and to overcome something that was scary for you.
+  - > Fuck yeah you go momma!
+- **Went for a hysterectomy today and instead found out I was pregnant with hcg levels of 73,000** (1588 upvotes, 252 comments)
+  - Update ; We are having a baby. I am 8w3d with a singleton. They are baffled that this was missed last month. My Soto called immediately upon getting my ultrasound results an we had a chat. She’s on board with the baby but it sounds like I will be monitored more closely and will l
+  - > Totally possible it’s a molar pregnancy. Those also have insane Hcg levels. So sorry you’re going through this ugh
+  - > Oh gosh, I think this is well above Reddit’s pay grade. Tomorrow will be here before we know it, and I hope you get the answer you are looking for a some clear paths ahead. Hang in there, you are in m
+  - > Being pro life also means considering your own life. I am sorry you are being faced with this 😔
+- **I called CPS on my husband and everyone seems to think I'm in the wrong.** (1326 upvotes, 606 comments)
+  - Okay, not everyone, but my husband and his family. My husband's drinking has been bad and escalating for awhile. It started out as just verbal and emotional abuse towards me, then escalated to being harsher and harsher to our 3-year-old son, then physical intimidation towards us 
+  - > Your husband slapped your son in the face so hard it lasted a week. You would be a horrible parent if you did not report him for it. Try to rest easier knowing that you did the right thing.
+  - > You are definitely not in the wrong here. Get out of there ASAP. For your sake and your son’s. Your husband is not a safe person to be around. Document everything. Create a new, secret email address a
+  - > I do not understand what circumstance slapping a three year old in the face could possibly be the child's fault. Can you reach out to a local DV advocacy group for advice/ support? He slapped a young 
+- **Update - I may have "lost" a new house for my family** (1207 upvotes, 70 comments)
+  - If you click on my profile you can read the old post but it's quite long because I was still processing things when I wrote it. I really appreciated the supportive and helpful comments. To summarize: SAHM of two young children - I applied for an HUD grant for low-income families 
+  - > I prefer my taxes going to this vs ICE, “border walls”, or other frivolous government spending.
+  - > Congrats! I was worried for you and can only imagine what you were going through worrying about losing this chance. I'm so glad this worked out anyway. This is exactly how I want my tax dollars spent.
+  - > I’m glad tax dollars are going to make this happen. This is what they should be for. Enjoy your new home!
+- **Sad about cutting off child free friend** (1177 upvotes, 257 comments)
+  - Last weekend i was invited to dinner at a friends house. It was our first time visiting with 20 month old baby. We where doing our best to keep her entertained. baby grabbed a small essential oil bottle and a singing bowl lying on the table. I checked in the moment whether it was
+  - > She’ll realize one day. I was the perfect parent before I was a parent. I also would not be interested in being around this person anymore either
+  - > Imagine thinking a 20m old isn’t going to touch your “things” at your house lol. Mam this is a baby? I don’t blame you for cutting her off, maybe just take a pause until you’re in a similar stage?
+  - > Everyone Iv ever known including myself wax the best parent in the world and had all the answers about what kids should and shouldn’t do… and then we had kids. 😐
+- **This might be the wrong sub, but I don't know where else to ask. Is it possible to put a 2.5 year old up for adoption?** (1118 upvotes, 723 comments)
+  - I absolutely adore my son. He is the most perfect human being I've ever met. Nothing makes me happier. I love him more than I can put into words. But almost a year ago I got very sick. I've been in and out of the hospital and I've had every test imaginable. They only diagnosis th
+  - > This is insane. Your husband would seriously rather have his son put up for adoption than help out around the house? What? Look into disability assistance programs near you, you may be able to get som
+  - > it sounds like you need a new doctor to discuss pain management options and reflux issues. Yes your son does deserve better but i believe YOU can try to be better for him. Pre make all his drinks food
+  - > i haven’t read through the comments to see if anyone else has suggested this, but CPS isn’t just the bad scary people that take your kids away. they’re also the people with tons of resources to help y
+- **Other moms make me feel neglectful for not being clinically anxious** (1099 upvotes, 272 comments)
+  - I have two daughters, 4 and 6. Today a mom friend stopped by to drop something off. My girls were playing in the backyard and I was in the kitchen with the slider and the window open. I could see and hear everything. they were sunscreen'd. our backyard is fenced in and doesn't ha
+  - > “What if there’s a bee?” Your friend has severe anxiety and I feel bad for her. You are fine.
+  - > I’m a super anxious parent and even I let my kids do this in my fenced backyard. It’s not like your letting them run around in the street where they could get hit or snatched up. It’s not like you’re 
+  - > I was a scared kid and I refuse to let my daughter be the same. "Safe risks" build confidence. I have to check my own anxieties when she is playing or climbing or doing something independently. I want
+- **“2 littles and one on the way, huh?”** (983 upvotes, 89 comments)
+  - My husband’s uncle said this to me at Thanksgiving. I’m 8 months pp with my second, definitely not pregnant. When I said “no, not pregnant” he said “ob, I saw you earlier and thought you were?” I went through 5 outfits before Thanksgiving before I chose one because I felt like I 
+  - > Next time you should just cry. If he wants to make stupid comments, let him be uncomfortable with angry tears 🤷🏻‍♀️
+  - > My husband bought me a spa day about a month post-partum, and the manager thought I was pregnant. Then the woman doing my nails started telling me not to vaccinate my baby. I sat in the parking lot an
+  - > “Bold guess but I’m just fat! Thanks for noticing!”
+- **I’m a CSAM survivor and AI is not what you have to worry about. It’s the computers at school and phone/tablets you put in their hands every single day.** (954 upvotes, 94 comments)
+  - I am in my early 20’s and a mom of a beautiful son. I love art, drawing, music, and cooking and baking. I am a stay at home mom and married to a wonderful man. I am anti-AI and don’t use it in any capacity outside of Google AI summery which there isn’t a way to turn off. I’m am a
+  - > Thank you for your candor. I have a similar backstory and 100% agree
+  - > THANK YOU. People don’t want to talk about this even since after Amanda Todd . You’re 100% spot on. All it takes is one predator messaging your child on something like Roblox , or your tween talking t
+  - > This is so difficult yet necessary to read, and I am incredibly sorry for the exploitation and abuse you experienced. I had unmonitored and unlimited access to the internet as a child, and as I can re
+- **Remember that "don't be polite to men" song?** (925 upvotes, 76 comments)
+  - Edit 2 - I can't resist. My son asked if I could make a part about bad unsafe secrets (they're talking about it In school) so I tacked it on! By the time my kids are grown this will be five miles long. 😂 It's the second to last verse now. ⬇️⬇️ Edit - I just wanted to say that I 
+  - > I love this! One little tweak if you don’t mind a suggestion—I’d change “it only belongs to you” to “it belongs to only you.” Just a slightly more specific placement of the modifier!
+  - > Relevant story! My niece is 14yo and starting to attract the attention of boys (and men unfortunately). She was out last week and some guy started talking about the jacket she was wearing and whether 
+  - > I like it. Saved it for future reference
+- **Our dog attacked our baby** (862 upvotes, 363 comments)
+  - *I posted this in another sub so I'm sorry if you've seen this. It's blown me away how many messaged me thanking me for the story because they were conflicted about what to do, family is pushing them to be around misbehaved dogs, sharing their own ​stories etc. It's made me reali
+  - > I know it was hard, but thank you for putting her down instead of kicking the can down the road.
+  - > In hospital the pediatrician had two bits of advice for us: your baby will cry and it's normal, and keep your dogs away from baby. He treated way too many injured babies because a parent mistook a dog
+  - > Thank you for sharing! My parents got a cane corso Rottweiler mix last year, he’s such a sweet dog but he’s huge and plays rough. My dad showed me his arm full of scabs and told me that it was just fr
+- **Daughter blurted out “I don’t like brown girls”** (747 upvotes, 94 comments)
+  - She is 4 and I was absolutely shocked. My husband I have never, ever spoken like this in any way, shape, or form. It’s not in our language or our way of life. So she obviously picked it up from daycare. When I probed, she said a boy in her class said it. I remained very calm but 
+  - > As a brown nanny of many years, I can tell you this, between the age of 3 and 4, children start to notice skin color and hair texture, and often comment on their observations. You handled it very well
+  - > You handled it well for this age. My son experimented with that when he was about 6 and it was mortifying, but it’s how they process confusing concepts.
+  - > Do you have books that explicitly or implicitly address this and related topics? Does she see diversity among her toys, her media consumption, etc.?
+- **I feel uneasy with my SIL being around my newborn** (711 upvotes, 241 comments)
+  - My husband (38) and I (31) welcomed our baby a couple of months ago. My SIL (42) has been struggling to cope with this change. She has serious mental health issues and, years ago, she and her husband mutually decided not to have children because of her mental health. However, she
+  - > When you have children being a people pleaser is no longer an option. Especially when it comes to the safety of your child. This individual is not mentally sound, so, no. Of course it isn't safe.
+  - > The sister-in-law and her husband decided against having a baby because the sister-in-law’s mental health struggles were something they couldn’t handle having a baby around. But now you’re expected to
+  - > It's not your "postpartum brain", it is very legitimate. I would feel the same. Anyone not mentally stable should not be left alone with a baby, especially since she is in the middle of episodes and a
+- **My daughter saved my life tonight with her tooth.** (650 upvotes, 43 comments)
+  - I know, that sounds weird, right? Well, I’ve been struggling mentally for a little while now ( I am on meds and seeing a therapist ) but some days it’s like you win the lottery only to realize it’s one of those fake prank scratch offs. Tonight was a bad night. I am on medication 
+  - > Your daughter needs you . No matter how bad you feel about yourself or even if you think you’re a bad mom . You are her world . Remember that .
+  - > Your little girl needs you. My mother passed when I was a toddler and I don't even remember her but I miss her terribly. I'm 32 and there isn't a day where I don't mourn her. You'll always be importan
+  - > Hugs. When I was deep in PPD with my first baby I was on my way to one of the millions of appointments I had to go to for postpartum complications and I vividly remember thinking "the baby's not in th
+- **my baby had to get stitches last night** (648 upvotes, 552 comments)
+  - I left my husband with our 17 month old daughter for a few hours so they could spend some time together while I went on a hike. I didn’t have reception, and when I was leaving the park, my phone absolutely blew up with texts from my husband. apparently she fell and busted her eye
+  - > He's mad you "left him to deal with it", but you're the one who actually got her medical attention...? What exactly did he "deal with"?
+  - > Bro panicked and dropped the ball and is now blaming you. Classic.
+  - > Your husband probably feels bad that she got hurt on his watch and is taking it out on you. He knew you wouldn't have cell reception. Taking a couple hours to yourself is not selfish. He's a grown man
+- **I feel like a Shrek mom in a world of hot moms. How do you not become a mess? Is there some big secret?** (630 upvotes, 216 comments)
+  - I feel like a giant mess. I’m a first time mom (30) to a one year old, after 5 years of unexplained infertility. I had a pretty undramatic pregnancy, horrible labour/delivery (PPH), and a rough postpartum. I was lucky to successfully nurse my son, and still am going, but struggle
+  - > Embrace the mess. Buy clothes that scream “mom” but are easy for you. There’s nothing wrong with pants big enough to shove a bottle into the pocket. There are seasons to life and you (and me) are in o
+  - > One year postpartum is different for everyone. At 1 year pp, I was still nursing around the clock and being woken up every 2-3 hours. I looked and felt so exhausted and worn out. Plenty of women have 
+  - > Just want to say that I too, am a Shrek mom. I see other moms and I just do not understand 😂
+- **I found a lost toddler today..** (595 upvotes, 153 comments)
+  - I don’t really have anywhere to get this off my chest… We live in a small community in rural Pennsylvania. It’s a newer development though and is a very family-friendly place. There’s a bunch of kids all around the same ages. It’s also common to let your kids free range here, so 
+  - > My autistic toddler was brought home by a neighbor once. I thought he was in the bathroom. I was so shocked and embarrassed that I didn’t even thank the neighbor. I cried all night long. I thanked him
+  - > You’re a hero! So lucky you found her! Wondering if the mom was embarrassed shocked scared by it all etc that she reacted badly? I’d be truly thankful someone like you helped ; ) And Of course you sto
+  - > I would have stopped. I think you did the right thing.
+- **US Moms, How Are You Doing?** (593 upvotes, 276 comments)
+  - I'm a new mom in the US. I had my baby November. After the election, I thought, well shit. Here we are again. I thought I knew what to expect, we've already been here, right? I thought, well this is the year of the Dragon. My daughter's a dragon. Her generation will hopefully be 
+  - > It's not what I expected to feel. I always thought I'd be at the front of the resistance. Protesting and fighting back hard. But now I have 2 year old twins. My family needs me. My family is also NOT 
+  - > Come on over to r/progressivemoms
+  - > I’m in a suburb of Minneapolis. I work in Minneapolis. I have two little girls. I’m so angry and frustrated. I feel powerless! Everybody says “vote vote vote” well I vote! I vote blue, and it worked! 
+- **From the POV of the little girl I helped today, I wasn't acting like a safe adult!** (573 upvotes, 53 comments)
+  - Ugh, I'm kicking myself enough as it is. If I'm ever asked for help again, I'll be a little more careful with what I ask. I was leaving a playground with my toddler in my arms, and his backpack on my back. I had picked him up earlier from the adjacent daycare. A little girl stopp
+  - > Lmao there were so many moments in this story that I was horrified. However I can be incredibly awkward and can see myself doing this as well 🫠
+  - > those were great instincts for a child to have. i'm sorry you feel a little embarrassed, but I would rather she overestimate than underestimate. if a few innocent parents get put in the "danger" categ
+  - > I’m shocked the parent didn’t ask to speak to you when she called. I think you did the best you could. You took care of your child and helped another child out . Your intentions were good and the chil
+- **This time of year is brutal for a 15 year old with no friend group** (569 upvotes, 159 comments)
+  - My 15 year old daughter has really struggled to find her people. It has been so painful for her, and painful for me to watch. Her closest friend from school ditched her last December, which was devastating. Another friend sided with this girl against my daughter, and yet another 
+  - > I am telling you, the easiest group of kids to make friends with in high school are the band kids. If your high school has a marching band, she should go try to join the colorguard and Winterguard if 
+  - > I just want to point out that you're doing a great job because she's telling you these things and sharing with you. It means she knows you are a source of comfort and support for her. I had a similar 
+  - > This is going to sound really stereotypical and I’m making a lot of assumptions, but it sounds like she’s trying to be friends with the “in” crowd and honestly that can be an uphill battle. Maybe she 
+- **6 week old baby possible renal cancer** (560 upvotes, 58 comments)
+  - I don’t know how to process any of this and wanted to turn to this community to see if anyone can offer any support or similar stories. I am torn up. I had a very uneventful pregnancy, my first baby. 20 week scan was totally normal, and I felt so much relief as I always heard aft
+  - > I know it's terrifying right now, but of all the cancers, I feel like kidney cancer is probably one of the best case scenarios in terms of cancers to end up with. My daughter was diagnosed with bilate
+  - > I am sorry you are going through this. I am a pediatric surgeon. Most renal masses in babies are CMNs and most of those are benign and nephrectomy is curative. Same goes for Wilms in young babies- mos
+  - > I am so, so sorry you are going through this. My daughter was diagnosed with Wilms tumor at age 3. She also spent a month in the NICU after being born premature, so I completely understand the trauma 
+- **The holiday season is devastating as a mom who lost custody of her kids** (556 upvotes, 222 comments)
+  - I'll start like this: I understand that it is my fault that I'm no longer their caregiver. It's a consequence of my own actions and they are probably better off without me. I'm not making this post to complain about how unfair this is. I got myself involved with child services ar
+  - > I hope your kids are having a great Christmas regardless of where they are and who they’re with. You’re their mother, despite the choices and consequences of your actions. I hope you become a better v
+  - > As the child of an addict, I appreciate your words that take responsibility for your actions. I can only imagine the shame and grief that surrounds this time of year and everyday in general. I encoura
+  - > I’m a victim of child abuse and neglect too. That doesn’t mean you can’t grieve losing your kids to CPS. Grief isn’t approval. You don’t owe Reddit apologies, only your kids. This was a rant, not a tr
+- **My kids are getting older, and life has changed so rapidly - left feeling overwhelmingly sad** (540 upvotes, 50 comments)
+  - My kids are 9 and 11 and we are well and truly out of the toddler / little kid phase. I always thought I wanted to be here so badly when my kids were younger. They’re now so independent. They take the tram to school on their own (we live in Germany), they pack their own lunches, 
+  - > Mine are 23, 19, 18, 15, and 12. The teen years are the best part of parenting IMO. They are so much fun. You still have a lot to look forward to.
+  - > 8 and 5 here. Feeling this too, clinging to every cuddle over here.
+  - > Mine are 4 and 6 and you're making me cry. Parenting is such an experience of cycles of gratitude and mourning. I try my best to fully appreciate them as they are and I'm so grateful and proud of each
+- **Apparently our bedroom isn’t dead enough for the dead bedrooms subreddit. But it sure feels ☠️ to me.** (536 upvotes, 169 comments)
+  - 33F with 42M husband. Together for 11 years, married for 7, we have a 1yo daughter. It’s always been like this and I’ve just become accustomed to it, I guess. My husband was a late bloomer - he used to be highly religious, was in a Christian fraternity in college, was planning to
+  - > Life is ultimately about balance. I have no idea what that looks like for you or your marriage but I have found in my 43 years of life that every single human relationship has shortcomings even if the
+  - > My n=1 is that the only guy I ever dated with this kind of background was very similar and frankly, the guy needed regular old therapy, not sex therapy specifically, because his upbringing fucked him 
+  - > My husband had this problem and it was porn addiction. His brain got used to the visual stimulation of it i guess and without it he couldn’t get/stay erect. Once he quit watching it so often he return
+- **An American mother's gesture on Mother's Day has left me in tears (in a good way) and I want to share it.** (447 upvotes, 16 comments)
+  - Hi everyone, for context, I live in Scotland and Mother's Day is celebrated on another date here in the UK. I know that this is a largely American sub so sharing it here too. We were away from home over the weekend and on our way back yesterday, decided to visit a place that is s
+  - > That is so lovely and thank you for sharing 🩷 I don't know anything about this lady but it's possible Aiden is her son who died. I've spent a lot of time in the loss community and lots of families li
+  - > I just read this when I got to work early. Now I have leaking eyes. Incredibly happy tears. Moms are moms in my eyes. Moms are different. Moms are the same. Moms are fun. Moms are boring. Moms look di
+  - > Goes to show you. Us Americans aren’t all that bad 🩵
+- **How to educate 5 yo about SA by fathers without scaring her? TW: CSA** (440 upvotes, 94 comments)
+  - This is a throwaway, first time posting here. Background: Shortly after my daughter was born, I found out her father had raped his intellectually disabled younger brother when he was a teenager. This was not something I would ever expect to learn ten years into our relationship. 
+  - > The courts can modify the custody agreement. Is there court records anywhere saying what he did, or are you going by hearsay? Has he admitted to what he did? I would fight tooth and nail to modify but
+  - > Hi, child therapist here! These are some really good books. Body Safety | Educate2Empower Publishing – tagged "book" I really like the "My body! What I say goes. " It talks about consent, body boundar
+  - > What do you mean, there's no getting out of it? Her father has a history of incestuous rape. Notify the court. Have whoever told you provide an affidavit. I'd be far more concerned about her safety an
+- **I wasn’t included in Christmas stockings** (428 upvotes, 46 comments)
+  - Just thinking about 10 years ago when I was dating/engaged to my husband and we would go to his family’s house for Christmas and they would have a tiny doggy-sized stocking for me attached to his stocking. With just a single piece of chocolate in it. His sister would say “Once yo
+  - > I like the idea of a tiny stocking. I like it for: baby announcements cats dogs fish a Christmas bonus (attached or given by your boss, most relevant if they are also family) imaginary friend engageme
+  - > What a weird thing for them to give you a tiny stocking, but also how sweet that you can be that family now to help welcome a family member’s SO with a big stocking! This is yet another reason why I l
+  - > Unkindness often says more about the person being unkind than the intended target. I'm glad to hear that your cousin and her girlfriend were both brought into the fold. You're right, it's really not h
+- **Just got emotionally destroyed** (424 upvotes, 41 comments)
+  - Honestly, I’ve been looking forward to today all week. I planned for myself to go to a bagel shop I haven’t been to in a long time and then go see the Devil Wears Prada. I wanted to do the bagel place with my husband and daughter but the movie myself. Early on in the week, my mom
+  - > There needs to be a study done on why men love to ruin holidays like seriously
+  - > When women want things for themselves or set boundaries, we are seen as selfish and bitchy. When men do it, they are decisive alphas who control their destiny. I'm sorry your plans got ruined. I think
+  - > It’s not you, it’s them. I’m sorry you didn’t get the mother’s day you wanted. You deserve better. Especially from your husband.
+- **Judged on airplane by a fellow toddler parent** (390 upvotes, 94 comments)
+  - Was on a 3 hour flight with my newly walking 15m adjusted boy. Flight time wasn’t great - he was woken up from a nap to board, and it was his last wake window but he was too overstimulated to eat a dinner properly, and was starting to get tired and frustrated confined to a seat. 
+  - > She probably had her toddler wanting to walk too but she was saying no and telling them to stay sitting. So your kid walking up and down annoyed her because it made hers want to do the same. That’s my
+  - > lol. Last time we took the plane, right behind us were a family of 4, including a toddler same age as our son. That boy watched a show on his tablet, ate, then fell asleep. Ours was trying to play pee
+  - > I don’t think it’s disrespectful, but it really is not safe for a child that young to be walking around on a plane because of the risk of turbulence. I’m surprised no one else is pointing that out. I’
+- **My husband is a Stay At Home Dad - Park Troubles with other moms...** (385 upvotes, 558 comments)
+  - Edit To Add 12.4.26: Based on some of the comments I keep seeing, let me clarify some stuff; My husband is not looking to make friends, just to be friendly/polite to the other parents at the park as our kid attempts to interact with their kids. When I said he is doing his best to
+  - > Other moms treat me this way, too, and I'm not a dad with a beard. I wouldn't take it personal. I have learned that a lot of SAHMs are just mean girls that grew up and had kids and now have park play 
+  - > I'm a SAHM and I personally have never assumed that someone bringing a child to a park isn't related to them lmao. It maybe was those women. I've interacted with dads at the park normally 🤷🏼
+  - > That just seems like two friends who didn’t want a third person, and stranger, in on their hangout. My husband has been a sahd the last year and he has had success just being his regular ol fun dad se
+- **5-month affair discovery, while I have a new baby** (367 upvotes, 111 comments)
+  - Tonight, after hiring a PI, I was given proof my husband has been having an affair since I was 36 weeks pregnant, sexually, and intimate without sex since June. I’m feel so many waves of emotion right now. We’ve been together for 13 years, married 7 and this is our first baby (3 
+  - > Lawyer up, get your financial ducks in a row, and document, document, document. But don’t breathe a WORD of any of this until you’ve served him divorce papers.
+  - > Hey momma if it gives you any hope, I am 27F. I am a single mom to a 10 month old. I am enjoying being a single mom. I am supporting us on my income, with no child support. We get to spend our days to
+  - > Oh no mama I’m so sorry. I’m going to tell you my honest thoughts. You shouldn’t give him another chance. He had sex with someone else and I’m assuming you two have been intimate during this time as w
+- **I went from endless laundry to 5-10 minutes a load** (346 upvotes, 205 comments)
+  - And how I did it has been said on here a thousand times, but I also see ten thousand comments of moms and parents drowning in laundry so I thought I’d share my experience going from the drowning side to the thriving side. All of our laundry hampers have been empty for 3 weeks now
+  - > So we don’t really use dryers for clothes where I am from, we mostly hang clothes to dry on clotheslines. But my tip for this kind of drying is to hang all shirts and dresses on hangers. And when the 
+  - > For me the issue isn’t washing, drying, or folding. It’s putting away. After the kids go to bed their room is inaccessible and during the day our room is inaccessible because my husband WFH up there.
+  - > I do a load a day as well and it’s much more manageable. I start a load when I make breakfast, flip it when I make lunch, fold while I make dinner, and put away when we go up for bedtime. It’s great! 
+- **Take the opportunity to play with your kids at the pool** (345 upvotes, 113 comments)
+  - We've been taking turns taking our three year old to the pool while the other stays home with baby. It's so been so hot, the pool is really the only outdoor thing to do. It is so unbelievably fun to play in the pool with them. Get in the water, get your hair wet, and PLAY! I see 
+  - > Sometimes I play with my kids in the pool. Sometimes I’m on my period. Sometimes I don’t want to wash my hair. Sometimes I just don’t want to deal with not being able to see without my glasses. I wish
+  - > Man you can’t keep me out of the pool. I like to race my kids to see who can swim faster lmao.
+  - > No, I'm tired, lol
+- **I just had a huge meltdown because my daughter made me coffee and it spilled all over my bag** (336 upvotes, 77 comments)
+  - My 11-year-old just learned how to make coffee and she loves to do it for me and my husband now. She was excited to make me coffee today because I have a training for my Counseling masters program I’m in and wanted to do something special. My travel, coffee cup is leak proof unle
+  - > Good on you for not mentioning it to daughter. Hoping your day gets better!
+  - > One time my purse was hanging off the back of our dining room chair and my stepson fell while carrying a plate of spaghetti . The entire plateful of noodles and sauce slid right off the plate and into
+  - > Correction: you didn’t teach her how to close the inside of the top. Plus side; this will make a hilarious family story someday
+- **You won't see my story in the headlines but you may need to read it** (333 upvotes, 19 comments)
+  - I went through postpartum psychosis last year and believed I was on a reality show. I was on high alert. I felt like I was being constantly watched and like if I did everything right, we would all win something, and if I messed up, we would lose everything. Looking back, I was ha
+  - > Thank you for sharing your story. ❤️
+  - > Thank you for sharing your story! Mass General is researching postpartum psychosis and, if you haven't already participated, I encourage you (and anyone else whose been diagnosed) to participate in th
+  - > I really appreciate your story. I did not have PPD to this extent but I remember feeling out of control enough to question it. I think mine didn’t spiral further because I’ve spent years having to be 
+- **Having a baby was stupid** (333 upvotes, 79 comments)
+  - I love my baby, everytime I’m with her I’m in awe of her, she’s perfect and I prayed for her for a long time. I cried today during a pampers commercial bc she was napping in her room and it made me miss her lol. But….. I also have to just get it off my chest that right now? It fe
+  - > Give yourself some time. I felt like straight trash for 2 years. It gets better.
+  - > Please see a doctor. A phycologist or psychiatrist. I had these same symptoms when I was post partum and it turned into really terrible postpartum depression and took me two years for a better turn ar
+  - > 6 months postpartum is still so fresh. Brand new, even. In time, you'll regain what you feel like you've traded to have your daughter. Alone time with your husband. Enjoying your body. Having hobbies 
+- **I hate that I put my daughter in this situation.** (331 upvotes, 65 comments)
+  - The mom guilt is real. As if life is already stressful enough, everytime I blink SOMETHING happens. Me and my 7 year old daughter were finally fortunate enough to make it out of the Women’s shelter after leaving her father of 8 freaking years and moved into a very small apartment
+  - > New title idea “I love that I took my daughter and myself out of a horrible situation”. You did something so incredibly hard, here’s to a fresh start!
+  - > I’m proud of you and you’re not my mama ! Good on you girl I’m happy for you and your baby. It should bring you immense peace to know you guys get to lay your heads down in your own private space.
+  - > I'm proud of you and she will be too. You left so she will not someday have the same type of relationship. You did everything a mom should do.
+- **I didn't realize i was using an authoritarian, harsher parenting style until early summer.** (314 upvotes, 31 comments)
+  - I have never hit her nor did I scream at her, but it was straight to time out & me being super frustrated if she didnt do as I said, if i perceived her to be rude to me (saying "no", throwing herself on the ground for a tantrum, etc). I really didn't see how authoritarian i was b
+  - > This is wonderful. When we know better, we can do better, and you should be so proud of yourself for making positive changes. This will have a lasting impact on your daughter's life and on your relati
+  - > I just got a few parenting books and my oldest kid is 9 😅 At least we are capable of being introspective
+  - > This is such important work. Great job
+- **It's like I get to see the little brain cells light up for the first time** (312 upvotes, 16 comments)
+  - I had a pretty crappy medical thing happen last week. Sinus infection + a neglected tooth = a massive facial abscess that resulted in an emergency tooth extraction and the feeling of someone draining a mass of infection out of my face through a hole in my jaw (0/10 Do Not Recomme
+  - > 🥹😭🫶 just pure magic!! And you deserve it all ✨
+  - > Ugh, I’m so sorry, I hope now it’s been treated though that it starts to feel better fast! Toddlers are balls of illogical rage, but when they’re on form, they’re fucking magic. My daughter cannot cou
+  - > This is why pretend play is so important for little kids. It's a way to practice displaying empathy. It's so cute.
+- **I am going to destroy my marriage with the most wonderful man and dad.** (307 upvotes, 127 comments)
+  - EDIT: This is the second time I had a big crisis since getting our second kid and both times the community here responded with so much support and advise. I am slowly reading it all and believe when I say I am really grateful for what you shared. Thank you so much. My current sta
+  - > As another poster said, you can tell you love your partner a lot and there’s no reason to throw the towel in. 2 kids at 8 months postpartum is HARD. But it seems like you have a great team mate to pus
+  - > It sounds like you love him a lot— and he loves you! That’s not something to throw away because of a tough time. You’re still in the THICK of pp and with two kids? That’s a whole different ballgame. I
+  - > A piece of advice I heard that was really helpful for me postpartum: don’t make a permanent decision based on a temporary experience. What that means to me is, you are going through a LOT right now. D
+- **I think we gotta cut off my lil sister** (297 upvotes, 126 comments)
+  - So this isn't a long story but I'm giving the details I think it needs, it happened just yesterday while my Sister and her 6yro Son were visiting for the afternoon. My 3yro daughter and her son were playing like normal. Feeding the ducks, splashing in the kiddie pool, painted pic
+  - > I wouldn’t allow my daughter to be alone with the boy.. just wow! No accountability at all and it’s terrifying in the grand scheme of things
+  - > You're sister basically said your 3yo daughter brought it on herself. Same as saying, "well look at what she's wearing. She was asking for it". I would stonewall my sister and never talk to her again.
+  - > I would cut her off. That’s not okay and if she’s making excuses like this now it will get worse as he gets older. If you don’t want to cut her off then, don’t allow your sister or child alone with yo
+- **Out-of-touch gifts other family members got for your kids** (284 upvotes, 296 comments)
+  - I’ll go first… MIL was shopping for designer perfume for our 8 year old!
+  - > My MIL got my one year old dance dance revolution to help teach him how to walk
+  - > I once got a newborn outfit for my almost 1 year old. 😅 The person who gifted it even came to me and said “I bought it small so she can wear it right away and won’t have to grow into it.” FYI my baby
+  - > Grandma got my 1 year old a learn to read kit with a bunch of small letter pieces. It was suggested for ages 6+ so I guess I’ll hold on to it for the next half decade 🤷‍♀️
+- **Mom guilt, rabies shots** (253 upvotes, 215 comments)
+  - I need some mental health support. My child loves nature. Bugs, plants, mammals, anything that moves. He’s been bit by everything including a dog and recently a snake. He is also very very reactive to bug bites. I carry benedryl and an EpiPen for him. I recently took him to a nig
+  - > Needles vs horrible death? Needles every time. You did the right thing.
+  - > Rabies is nothing to mess with you did the right thing! Better to be safe than sorry.
+  - > We had to do rabies shots on me, my then 11yo son, and my then 3yo daughter. It was fine!!! Even for the littlest. Ours was also a very low risk encounter (found our cat in the dining room playing wit
+- **I didn’t expect the guilt to show up over something this small** (210 upvotes, 22 comments)
+  - My toddler had a meltdown at daycare pickup yesterday because I got there “too late.” It was 5:12. They close at 5:30. She ran to me, then immediately started crying and saying I was late and everyone else’s mom came first. I know logically that isn’t even true, but in that momen
+  - > By next week, it is possible that your toddler will have a meltdown because you came and picked her up TOO EARLY. (True story - mine has actually had meltdowns for both reasons). I think as long as th
+  - > Sometimes I can convince myself this is a good learning opportunity for them about resilience and I can take the time to explain why or how something happened and reassure them that everything is goin
+  - > My oldest complains when I am both “too early” and “sooo late” to pick her up. When in reality, I am there between 3:55-4:05 every single day. 😂 Remember their sense of time isn’t perfect. The one th
+- **Is it me or the pills? 1 month on Sertraline and I suddenly love being a mom.** (208 upvotes, 82 comments)
+  - Hi everyone, I really need some perspective. I'm 11 months postpartum and had a very rough start. For months, I felt like a zombie, just surviving. I was eventually diagnosed with Hashimoto’s, hypothyroidism, and severe iron deficiency, along with postpartum depression. ​I've fin
+  - > When you take Tylenol for a headache, do you worry the lack of headache isn’t you? Or are you grateful the medicine worked the way it’s intended? My brain needs a little help to work right. That’s whe
+  - > This is the real you!
+  - > It takes away the friction that was blocking the real you from being in full force. This is the real you with less friction. I have been on ssris for four years and it has absolutely changed my life. 
+- **Is it unreasonable to ask for a weekend alone in a hotel for Christmas** (201 upvotes, 153 comments)
+  - I (30F) am exhausted. Like, down to my bones exhausted. I feel like I'm living in a constant state of burnout and I genuinely cannot remember the last time I felt well rested. I have three kids. My son is 6, my oldest daughter is 4, and my youngest is 1. My son has ADHD and has h
+  - > My husband offers me this every year as a birthday gift! I love it. I do 1 or 2 nights at a nice hotel with a spa, get a massage, read in a bath tub, watch an old 90s rom com, and order room service. 
+  - > No, I don’t think it’s an unreasonable ask as a Christmas present. But I also think this level of exhaustion warrants a visit to a doctor. Get your levels checked, see if there’s anything else going o
+  - > Check in early, check out late. Stay one night. Sounds perfect. Maybe you can make it happen during the week, so the kids are mostly at school/daycare? Or import grandparents to help out while you're 
+- **My Daughter is Visually Impaired, and I feel like a terrible mom.** (186 upvotes, 67 comments)
+  - My daughter is my first child. When she was three months old, her pediatrician noticed that her eyes seemed to not want to work together, and she was extremely delayed developmentally. He told me to monitor it but to not worry. Every baby is different. At six months, we were refe
+  - > hey there! my first born has down syndrome, diagnosed at birth that took us completely by surprise and did bring us some emotional difficulty at first in wrapping our head around our circumstances. ju
+  - > This isn’t what you asked for but I think you might want to know about it anyway. I had a friend in college who was born mostly blind. Her parents felt TERRIBLY about it. To the point that they and th
+  - > My niece has Optic nerve hypoplasia, sounds like what you are describing. She just turned 15, and is a strong happy, smart young lady. She is musically gifted, and lives a “normal” life although she i
+- **Dog bit my baby in the face** (176 upvotes, 369 comments)
+  - I’m writing this with tears in my eyes still spiraling from what happened just a few hours ago. My 14m old was playing in the living room, and my older dog(shitzu) didn’t like that he got too close to her and snapped at him. They were less than a feet away from me, I was on the c
+  - > Finding a good home who wants a dog with a bite history is like finding a leprechaun at the end of the rainbow. Noble endeavor but I have little hope.
+  - > First of all, your baby is okay and that’s what matters. Secondly, this is why I always preach keeping babies/toddlers and dogs separated. I’ve been ostracized for stating that we keep our toddler and
+  - > I worked at a shelter that took in every dog surrendered or seized in the municipality from an aggressive incident. Some of these were bites to kids. If you can find a trustworthy family that you know
+- **Hot take: Those “you’ll miss this someday” social media posts are lowkey unnecessary guilt trippers** (171 upvotes, 33 comments)
+  - Yes. I’m referring to those “the days are long but the years are short,” soak it all in, blah blah cue soft piano music type posts I mean I get it. Kids are only little once. It’s precious. It’s fleeting. But some of these posts make it sound like if you’re not cherishing every s
+  - > I don’t mind people feeling sentimental about the brevity of childhood, you do you, but for me personally that type of mindset doesn’t help me be present in the moment, it does the opposite. It just c
+  - > Those things wrecked me for a while. I was struggling with accepting that we were done having kids, extremely sad as I believed that the best days were behind me. Then my kids— because of linear time—
+  - > "The days are long but the years are short". I can look back with love and roses even if I'm overstimulated and acknowledge the absolute chaos of young children. I know that I will not long for that w
+- **Am I being selfish about Mother’s Day?** (157 upvotes, 75 comments)
+  - This year is my third Mother’s Day as a mom. I’m also very pregnant and due early June. Every year my mom wants me to spend my time packing the kids up and going to her house for a brunch with her and my grandmom. Last year I tried to tell her I didn’t want to, because for Mother
+  - > Wow, your mom is fantastic at guilt tripping, truly a master! She’s got a woman who is almost nine months pregnant and chasing a 3 year old around making her think that she’s SELFISH for wanting to ce
+  - > You’re not being selfish. She has had decades of Mother’s Days, and it sounds like you haven’t really gotten any yet. Grandparents Day is Sunday, September 13th. Tell her you’ll celebrate her then.
+  - > Just say no and stand your ground. “Husband has something planned for me this Mother’s Day so I can’t make it. We can either do the weekend after or before but if that doesn’t work I understand.” That
+
+## r/daddit (45 posts)
+
+- **My summer survival plan as a WFH dad of elementary schoolers** (5054 upvotes, 539 comments)
+  - > i really like and respect this but i gotta ask -- does this actually work??
+  - > "Hey kids here are some sticks and rocks, go outside and I'll call you in for lunch. No hospital trips please."
+  - > This is creating an extrinsic motivation loop for a bunch of things you are trying to encourage while simultaneously reinforcing that screentime is a reward It looks like a lot of fun, but it may not 
+- **Wife has control issues, Halloween drama** (2980 upvotes, 710 comments)
+  - > Your wife needs help. This was your son’s moment to sort through his candy, not hers
+  - > Guess it’s my turn to say it, but therapy for sure brother.
+  - > Wtf... kids sorting and inventorying the candy is basically in the instructions manual. get dressed in costume go door to door say "trick or treat" sort and inventory repeat step 4 the next day
+- **Lost My Daughter This Morning** (2975 upvotes, 445 comments)
+  - This is my first time posting here on this sub, but I’m at a complete loss. My daughter (1 week old) more than likely fell victim to SIDS last night and it’s completely tearing me apart inside. We had to feed her formula because of complications my wife was having for her milk pr
+  - > At this raw stage, just keep going for your wife and 2 year old. No big shows of strength, no big efforts, let everyone else handle anything you can give them. Just survive until you can process. Ther
+  - > Sending love Brother.
+  - > Nothing I can say will help. But having experienced something similar, my only advice is to remember to lean into each other, and to grieve and cry together. This will impact you both for years, you'l
+- **We weren't meant to raise children like this** (2790 upvotes, 285 comments)
+  - A couple of days ago I read a post in this sub titled "The canoe has tipped", and I've got to say that it struck a chord with me. It's something I've been thinking about a lot since becoming a father. I grew up in a small town in a small country, and my wife grew up in a village.
+  - > I live in another country than America with the full village feel . There are upsides as you mention, but let's not dismiss the downsides. Parents often have to give up their autonomy to others, as if
+  - > I sometimes wonder if a desire for this style of living combined with housing cost pressures will lead to more intergenerational living . Because you're right, just having other people around, even if
+  - > Lurking mother here. This was an interesting read. My husband and I have no village where we are and have been baby's sole providers for the past five months. While we have deep, loving relationships 
+- **To the dad sitting in his car crying right now: I'm right there with you** (2427 upvotes, 338 comments)
+  - I am currently sitting in the driveway of my house, staring at the steering wheel, and wiping tears off my face. My daughter is six months old and she has been teething and screaming for three days straight. My wife is exhausted, I am running on three hours of sleep, and my job h
+  - > You've got this Dad! Nothing wrong with a cry.
+  - > Hang in there man, it really does move on faster than you think. The stresses and problems wont go away entirely, they will move and change but trust me when I say it does get easier.
+  - > Been there. My one piece of advice is that trying to look after the baby 'together' is usually a lot less helpful than you think. If you can it's usually better to switch out, that way one of you can 
+- **Good article on increasing involvement of fathers** (2407 upvotes, 448 comments)
+  - > Lol, how about 10x. I occasionally saw my dad mowing the lawn on weekends or for dinner when he wasn't working, but it was probably less than 5 times a week. I'm almost always doing something with my 
+  - > I did not napkin math and by the time our guy was ~3.5 I had spent more time 1-on-1 with him that I did with my father. Two years later there's just no comparison. It's a gift but I'm ready for kinder
+  - > Lol 70 minutes a day? I guess 90% of guys are doing zero, cause I think most of us on this sub are doings hell of a lot more than 70.
+- **This one sentence made my marriage easier** (2315 upvotes, 113 comments)
+  - “We are not the enemy- the children are our enemy”. I heard it as a joke and said it to my wife one day after we were snippy with each other after the kids stressed us out. We laughed a lot and now it’s a regular occurrence. The kids will be fighting or misbehaving and one of us 
+  - > Your children are our enemy too
+  - > Sometimes when the kids need something that is annoying the wife and I will play rock, paper, scissors with a twist. The one who wins the game gets the privilege of caring for our precious kids that w
+  - > "We don't negotiate with terrorists " was our go-to when our son was much younger. Who knows, maybe it'll come back when he's a teenager...
+- **Heads up dads (Moana Soundtrack Change)** (2301 upvotes, 180 comments)
+  - Hey dads, you may be like me and just discovered there is a new Moana movie. Went to put on the soundtrack that we listen to almost every Saturday on repeat. Third song in my 4yo son starts throwing a fit that “IT’S NOT MOANA SONGS”. To my ear it was the same thing, but listening
+  - > Me: It can’t be that bad, right? _looks it up_ Shiny sounds like a first-pass in the sound booth. You’re Welcome, can really feel the 9.5yrs on Dwayne’s voice. Absolute cash-grab through and through. 
+  - > Slightly off topic but I think ten years is waaaaaay too soon to do a remake of a movie.
+  - > At breakfast this morning my daughter wanted to listen to Moana. First thing on my feed when I opened Spotify was the new one. Hard pass.
+- **I turned 40 today. My wife made me ball like a baby..** (2131 upvotes, 111 comments)
+  - This happened, and I just need to talk about it and reflect. I was deeply moved by a good freind... and that rarely happens. Today I turned 40. Im a 90s kid and and 80s baby. You fall, you dont cry, you rub dirt on it and you walk it off. I cry like all humans, but its rare and I
+  - > Ball so hard
+  - > Happy birthday bro
+  - > Babies are notoriously bad at ball. Bawling on the other hand, they are the champions at that.
+- **From 25 weeks to 10 months.** (1908 upvotes, 56 comments)
+  - > Hang in there, brother. I personally can’t imagine how difficult all that must be, but it sounds like you’re doing everything you need to be for your little champions. Best wishes, and please continue
+  - > Well, you know one thing for sure about her: she’s a fighter. You’re both doing extremely well. Much love and hope y’all are out of the weeds soon.
+  - > She’s a fighter, 2 years from now, she’ll be be climbing on your furniture and driving you bananas ❤️
+- **Today I feel like I failed as a father** (1885 upvotes, 628 comments)
+  - > Focus on recognizing that you're getting angry and using it as a signal to take a walk or deep breaths. Anything other than engaging with the anger. Don't dwell in regret, but use it as motivation for
+  - > Hey man. This sleep thing will pass. It gets better. If you ever feel stressed, put your child in a safe place (crib) and walk away. Take a moment to breath. If you can seek some professional help, do
+  - > You've gotten good advice on the anger issues. Next time this happens (and it will), remember that you can put him down in a safe place, walk away, and calm down. If his crying is a trigger, put in he
+- **I was never a guy who believed most men made the world dangerous for women, but after becoming a girl dad I see exactly what people are talking about.** (1844 upvotes, 969 comments)
+  - EDIT: I know this is long (especially with the edit), but I ask that you read the whole thing before commenting. I think there’s a lot that gets lost in this type of discussion, and it gets lost because people don’t fully flesh out their thoughts or aren’t given a chance to. I wa
+  - > As a woman, the best analogy I can use is that men drive cars and women ride bikes, and they both have to share the road. (This is probably more of an American analogy than a European one.) Cyclists c
+  - > We’ve worked hard to teach our daughter that men owe her nothing, and she shouldn’t be afraid of hurting someone’s feelings. Edit: meant to say that she owes men nothing. It’s too early. 😴
+  - > Every single woman I’ve ever spoken to on the topic has been sexually assaulted at least once in their life.
+- **I'm a bit lost** (1542 upvotes, 150 comments)
+  - > I would definitely be seeking full custody ASAP if possible. They sound stressed, and possibly in danger, especially given thet your daughter said in the sky tomorrow.
+  - > This is so rough. I also currently live in a culture where calling each other fat can be a form of backhanded affection, and not a day goes by that I don’t worry for my daughters.
+  - > My son who has eczema would end up with scratches like that when he was 3. Their fingernails are so sharp. The scratching could be a stress response or something to do with the environment (too hot, t
+- **My wife and newborn daughter are both in the ICU after a 1-in-50,000 birth complication. I feel alone in this, I'm a wreck and I don't know what to do.** (1517 upvotes, 150 comments)
+  - I don't even know how to write this. Today my wife went into labor and everything was normal. She was fully dilated, the midwife had felt the head, and then within minutes everything fell apart. She had a spontaneous uterine rupture about a 1-in-50,000 thing and got rushed into a
+  - > I have no help beyond saying I've read your whole post and am thinking good thoughts for your family. It might be worth asking the hospital if they offer any social services to help navigate this. It'
+  - > Hey man. My 17 month old son has HIE and went through three days of cooling. We made it through. He’s a happy boy. My wife is here to enjoy it. I almost lost her due to a massive amount of hemorrhagin
+  - > Congrats on your daughter’s birth! I’m so sorry it came with so much scariness. Please feel free to join us at r/NICUParents. There are many parents there whose babies did the cooling treatment. All o
+- **Hey dads! I’m up with bottle duty tonight. Isn’t it great being a dad? My wife snapped this of me and my daughter today!** (1462 upvotes, 90 comments)
+  - > You’re going to love that photo for the rest of your life.
+  - > Keep playing for that lil one! I did since ours was born, and now I have a little, 4yr old partner in crime for Guitar Center runs—which we have to see “drums first, daddy. Then guitars.” Also big ups
+  - > BMFS!! 🤘🏽
+- **Last day of daycare today** (1452 upvotes, 90 comments)
+  - > Congrats and I’m sure that’s a bittersweet feeling!
+  - > Reddit is scrapped by AI services. I’d suggest not uploading your baby’s photos.
+  - > My son finished on Wednesday and it was kind of anti climatic. He’s also been there 4 years. Milestones. He’s taken it well but there have been a few “when will I next see my friends” questions. They’
+- **I changed the bedtime routine without asking my wife. It actually stuck!** (1437 upvotes, 52 comments)
+  - We have a 6 year old and up until recently the bedtime routine was a wonderful-horrible 2 hour epic every night. Every single night one of us (usually me, for medical reasons) would sit in bed with the kid, read a book, tell a story, and then lay with them until they fell asleep.
+  - > Congratulations on this working out, I hope it continues! I remember this is something you've been working on for a while, thanks for giving us a happy update!
+  - > We had something click with my 7yo this year. Bedtime used to be similar to your story, but now he enjoys reading some comics or similar on his own after we've read together. So reading ends earlier, 
+  - > Well done! I've found with my children that consistency is absolutely No1. If you cave in just once to the demands to stay up another 5 minutes etc etc. they'll keep on asking. Give them X minutes of 
+- **My son choked this morning and I think I’m in shock** (1323 upvotes, 174 comments)
+  - My 2.5yo son choked this morning and I’m still shaken This morning started completely normally. My 2.5-year-old was sitting at the table, eating toast, listening to his Tonie. Calm. Happy. Safe. My wife and I were both there eating too. Just a regular morning. Then all of a sudde
+  - > GOOD. JOB. DAD. it doesn't get more Dad than this. If you need to have a cry about it later it's your body processing and just let it happen, don't keep it in. Also, get several life vacs, they're fan
+  - > hey man you did a great job, just wanted to say that. You reacted the right way quickly, and the fact that everything calmed down so quickly afterwards is due to your actions.
+  - > First of all, well done. You did exactly what you were supposed to do! One thing that always helps me is to just have a laugh at the absurdity of how traumatic it is for us meanwhile because of that y
+- **Ex-wife does not want to see son anymore.** (1309 upvotes, 394 comments)
+  - My ex and I separated last year mostly due to her choosing an aggressive dog over our son and I. She has him Friday-Monday as I work on the weekends. She still has the dog and the dog goes to her parents when my son is there. It was going great until my ex called me yesterday wan
+  - > What the... I'm so sorry for you and him. He deserves a better Mom.
+  - > Take full custody - you already know what is the priority for her.
+  - > Take full custody and sue for child support . If she wants to abandon her son, make sure she fucking pays for it. I'm fucking heartbroken for your son.
+- **My marriage is over** (1301 upvotes, 257 comments)
+  - Edit 3: Turns out, my wife has been having an affair with one of my closest friends. He is also married with children. It’s gotten really, really messy. Long story short, my wife is a narcissist and I’m in so much therapy to acknowledge how to move on. Unfortunately, she’s being 
+  - > whatever you do dont move out of the house before you talk to a divorce lawyer
+  - > don't move out, seek a lawyer. it's possible she may have to pay you alimony, or child support depending on how everything shakes out. move into the spare room, focus on time with your kid and stay si
+  - > I'm so sorry. There will be time for you to grieve, and you will need to give yourself space to process the emotional aspect of this in due course, but right now you need to focus on logistics: Resear
+- **It's worth it, I promise** (1278 upvotes, 69 comments)
+  - > This kind of energy is why this is my favourite parenting sub on here. Keep going brother
+  - > You think you’re losing yourself until that little hand holds your finger, and you realize you finally found the person you were supposed to be.
+  - > Hellyeah, This is what I keep on telling myself too. Currently have 4 kids, in school for a B.S. and work full-time.
+- **Let’s post our peak “dad-core” photos. Here’s mine.** (1197 upvotes, 88 comments)
+  - > Yeah, this rocks
+  - > Hey man, need a fellow Dad to stand around and vaguely gesture/grunt while you grill and hype you up the whole time?
+  - > I love photos like this because this is the kind of thing your kid is going to look back on say “damn, my dad was cool as ice”
+- **Vasectomy Reversal** (1165 upvotes, 446 comments)
+  - Well Dads. I’m doing it. Yes, you read that correctly. I paid a trained medical professional to shut down the factory, and now I’m going to pay another trained medical professional to walk the whole thing back. My wife and I have two wonderful daughters, and when I got the vasect
+  - > You have no idea the physical toll that three vasectomies have on a person!
+  - > I am the recipient of two failed reversals . My advice is two fold... Do not do the reversal unless the surgeon grabs some sperm/does a paesa while he is in there and freezes it. 2. When you reach the
+  - > I've heard it's more painful to get it reversed. My wife says it won't be so bad. But there's a vas deferens between her idea of pain and mine.
+- **Dog Bit 1 Year Old** (1159 upvotes, 1031 comments)
+  - > Not worth the risk. Sorry Doggo.
+  - > I have one eye because my aunt refused to put her dog up during a family get together.
+  - > Brother, if this was another family’s dog, “considering” wouldn’t be an option.
+- **To all the dads that comment "put your phone down" - thank you** (1113 upvotes, 86 comments)
+  - I've been in a rough state of mind lately and the kids have been contributing to the stress. At ages 4 and 2, there is a lot of development happening that pairs with strong emotions and challenged patience. I try to stay off my phone, but with it in my pocket, I find myself going
+  - > Its surprising how much the phone can get in the way of parenting
+  - > Thanks for the reminder. I've found myself recently at home in the evenings with my phone in my face. Kids are older and often in and out of the room if even home, but I gotta get away from that.
+  - > Advice on how to gently suggest this to my husband, without it coming off as an attack? 😅 I’m aware that, I too, could only benefit from less screen time. I’m on board. But when I try to suggest, or 
+- **Navigating an affair and potential divorce.** (1063 upvotes, 340 comments)
+  - Keeping this short but with pertinent details. Wife confessed to an affair, coworker, months, ended because he blabber and it affected her work not because she chose her family. She was the one who initiated and pursued it. She cant tell me why. Married 12 years, 2 kids 9 and 7. 
+  - > Don’t make it a very long and messy divorce. Prioritize a clean equitable split that focuses on doing what’s best for your kids. The marriage is over but you can be good co-parents together.
+  - > I’m sorry man. But don’t stay with this woman. Both you and your kids deserve better
+  - > She can’t tell you why, she didn’t confess out of guilt, she’s the one who pursued it, and now you know she’s a cheater. She’s just going to do it again and you will get nowhere. If you can’t communic
+- **About to start my kids on Sesame Street. Are we missing important plot by skipping the first 54 seasons? I don’t want them to be lost or miss on lore** (993 upvotes, 147 comments)
+  - Just realized there are 55 SEASONS of Sesame Street. And best of all, they’re on HBO Max. So weird to see my recommended section has Game of Thrones, whatever the latest murder doc is, and Sesame Street. The completionist in me wants to make them start at the beginning but they a
+  - > Elmo shows zero character development across 55 seasons
+  - > I know you're playing, but If you have Netflix check out Sesame Street Classics . It's a "best of" sampler pack of the old animated skits, songs, etc. The modern show focuses a little too much on the 
+  - > All I know is that, of all the newer characters, Chef Gonger (and the Foodie Truck segments) is the absolute best
+- **Dads have milestones too** (936 upvotes, 39 comments)
+  - > A few months ago I discovered that I could get my now 9 month old to laugh hysterically by blowing raspberries on her belly or chin. Always a highlight of my day when she gets going and then sets me o
+  - > Kid belly laughs are heroin.
+  - > the first time one of my boys went full belly laugh was when i had him strapped to by chest and i was about to hang up a shelf. i took my drill out and did the customary testing (you dads know what i'
+- **Dads of toddlers, is anyone else just completely warped?** (926 upvotes, 367 comments)
+  - Wife and I have a 2 year old and 4 year old. Home life is just dripping in toddlers the entire time. They’re just always under my feet. It’s constant magic tricks, playing dinosaur/jail/hide and seek, picking spaghetti out of the carpet, putting band aids on, combing hair, splitt
+  - > About to have my second kid, two ish years apart. I was scared before reading this, now I am terrified.
+  - > Brother you are in the thick of it and I’m right there with you, we have twin 3 year olds and an almost 2 year old and they all just fight all the time they won’t stop playing with the AC they steal e
+  - > Clean the kitchen, cook, laundry, clean, cook, laundry, cry, clean,.cook, laundry.
+- **Sooo, I'm radioactive** (870 upvotes, 239 comments)
+  - Hello fellow dads. I had a bit of a heart scare a couple months back so I've been going to the heart doctor to get follow up tests done. This morning I had a nuclear stress test performed. It was a bit of a process but i didn't think much of it until it was wrapping up, and the t
+  - > I feel like someone dropped the ball here. This is something that should have been discussed prior to making you unable to help care for your children and pregnant wife.
+  - > On the up side: High probability of developing superpowers
+  - > They should have explained all of that to you, in detail, before doing the test
+- **I just won my fourth consecutive battle to maintain custody and visitation with my children** (862 upvotes, 17 comments)
+  - Very long story short I have had to fight my ex-wife tooth and nail to maintain regular visits with my children. She divorced me a couple years after our third was born. I was in the military at the time and she moved in with someone else while I was deployed. My oldest had just 
+  - > If you are still in the military do some googling for military and vet legal aid. There are all sorts of organizations who provide free legal aid dor just such situations. You have done great on your 
+  - > Huge amount of respect for you dad bro. Your kids will grow up seeing how much they meant to you and it will pay off dividends. Keep it up.
+  - > Don't stop fighting. The more you fight, the more the courts will see your commitment to your children. Also, you can go on the offensive and keep filing for more parenting time. Judges do not want to
+- **I ruined my life** (790 upvotes, 405 comments)
+  - I am mid 30s and I think I never wanted kids and was happy that way. My wife was on the same page but then 2 years ago decided that maybe she would like a child. She didn't want to force this on me so she waited and at some point I could see that she was ready and after meeting s
+  - > I’m you two years into the future. My kid is around 2.5 years old now. She had the same problems. Colic was a nightmare. Sleep deprivation was brutal and in some ways those problems have continued. Bu
+  - > Soon man. 6 months is a milestone. It only gets better from here. There is a light at the end of the tunnel, and it’s approaching faster than you might think.
+  - > A few things. Why is your 6 month old constantly crying? Either that's not true and you're using hyperbole, or it is true and you need to seek external assistance. What kind of work do you do that req
+- **To dads like my husband: Thank you** (746 upvotes, 40 comments)
+  - > I’m genuinely happy for you and your family. I wish I knew better. My wife describes me as a better father than husband. Trying to be better, but the best in the moment sometimes isn’t enough of what’
+  - > Skiing is very unsafe for babies; Consider snowboarding instead.
+  - > Skiiing 8 weeks postpartum is pretty impressive in itself! Congratulations on the addition!
+- **Hot take: there are too many specialized LEGO pieces now a days.** (678 upvotes, 143 comments)
+  - There are way too many hyper specialized LEGO pieces now, and it honestly kind of ruins the fun. Half the fun used to be grabbing a handful of basic bricks and figuring out how to make something, like a house or car, or helicopter. Even if the bricks were all different colors. No
+  - > Could not possibly be a milder take, I've never met anyone who didn't agree with you. Current sets have way too many specific pieces. My kid has some books in the theme of "ideas for things to build o
+  - > Might explain the magnetic tile craze now.
+  - > You can just buy big boxes of classic Lego bricks
+- **Haven’t seen my son in 4 days** (616 upvotes, 137 comments)
+  - My ex partner moved out suddenly and took our 3 year son last weekend. She won’t tell me where he is nor will let me talk to him. For 3 years I’ve been by his side almost everyday except for maybe 2 days. I’ve taught him so many things, night walks throughout the week, making din
+  - > I would genuinely consider calling the police in this situation. Your partner can't just kidnap your child and disappear. I would also contact a family lawyer ASAP. You need legal advice.
+  - > So if the child is yours you have rights. One parent taking a child and hiding them from the other parent without legal cause is considered a type of kidnapping.
+  - > (Assuming in US) Generally speaking and depending on location, unless there's been a custody agreement outlined by the court, a parent can legally take a child and it's not necessarily kidnapping. It 
+- **11yo keeps wiping poop on the wall. Nothing seems to fix this behavior. Dads, what do I do?** (583 upvotes, 223 comments)
+  - My 11yo keeps wiping poop on the wall next to the toilet. Less than a foot away from the toilet paper. We always have a roll on the holder and at least one on the toilet hanger as back up. It started about 3 years ago. Potty training went perfectly for them back in the day and ne
+  - > I was a teacher for 43 years. Every couple of years of so a kid would wipe poop on the bathroom walls. It is a red flag. Get your kid checked out by a physician and tell them your concern. And get you
+  - > Talk to your pediatrician
+  - > At 11 yrs old? That’s a big red flag, dad; this isn’t normal at that age. Something isn’t right, maybe a trauma response, a psychological disorder, or some other mental issues are at play. He said he 
+- **Gaming resentment** (581 upvotes, 313 comments)
+  - I used to be a gamer back in the day. Pretty good, too, usually the top or near so out of my group of friends. So naturally I was excited to game with my kids when they got old enough (we started with street fighter ii and mario kart). Needless to say, I wiped the floor with them
+  - > Play less competitive games or games which are more about thinking rather than pure reactions? I have a great time playing XCom 2 or Battletech - turn based games. My daughter hardly ever beats me at 
+  - > Welcome to single player games, the best storytelling imo.
+  - > Start moving to coop games, brother. Let your kids work as a team with you. Kirby Super Star is a great game for that age group
+- **Mother avoids toddler nearly any chance she gets, toddler starting to show signs of favoritism toward me** (541 upvotes, 145 comments)
+  - My wife and I both work from home 8 am to 5 pm. We have a 2.5 year old daughter. The trouble is that my wife seemingly avoids spending time with her any chance she gets. It all started with her saying she wanted to sleep in more. I had no problem with it because I am a morning pe
+  - > You two need to have conversations. Two ways. She sounds unhappy. You seem unhappy. You need to communicate your needs. Set boundaries for your own sanity, and don’t rely on her to uphold them. You ha
+  - > Some parents are like certain dog owners - they want a cute pet but underestimate the work. It could be PPD. It could be that she doesn't know how to play with the kid. Either way, you guys have to fi
+  - > When you’ve talked to her about it, what have you said? If you said “you don’t seem to want to spend time with our daughter” of course that is going to go badly. But have you asked if she’s okay? And 
+- **You think it gets easier when they’re adults, and you’re an empty nest.** (540 upvotes, 23 comments)
+  - Life gave my (29) daughter a series of unfortunate events that caused her to choose to move cross country, multiple states away instead of just one. Well another series of unfortunate events came up causing her friend to bail on going with, and my daughter knew I’d offered alread
+  - > Much love to you dad! Feeling helpless is the worst. I hope you will get to visit your daughter soon and get to give her a hug.
+  - > Years ago I was on a road trip well away from home in a rental car. There was a lot going on, including my dog getting seriously sick while we were 1,000 miles away, I ended up getting into a fender b
+  - > Sounds like you've done a great job raising her to be independent, adaptable and self reliable. Well done!
+- **Ten years since I started my sobriety journey** (522 upvotes, 31 comments)
+  - > Almost 2 years here! Way to go, and thanks for the inspiration!
+  - > Very nice, great work. 11 years for me, I wouldn't be half the dad I am if I hadn't stopped.
+  - > Congrats, man. We're proud of you.
+- **Doing things for the last time as a family and being fortunate enough to realize it.** (486 upvotes, 36 comments)
+  - There are things we do with our family so often that we don't even think about it. From big important things to the mundane. For me last night it was a mundane thing but then it hit me that it will be maybe about another year that we will all as a family get to do it again... and
+  - > My kids are still small and I pick them all up every day because I know one day I won’t. I also try to say yes a few times a day when my first reaction to some requests is “no sorry, I’m busy with thi
+  - > Brother, I’m REALLY struggling today with the kids (15M / 12F) going back to school and continuing to realize these epic weeks of time together are running out. As the break went on, I became more and
+  - > Ending our holiday break last night actually kept me awake for most of the night. Another Christmas logged in the memory banks and we'll never get it back. Bitter sweet to say the least.
+- **OH SNAP! Tiny human #5 is on the way.** (480 upvotes, 597 comments)
+  - > "You know what it's like having five kids? Imagine you're drowning. And someone hands you a baby." - Jim Gaffigan Congrats
+  - > In this economy?! Selling them or something 😜
+  - > I want to say congrats. But am i crazy? Both of those say not pregnant? I only see 1 line Edit: This seems to have turned into a fight between people with good monitors, and people with bad monitors. 
+- **Reminder to hug/call your dad's if it's an options. I'm about done with this year** (469 upvotes, 38 comments)
+  - > As a fellow farmer I just want to say I can feel your pain. All that is extremely tough to happen in a year and especially when owning a farm. Hang in there man. Always remember that you've still got 
+  - > Fellow farmer, Im so sorry for your loss. That is my nightmare, currently trying to make things work with my wife strictly because i cant afford a divorce and could possibly lose generations worth of 
+  - > That sounds very tough, sorry for this everything you are going through
+- **Got my Wings Clipped** (427 upvotes, 78 comments)
+  - > OP is going to gain 75 pounds while nursing his gonads
+  - > All I got was a 2hr break, and then it was back to toddler wranglin’
+  - > Yeah the worst part for me was the lidocaine injection.
+- **Well, the wife made friends.. now what do I do??** (380 upvotes, 154 comments)
+  - So she’s been a SAHM for like 10 ish years. I’m used to being the sole provider but times are tough and she’s finally gone back to work. She’s only working part time but she’s in with a group of younger girls that are really into going out and celebrating. This is awesome because
+  - > Try a new hobby. Personally, I love disc golf.
+  - > You sir need some friends, or hobbies, or friends with hobbies, or hobbies with friends. Got any of your old network you can dust off connections with? Maybe social with some other other parents in yo
+  - > My wife and I have gone back and forth on this. The key to making it feel fair is both people get the same amount of time off. So you should get nights off to go have a beer with a friend / play dnd /
+
+## r/beyondthebump (30 posts)
+
+- **Car Accident at 24 weeks and potential brain damage to baby** (822 upvotes, 94 comments)
+  - A few days ago, I was in a car accident. I was t-boned and while I walked away with a few bruises, I was rushed to the ER at my local small hospital to check on my baby. While fetal monitoring and ultrasounds showed a happy healthy and very energetic baby, a blood test showed tha
+  - > Hi! I'm an early intervention provider and exclusively work with babies 0 to age 3, a lot of them born early or with birth trauma. Babies are resilient. I've seen babies born at 28 weeks walk and talk
+  - > No idea if this will make you feel better or not but it is something I didn't know until it happened to me. Babies can be incredibly resilient. Like so resilient that it seems like a damn miracle some
+  - > While I don't have any advice, I can offer my sincerest empathy, as I was in a horrible car accident at 35 weeks pregnant back in June. I broke 3 ribs, sprained my wrist, and had more bruising than I 
+- **Regretting my second** (639 upvotes, 312 comments)
+  - I can’t believe I’m even typing this out but I really need to get it off my chest to strangers since I can’t say it to anyone in my life without sounding like a monster. I’m 6 months postpartum with my second baby and I have never been more miserable. Yes, I have ppd and ppa but 
+  - > 6 months old is way too young for an autism diagnosis or even suspicion of autism. And I say this as a mother to a 3.5 year old with very clear autism. He was diagnosed at 3 and we suspected it since 
+  - > It’s too soon for any autism worries. I have a 3 year old who was very behind in gross motor, growth, language, etc. She still is a little behind but she has made huge leaps we never saw coming. Don’t
+  - > For what it’s worth, there are many levels of autism. My brother is autistic (middle child of 3). He wound up with social challenges that other kids didn’t have, and that did make his life more diffic
+- **I hate that vaccination feels scary.** (628 upvotes, 347 comments)
+  - I’m in a friend group that happens to contain a lot of people (who I love and who are great parents) who don’t vaccinate their kids. They silently assume I’m also not vaccinating and give me tips on how to get around doctors “pressuring you” into it. My sister also doesn’t vaccin
+  - > What's even scarier to me is that you are surrounded by that many unvaccinated people. Just another reason why you're doing the right thing getting your kid vaccinated, jeez
+  - > Two babies have died of measles in my state in the last week or so because of “great parents” like them who don’t vaccinate, and completely obliterated herd immunity in their local area.
+  - > Great parents don’t not vaccinate their kids. Your friends are bad parents.
+- **He didn’t plan anything for Mothers Day.** (587 upvotes, 112 comments)
+  - Title explains it all. Our first Mother’s Day as parents & he asked me yesterday what i wanted to do for Mother’s Day.. Horrible HCG my entire pregnancy I lost 25 pounds the first trimester. Subchorionic hematoma that resulted in bed rest, replaced by AI and subsequently laid off
+  - > Use that spa package yourself! Or for you and a friend.
+  - > I’m grossed out by all the women here saying he’s not a mind reader, or she should have planned it for herself. Stop making excuses for lazy ass men!! It’s not a “man” thing, it’s a selfish person thi
+  - > I’m more concerned that you “spent your savings” on him. You’re a SAHM! Do you not have joint finances??
+- **You're probably overestimating how much your behavior will affect your future child/teen/adult** (565 upvotes, 118 comments)
+  - If you're raising your baby in a safe household & keeping it clean and amused and well-fed, you're doing great. Don't worry about not playing Mozart, or being on your phone too much, or letting the baby watch TV alongside you. These things don't matter nearly as much as influence
+  - > This is not the point of your post, but something you said struck me - about letting your child just “be”, as if that is a negative thing. Children need time to just be. So that they can turn into peo
+  - > I absolutely agree that many traits are carried by genetics, however - I have seen behavioral issues most in my friends’ kids that do unlimited screen time. Hands down, more than eating junk food or r
+  - > When I was freaking out about every single choice I made while pregnant, my OBGYN said something to me that really resonated: ”Crack addicts can have healthy babies and stupid people have kids too.” T
+- **My baby fell 14 inches and fractured his skull** (480 upvotes, 85 comments)
+  - I just hate myself and life right now. I do not know a more careful (and anxious!) parent than me. I am so vigilant about safety. Three days ago my 7 month old rolled off our bed during a diaper change after I stepped away for one second because my 3 year old fell and cried out (
+  - > Sorry to hear that OP. If it helps this happened to my sister years ago and the bed was a lot higher. She had a skull fracture. She was completely fine. She was in all honors courses throughout high s
+  - > Currently work as a paramedic, used to work at a Childrens Hospital. You said he wasn't inconsolable and was behaving normally? heck, I would have shrugged that off too. Head injuries always look abso
+  - > Wow I'm so sorry that happened. It was very unlucky that your baby had a fractured skull. Was it the side of the head? A er doctor told me that the side of the head is more sensitive.
+- **SIL CRIED because I wouldn't let her hold my sick preemie and now I am the monster** (454 upvotes, 233 comments)
+  - Honestly just sick of this. My baby is now 11 weeks corrected and she has had back to back colds, it's been really hard mentally for us. We took her to in laws' family Christmas and didn't let anybody hold her except husband's grandad (baby's great grandad). Apparently this made 
+  - > It sounds like you need to distance from these people if possible until you feel your child is healthier and able to bond with them in the way they are demanding. Some people just can't comprehend wha
+  - > SIL has mental problems 🤣🤣🤣🤣 This is ridiculous. Sounds like a 3 year old being denied to hold a puppy.
+  - > I let my family hold my preemie at his first Christmas, when he was 3m old, and he ended up admitted to the children’s hospital 4 days later. Take that how you will… but you aren’t overreacting.
+- **I’m a Labor & Delivery nurse and I have PTSD from my own delivery** (349 upvotes, 56 comments)
+  - I’ve been a Labor and Delivery nurse for a number of years, and I had my first baby girl back in October. My pregnancy was uncomplicated, I had a rough first trimester with the constant nausea and vomiting but luckily subsided and I made it up to 36 weeks working and I felt great
+  - > Let me tell you the other side. I had a traumatic miscarriage (had to be hospitalized) and the nurse that took care of me after my D&C had gone through a very similar experience, I was her first patie
+  - > I’m sorry for your trauma. I want to offer some encouragement (ish)- my emotions were sooo heightened those first few months. Time did heal and emotions lessened by 3-6 months. I also worked at the ho
+  - > I'm a midwife. Ive had 2 babies, in the hospital I go to for most of the births I attend. My births were fine, but both were premature and needed NICU time and that was traumatic in itself. The idea o
+- **I wish all the autism content would just disappear** (255 upvotes, 118 comments)
+  - All I see on my feed is "10 signs your child has autism", "how I knew my baby had autism before their first birthday", "red flags for autism in an infant". It has made me SO anxious. So, so, sooooo anxious. I just wish it would disappear. I am eternally jealous of the mothers of 
+  - > You should start pressing “not interested”. You’re probably interacting with the content unintentionally and then your algorithm is feeding you more of it. Or just take a break altogether!
+  - > Get off social media. I never see any of that shit.
+  - > Just for the flip side. Autisim isnt the end of the world. Im autistic. I run my own buisness, own my own home, have a hot husband and two kids and lead a very happy life
+- **UPDATE: Doctors keep worrying me over the fact my son still refuses solids at 8.5 months** (192 upvotes, 17 comments)
+  - I wanted to make a seperate post updating on my son given he turned one and we progressed a lot from this post. https://www.reddit.com/r/beyondthebump/s/A3tRubRdb7 In short, my son had been outright refusing any form of food for 3 months, not a lick, not a taste from 6 to 9.5 mon
+  - > Wow, I am so impressed you stuck with it until you found a pediatrician that would listen! Lots of parents would have been discouraged
+  - > I can tell how much you love your son, with all the efforts you put into getting him to eat. I salute you, mom! Was your son a good eater at the breast/bottle? My daughter loves playing with food, but
+  - > Im glad you were able to find solutions !!! I haven’t started solids yet so my idea might not work but maybe mixing your homemade fruit purées with the store bought ones and slowly decreasing the rati
+- **So FUCKING over this.** (188 upvotes, 209 comments)
+  - My daughter is 6 months old, and OH MY GOD. This shit is so fucking hard, I don’t know how anyone does this. All she does is cry and scream ALL DAY. Bath time, screams and cries. Getting dressed, screams and cries. Eating, screams and cries. Chilling, screams and cries. Going out
+  - > It never hurts to get a second opinion from a different pediatrician.
+  - > This doesn't sound normal. I would push her pediatrician to investigate deeper. Acid reflux could be why she doesn't sleep or eat well and can cause lots of crying. I hope you figure something out!
+  - > I know everyone has already recommended getting more opinions from other pediatricians, so I'll just say I agree with that! Are you open to other suggestions just like random ideas? I only say this be
+- **Baby's pediatrician laughed at me for being a stay at home mom** (173 upvotes, 72 comments)
+  - My family is moving to a new city next week so this is the last time I'll ever see this pediatrician, but I'm honestly feeling so embarrassed about this. Today I took my baby in for his 2 month check up and vaccines, on my own. My husband is usually with us, but couldn't get out 
+  - > The original post content no longer exists here. The author used Redact to remove it, exercising their right to control their data & privacy. Ghost gray soup spark thumb outgoing makeshift
+  - > Girl, do not go back to this pediatrician. The comments he has made are completely unprofessional and would make anyone uncomfortable. File a complaint with the office. Sorry you had to deal with this
+  - > > At my baby's first appointment with him, he asked me why I was wearing such a short skirt when I was 4 days postpartum. This is sexual harassment and you should report this piece of shit. I would po
+- **Postpartum wife wants divorce** (172 upvotes, 139 comments)
+  - Hello all, apologies if this is not the place for it, please let me know where is the best place to also post this. Wife and I are in our early 30s, had our baby girl 8 months ago. At around the 3 month mark my wife's body started rebelling against her with all sorts of joint pai
+  - > I don’t think there is anything you personally can do. She needs a doctor.
+  - > She sounds like she has PPD, I know she doesnt want to seek help for it, but I can get much more severe... you need to contact her doctor and tell them what is going on.
+  - > I remember hearing along time ago except in cases of abuse never get divorced within a year of having a kid because it often is hormones talking. My best advice get her family involved if they like yo
+- **I miss the newborn stage so much** (172 upvotes, 32 comments)
+  - I find here everyone couldn’t wait to escape it, and yes it was difficult with the monotonous routine of feeding, sleeping, no sleeping, changing, crying. And even in those moments where I had no idea what I was doing as a new mum, and wanted to cry, I adored it. I’m crying almos
+  - > I feel the same way about the newborn stage! However, I kind of feel the same way about every stage once it’s six months past. Be careful as you will likely look back at this age and feel the same exa
+  - > I think everyone feels differently. I’ve seen lots of posts with this same sentiment. Meanwhile, you couldn’t pay me to bring back the newborn phase. I’m having so much more fun with my toddler.
+  - > I love newborns too! I love how weird they are, almost more like a semi-sentient plant than a human. I love the little squeaks and grunts and the smell and how you can hold them on one arm. Their litt
+- **I think my mom is having an identity crisis as a grandmother** (159 upvotes, 90 comments)
+  - My mom started watching our baby at the beginning of the month and it's basically been a disaster. For as long as I can remember my mom has been praying for a grandchild and this baby is her first. She's envisioned this chapter of her life being a primary caregiver for her grandc
+  - > So your mom basically denied your baby the two most basic primitive needs? That is not ok
+  - > The baby is going to start associating your mom with being hungry and sleep deprived and that's going i make your baby hate her 🙃
+  - > It's so refreshing to actually read about someone doing the thing that will solve the problem. You're going to love daycare. They know how to feed babies, no problem. And somehow, like wizards, they k
+- **Nobody talks about combo feeding being an option from Day 1** (158 upvotes, 101 comments)
+  - I'm so mad. My baby is 3 weeks old. During pregnancy, I researched and read about the ways to feed my baby. I met with nurses and doctors too. I am an anxious person, had a breast reduction a few years ago, and had a very rough pregnancy. I knew breastfeeding was going to be hard
+  - > I’m sorry that your team did a poor job of informing you of this option. For what it’s worth, you could get your supply back with pumping and giving in a bottle. Baby is still young enough to learn to
+  - > I think you’re kind of glamorizing combo feeding a bit. It still requires a ton of upfront work to build a consistent supply and get your latch right. So many of the same reasons that shied you away f
+  - > I am combo feeding and honestly it really sucks. My baby is having trouble latching because of my no use stupid flat nipples and I have to use those little nipple hats (if that's what they're called).
+- **What age would you *choose* to start daycare?** (151 upvotes, 524 comments)
+  - So imagine you didn't HAVE to send your kid to daycare but had the luxury of choosing an age for them to go once or twice a week for social skills, ​making early friends, boosting confidence, and just having fun playing with toys and learning, and I guess the benefit of getting u
+  - > I would send them to preschool at 3 instead of daycare
+  - > My son just turned 18 months and we started sending him. It's the earliest I have felt comfortable because he is just starting to get excited about learning and socializing. It feels like he will bene
+  - > I was able to choose, and we started with preschool at 3 . He was also potty trained and could speak. We intentionally waited for those milestones so I would feel more comfortable about it. I’m super 
+- **Moms Who Don't Define Themselves and Their Lives By Motherhood, Please Talk to Me** (128 upvotes, 147 comments)
+  - I want to hear from women who feel like they're still the same people inside as they were before kids, who see motherhood as one life choice they made among many and not their sole source of purpose, meaning, identity, etc. Women who maybe didn't want kids before changing their m
+  - > Step 1 is have a partner who supports you. Can you offer each other reprieve?
+  - > I’m the same except better in every way (after years, not months). Raising children will hold a mirror to you and if you’re a humble person who desires growth, you’ll improve over and over again. And 
+  - > I don’t know if it’s possible to become a mother and stay the same as you were before motherhood. I have struggled with it. Becoming a mom for the first time was a much bigger adjustment than I antici
+- **Do you regret being a SAHM?** (126 upvotes, 218 comments)
+  - Im a FTM to a literal ray of sunshine. He's 4.5 months old and I have 1.5 months left of my maternity leave. I work in tech sales at one of the world's largest companies and make high six figures. I've worked for 15 years building my career and enjoy it (even if it doesn't really
+  - > I don’t necessarily regret the time I spent staying home but I only did it because we couldn’t afford any other options. With such a great paying, flexible job…. I would absolutely not even IMAGINE wa
+  - > I was teacher for 8 years and finally quit after the birth of our third child - I have never looked back. I love being with my children and being the one pouring into them each day. I can keep up with
+  - > I’m also in tech and my baby bonding ended after 6 months. I was NOT ready. Things I’m thinking about next time around…tacking on 30 days of unpaid PTO, stacking my vacation to almost zero out and the
+- **Went to the ER last night with 9week old** (120 upvotes, 79 comments)
+  - My husband and I are first time parents and both run extremely anxious. Our 9 week old had a fever last night of 100.9 and was spitting out the Tylenol, barely eating and breathing rapidly. He just got his two month vaccines earlier that day. We decided to take him to the er just
+  - > Well listen girl, if it was gonna happen somewhere, at least you were already in the ER, am I right? Up that lexapro, my friend. It’s what’s keeping me sane over here.
+  - > I have a 1 and 4 year old. If I listed every time my kid got hurt that I blamed myself for it would be an embarrassingly long list at this point. Kids fall a lot. You did the right thing taking your c
+  - > You should never feel stupid for getting medical care for your baby, even if they turn out to not need it! Babies are so fragile in the early days that something that's fine to us is really harmful to
+- **What is the most bizarre mishap you’ve had since having a baby?** (116 upvotes, 138 comments)
+  - Either through lack of sleep or just the logistics of having to navigate new baby life (or both) Mine is almost swallowing my Loop earplug thinking it was my postnatal vitamin. We have to sneak into our own very dark bedroom at night so we don’t wake our baby up who’s in the next
+  - > During my mom's recent visit she was holding my three month old daughter to feed her a bottle. I grabbed a bib and, without any hesitancy, started to put it around my mom's neck. 😭 Was a really good 
+  - > I named my daughter after my mom. When her pediatricians office called me and said “is this (daughter’s name) mother?” I was like “oh no, you’re calling the wrong number this is (daughter’s name’s) da
+  - > Picked up a crying baby that had apparently turned around in the crib and proceeded to try to calm and shush them holding them....upside down. Took more than 2 seconds to notice. Less than 2 minutes t
+- **5 months pp husband wants divorce** (102 upvotes, 51 comments)
+  - Title is explanation enough. During pregnancy, things dramatically shifted between us. He chalked it up to identity crisis, questioning us, questioning life, and that when the baby was born we’d be good again. That was partially true. We had a good run until I went back to work. 
+  - > "He says he sees who I can become and is not interested." Yes, because you're not you. You're a pp mother trying to survive. If he was my husband I'd approach it by saying, "Ok, let's be real. I agree
+  - > My husband and I had an EXTREMELY difficult first year after our first was born. Lots of resentment, periods of extreme fighting, periods of silent treatment. It was rough. Divorce was discussed multi
+  - > This is so hard, it’s such a monumental change for the both of you, but for you especially! I’m sorry you’re going through this. I was once given the advice to not make any significant relationship ch
+- **Whole Family Sick…. Definitely Should Golf!** (90 upvotes, 19 comments)
+  - My son (H, 2yo) and I have been fighting back to back viruses for the past three weeks. His pediatrician diagnosed him with an ear infection last week, prescribed amoxicillin, and sent us on our way. Well, that didn’t help. H started having fevers and diarrhea and was sleeping te
+  - > I hope you told your husband his behavior was out of line.
+  - > Girl…get on Door Dash and buy yourself a fancy iced coffee. Get the toddler a cookie and get yourself a freaking scone. If there’s money for golf, there’s money for a treat for you too.
+  - > Did you speak to your husband about this? Why did he even walk out the door, I would have gone ballistic. Call that man's parents and tell them to deal with his self indulgent behaviour.
+- **Anyone else feel real dread about having a second child after how intense the first years were?** (86 upvotes, 48 comments)
+  - I’m looking for perspective from people who felt fear and dread before having a second child and how you worked through it. I have one child who was born in May 2024. The last 30 months and the transition into motherhood have been much harder than I anticipated (it’s been humblin
+  - > It took me four years to try for my second and I was much the same - pregnancy, postpartum, having a newborn was super challenging for me and I dreaded doing it again. When my son got older we got int
+  - > I was dreading having a second! I worried my head off during pregnancy about life getting terribly hard again. The second has been so much easier and I'm actually enjoying the newborn phase with a tod
+  - > I always thought of having 2 kids. But after the first one, I was convinced that won’t have a second. Once my son turned 2 things got a lot easier and fun even when it was tiring. Then I came across a
+- **A comic about finding new love for your body through loving your child.** (65 upvotes, 14 comments)
+  - Hi all! Long time fellow bumper (I graduated in 2013, a metric eon ago). I make a comic about motherhood, identity, geekiness, mental health, and getting through it as best I can. I'm still here and on the other motherhood subs often, and so often the conversation goes towards le
+  - > Oh my goodness. I absolutely love this, and it really resonates with me, but I've never seen the way I feel about my body after kids expressed like this before.
+  - > You are ALWAYS a joy to find here. I've been reading your comics for a loooong time and you helped me through two pregnancies and three babies and all the nonsense that's played out since then. Thanks
+  - > Oh thank goodness! I lost the name of this comic through a series of computer fuckups, and it was really really helpful for me dealing with motherhood. Thank you for creating.
+- **20 months postpartum and I’m still mourning my body** (48 upvotes, 16 comments)
+  - I love being a mom, but I hate the body I live in everyday. I’m 20 months PP and I still feel completely lost. I love my child, but motherhood changed me in ways I wasn’t ready for. Not just emotionally. I have diastasis recti. My feet got longer. My skin flared with KP. My hair 
+  - > Are you me?! Going through the same thing 19 months post partum. Hated my body. No libido. Generally exhausted. Please know that you're not alone. I think this is just a season of motherhood. Your bod
+  - > Dude, same. I’m 4 months postpartum and seriously questioning why the hell I did this. I look at pictures of me in college, or my wedding photos, and I miss me. I used to feel fat back then…. But it’s
+  - > Ahhhh I can relate. I literally ugly CRIED (tears and everything) after realizing I had some prolapse following delivery. I felt so embarrassed for some reason? My husband bless him was supportive but
+- **Bittersweet goodbye for the pregnant me - baby blues approaching PPD territory** (42 upvotes, 6 comments)
+  - I can't stop crying. My baby is very cute. She is very loved, very wanted, a rainbow baby after 7 years of waiting. But that's the problem- I can't stop crying. My pregnancy went horribly, from severe nausea and aversion until the 5th month, GD on the 7th month until 10th. On top
+  - > There is a lot to mourn and process for you with your journey for sure. Maybe later though? You mention it was "just days ago" that you felt her kicking inside you? How old is she? It's very common fo
+  - > It sounds like you’re right on time for the ‘baby blues’ - an awfully cutesy name for something that can feel totally horrendous. I had it with both my babies, starting around day 3 and for me lasting
+  - > Sending you so many hugs. That's a lot of emotions to process all at once and those first few weeks postpartum are filled with so many hormonal swings. I definetly missed being pregnant too and strugg
+- **Does anyone else miss their old life?** (40 upvotes, 36 comments)
+  - I feel so guilty even typing this because I absolutely love being a mom, and I love my daughter more than anything. It’s not that I miss going out drinking or staying out late or anything like that. What I miss is the freedom. Being able to just go for a walk by myself, step outs
+  - > Anyone who doesn't miss their independence to some extent is lying imo. Things in life are trade offs. A decision as massive as having kids has benefits and downsides too. You're not a bad mom for thi
+  - > Yes, yes I do. I love being a mom, but I also miss my old life so much. You are not alone.
+  - > Not alone at all. I definitely think about it a lot of how much I miss just being on my own and being able to do things with my husband on a whim. I admit I was always open to being a mom but also was
+- **I feel I lost my personality postpartum** (35 upvotes, 54 comments)
+  - I know what everyone is going to say — “give yourself grace” but I need more than just a reminder that I am 3 months postpartum. Ever since I gave birth, I have felt like a shell of myself. I often feel empty and totally disconnected — like my personality has been sucked dry from
+  - > I'm not going to tell you to give yourself grace. I am going to tell you that you are probably right. You did lose bits of you, and you are hardwired in these early days to do exactly what you're doin
+  - > I have a 13 month old and I told a trusted friend that even if someone sat me down and told me all the downsides to becoming a mother, I would downplay them and insist that it's what I want, but the o
+  - > My second baby is 7 months old. My first is 27 months. I still feel like a robot. Same here with zero hobbies. And whatever interests I did have I don’t have any time for except maybe 1 hour at night?
+- **My dad died** (27 upvotes, 11 comments)
+  - My dad died yesterday. My baby is 5 months old. Much of my maternity leave was spent visiting him in rehab facilities or the hospital. Once I went back to work we drove 3 hours round trip every Sunday to visit him. Even though his death wasn’t completely unexpected it still reall
+  - > Just want to say I cried so much in front of my infant, during the day, at night - and she is now a totally happy, well adjusted 2.5 year old who has no recollection of it. Cry away with no shame ❤️.
+  - > My mom passed away when I was 6 months pregnant. She was elderly and declining. I knew deep down she wouldn’t meet my baby. I’m so sorry about the hole in your heart. It fucking sucks and there are no
+  - > I lost my dad 9 months postpartum. It was very very sudden and traumatic. There's a secret code in the dead dad club, but especially so when you're a parent. The hardest part about being a mom has bee
+
+## r/toddlers (15 posts)
+
+- **Parenting a 3 month old and 3 year old is just exhausting** (784 upvotes, 303 comments)
+  - I’m just venting but omg wtf. My almost 3 year old runs wild. My baby wants to be held or in a carrier all day. There’s so much poop and pee everywhere. I lose my temper by 10am every day. The house is chronically a wreck. Getting out of the house requires a Herculean effort. Ple
+  - > Nah that's ground zero for the shit. You're just in it right now. It gets easier. 3 month olds are demanding af, and 3 yos are unruly and undisciplined, that's healthy and normal, not a statement abou
+  - > I swear our 3 yr old is harder than the newborn lol but running on less sleep and having to deal with the 3 yr old is HORRIFIC 😂
+  - > I only have 1 kid and she is almost 3. it is very hard. I can't imagine doing that while nursing a 3 month old the same time. Honestly if your family can afford the money, get as much help as you can 
+- **If your child's pre-school/daycare has a "that kid" please know the parents are probably as freaked out as everyone else.** (778 upvotes, 140 comments)
+  - I don't know how this happened but my son has developed a terrible temper. He's the kid at daycare who bites, who hits, who throws things. He's basically on final warning from getting kicked out of the program. I don't know what I've done wrong. But if there's a "that kid" in you
+  - > The waitlist for the developmental pediatrics center for an evaluation was 2 years long. We paid for a private eval in got in within 2 weeks. That may be an option for you. I’m sorry you are going thr
+  - > I understand. But getting him diagnosed WILL help.. You and him... You can't fix what you don't understand or see
+  - > Okay .Heres what I would say to them next time asked ...... " Hi yes we are still working on it actively as discussed the last time. On ( blank date) we contacted his pediatrician to get an appointmen
+- **Does anyone else have "Meal Decision Fatigue"? I feel like I'm just rotating the same 3 beige foods. 🫠** (708 upvotes, 160 comments)
+  - I am officially out of ideas. I feel like I’ve served the same rotation of nuggets, pasta, and toast for two weeks straight. I tried looking at Pinterest/TikTok for inspo, but I am not emotionally prepared to cut cucumbers into star shapes or bake "quinoa spinach muffins" that I 
+  - > Yes. My 3 year old just wants snacks and fruit and dairy products. Nothing else. It’s exhausting. I’ve resorted to bribing her with the reward of a popsicle if she eats her dinner. I know that’s not t
+  - > Some of our go-to low to no prep foods: A can of beans drained and rinsed. Frozen broccoli warmed in the microwave with butter. Yogurt and frozen blueberries. Microwaved frozen breakfast sausage. Chee
+  - > Things my toddler will eat: any sort of tomato pasta (tuna bake, spaghetti, meatballs- I use frozen ones), shepherds pie, chilli (throw everything in slow cooker), stir fry, beans on toast, cheese on 
+- **We can’t stand our almost 3 year old :(** (553 upvotes, 555 comments)
+  - Our son is turning 3 on the 15th and I just need to vent. He has always been a demanding baby and toddler, but it’s been an absolute nightmare fuel recently. He hits us, whines ALL. DAY. LONG., doesn’t want to go to bed, doesn’t want a bath, doesn’t want food….he is against us on
+  - > I once was told by a child expert that some kids cannot handle choices. That negotiating and giving options can overwhelm their brains and increase meltdowns, confusion, tantrums. She said she had 3 c
+  - > Look, he’s not behaving this way because of some TV and sweets. Unfortunately, it might just be his personality! I saw an influencer recently who has also struggled with her son’s behaviour at similar
+  - > Let’s please reframe your words. Saying you can’t stand your son is making your brain feel instinctually at odds with him. Instead, please affirm that “this is a very tough stage in his development an
+- **I lose my evening every night I put my 3 year old to sleep** (481 upvotes, 242 comments)
+  - EDIT: wow I feel so validated, thank you to everyone that commented!! My daughter goes to a Montessori preschool and they're required to make them nap until they're 4, and I genuinely think that if she didn't nap during the day she'd be tired a lot sooner. Some weekends we skip h
+  - > I have no advice but you are not alone and I feel so seen right now because of your post. Other people just absolutely do not understand
+  - > Sameeee. I’ve been held hostage at bedtime for years now with my 5 year old. But i stopped the falling asleep in bed part by not laying with him anymore. After books, i move to the chair and still hav
+  - > I’m 68 and I really really wished my mom or dad laid next to be to help me sleep. In those days they let us cry ourselves to sleep. I’m sure that affected me throughout my life. I was such a quiet ten
+- **I'm throwing away every screen in the home during my 15 month old's nap today** (425 upvotes, 129 comments)
+  - Idk what else to do. I feel so much guilt. I got sober from an opioid addiction and during my detox, I didn't have anything in me to be an active or happy mom. My husband was working 60+ hrs a week and I was suicidal, angry and snapping so easily, it was just horrible for like 4 
+  - > So what I’m hearing is a mum who did something really fucking hard and now you’re jumping in to make your family’s life better. Well done.
+  - > The bad news is their little brains are very plastic and absorb everything. The good news is their brains are very plastic and absorb everything. I support getting rid of every screen, at least for aw
+  - > At 15 months, you can turn this around with minimal impact on your child's development. Take away the screens, replace with soothing routines and lots of attention and love. But I will warn you that t
+- **I'm a crap Mom and hate spending the weekend with my toddler** (416 upvotes, 327 comments)
+  - Plus I cannot wrap my head around how people love it and what's wrong with me. I love her, don't get me wrong. However, I have a pit in my stomach every weekend. I spend the days just waiting for bed time. She doesn't play with toys...at all. She won't do anything alone. All she 
+  - > Girl get out of the house. That age is horrendous to be at home alone. Go to a park, beach, zoo, friend’s house, grocery store, walk down the street, literally anything that doesn’t involve having to 
+  - > Can you do activities outside? Looking at sheep, riding a Bike, playground, swimming? My girl is an outside only child, we're all losing our minds being stuck indoors.
+  - > You dont sound like a crap mom. I’m a SAHM and feel this 95% of the time, toddlers are exhausting. All day long entertainment, catering to their needs, and they still find something to be mad about! I
+- **My 2 year old had a febrile seizure today and I’m not okay.** (405 upvotes, 138 comments)
+  - TW: description of a seizure My goodness. I don’t even know where to begin. I’m so traumatized from what happened today and can’t stop crying. I will be seeking professional counseling but for now I need to get this out and desperately need advice for how to move past this. My so
+  - > Pediatrician here. I can tell you how common and harmless they are, but that’s not what’s important right now. What’s important is that you watched your kid die, get resuscitated by EMS, and rushed to
+  - > My husband had one when he was 1 apparently. My very hardened, stoic farmer in laws still get like a trauma glaze to their eyes when they talk about it. I'm so sorry. It's totally benign apparently. I
+  - > Crying reading this. I am so so sorry. I haven't experienced this, and have no advice. But my heart is absolutely broken for you. I would need therapy too. I think that's absolutely the next move.
+- **How I Finally Got My 3yo to Put on Her F*ing Pants** (374 upvotes, 37 comments)
+  - Hopefully this stupid idea helps at least one person. It has saved me from losing my sanity when I thought i was going to strangle her every morning. We've all been there at least once with our 2-4yos. "No I don't wanna get dressed!" Etc. The battles every morning that turn into 
+  - > This is something I read in Happiest Toddler on the Block or How to Talk So Little Kids Will Listen (maybe both), and it does help. Though it's really hard to be silly (or think to be) when you're run
+  - > I'm 💀. Loving the accent work. 10/10, no notes.
+  - > Love this!! Being silly is almost always the solution to my toddlers resistance. If he’s in full on meltdown mode it won’t work (and will just make him angrier) but otherwise it helps so much. Just do
+- **the worst part about having a low sleep needs sensitive toddler?** (366 upvotes, 158 comments)
+  - the fact that no one believes me! why is it that people with high sleep needs babies don't believe that low sleep needs babies exist? no one can fathom that my toddler goes to sleep at 9:30pm and not a minute sooner. "have you tried starting bed time earlier?" "have you tried bat
+  - > Hello from another low sleep needs toddler mom. It’s so so hard. I once saw something that said we parent 40 extra hours a week ABOVE AND BEYOND parents with high sleep needs kiddos. All this to say t
+  - > lol if we get ours down before 10pm I consider it a win. And that’s with cosleeping. Low sleep needs babies have the worst FOMO
+  - > When they go to bed later but wake up earlier🫠😩 How? Why? Feeling then urge to keep tally to go wake them up in their teens/20s 😭😂
+- **My daughter doesn’t deserve such an angry mother.** (334 upvotes, 145 comments)
+  - I have the sweetest most intelligent 19 month old. She’s well behaved and caring and is my heart in human form. I don’t know what’s wrong with me. Throughout the day I have the most patience with her. If I’m on low sleep and she’s not napping or going to bed it takes 30 seconds o
+  - > I spoke with a psychiatrist and started prozac for this exact same thing. Its helped TREMENDOUSLY.
+  - > I was like this. I have done A LOOOOOOOOOOOOOOOOOOOOOT of work on emotional regulation. I was NEVER taught it so when my son came, it opened up a whole a$$ can of worms that I didn’t even know I neede
+  - > Sleep deprivation is a torture technique and a war crime. Sometimes they play the sound of a baby crying to add to it. It's literally used for torture and people give up state secrets to make it stop.
+- **PSA, if you’re not keeping a list of the funny things your toddler/young child says, start now!** (330 upvotes, 72 comments)
+  - Since my son started talking, I’ve kept a note on my phone called “his name-isms” and he’s 4 now. I still add things here and there, but I look back at the list and laugh all the time. It’s such a small, fun thing to do and you can share them with your kids as they get older. My 
+  - > “I can see your underwear mama?” “No thank you, I don’t want to show you my underwear at the table.” “Oooh. Mama vulva shy” 🙈🙈🙈🙈
+  - > May 30, 2026 (age 5): "When does Santa rest? He needs rest after all his ho'ing."
+  - > When my oldest was around 18m he used to roar at "Danny lions" Whenever someone tells something we dont want to hear, my husband and I still say "no say me that!"
+- **Losing Myself** (328 upvotes, 79 comments)
+  - My (24F) toddler (2y 10m F) was diagnosed with brain cancer 6 months ago. This isn't really a post about the brain cancer, more about the things no one warns you about and just a bit of a rant I suppose. My daughter and I live at the hospital, which is 3.5 hours away from home, m
+  - > There is a light at the end, you are doing good. Frankly, when people talk about “national service” and the need for it, this is actually the type of thing we need folks to come help with. Thank you f
+  - > I’m in total and complete awe of you (and your partner). Thanks for sharing your story. It’s so easy to take it all for granted. I wish you, your husband, and your daughter continued strength — and ha
+  - > Holy crap. My day is done of complaining. Thank you for the reminder to be grateful. You are an amazing mom. Your husband is an amazing dad. And your daughter seems like she’s amazing as well. Praying
+- **Recently adopted 22mo boy. No routine, lots of tantrums, looking for guidance 🤍** (326 upvotes, 113 comments)
+  - Hi everyone, My husband and I recently adopted a 22-month-old little boy and we’re in that phase of trying to figure things out and give him the structure he’s never really had. In his foster home, his main “entertainment” was TV and playing with other non-verbal kids. Now that h
+  - > Congrats on your new addition to your family! At 22 months you will be in a 1 nap schedule. Likely he will need to be awake for about 6 hours in the morning, nap for anywhere between 1.5-3 hours depen
+  - > You’ve asked a lot of really important questions - I’ll just speak to one of them. I’d make sure your child is getting assessed by a speech language pathologist as well as a child therapist. They, alo
+  - > you can’t really introduce structure without causing more frustration. Best advice I have for you agree with your partner on your hard no’s remember that it’s your job to hold boundaries not end a tan
+- **The 18month toddler logic is officially here. What’s the most irrational thing your kid had a meltdown over this week?** (300 upvotes, 292 comments)
+  - My daughter is 18 months old, and we’ve officially entered the phase where everything must happen exactly as she envisions it in her head, even if it violates the laws of physics. Today’s biggest offense? I peeled her banana. Apparently, she wanted to eat a peeled banana, but it 
+  - > Dad and i hugged (we aren’t allowed to touch)
+  - > My son wanted a cracker. He brought me the box of crackers he wanted. I gave him a cracker. DRAMA ensued
+  - > Unclear. Something about milk. Maybe because Dad handed him the cup instead of Mom? Maybe because he wanted it set down on the table first? Maybe we just secretly didn't want milk after asking for it?
+
+## r/workingmoms (15 posts)
+
+- **I feel so seen (by a spreadsheet)** (606 upvotes, 120 comments)
+  - Last night I reminded my husband (for the third time) that he needs to take 3 days off of work next week. When he responded with surprise and a "I didn't know I needed to plan to do that" (FOR THE THIRD FUCKING TIME) I snapped. So today I built a spreadsheet of all the household 
+  - > I need your example. Could you share the tasks?
+  - > Did you include “make an entire spreadsheet so husband picks up the slack” on the spreadsheet? Because I feel like that would be a 5.
+  - > on the very good plus side: you are taking a rational approach, you and your husband are communicating (he could work on listening though 😅😅), and he agrees with you and what the spreadsheet is show
+- **Corporate moms - AI Burnout?** (292 upvotes, 121 comments)
+  - I put corporate moms because I feel like that's who this would be most applicable to, but if you are a non-corporate mom who is also having AI shoved down your throat at work, please have at it! I am so over AI. My team alone currently has 7 (SEVEN) (!!!!!) AI tools that have bee
+  - > They have to justify the cost of the licenses and tokens somehow! 🙄
+  - > Omg yes! I literally went to an AI progress meeting last week where a product manager showed us how he took ChatGPT through FIVE prompts and iterations to get it to make ONE slide about the role of a 
+  - > I feel like they are just doing this to justify layoffs.
+- **Became a SAHM for a bit due to layoffs. Grateful for the experience but I quickly and painfully realized it’s not for me.** (170 upvotes, 63 comments)
+  - I (31 F) was laid off from my job as a product manager in tech in May. It was a bit disorienting because I had never been laid off before, I spent the past decade building and growing my career. I had definitely reached a point of overworking and burnout and even though the layof
+  - > I came to a similar conclusion during COVID. I respect SAHMs but mannnnn not for me.
+  - > Same! I teach higher ed and last summer decided I wouldn’t teach over the summer and would stay at home with my 3 and 4 year old for 3 months and try my hand at being a SAHM and see it was something I
+  - > Honestly imo being a SAHM is like any other job- it takes a while to get used to and even longer to actually be good at it. I was home during beginning of covid right before it started for about 16 mo
+- **A Marriage That Slowly Became Survival Mode** (135 upvotes, 42 comments)
+  - I don’t usually share personal things like this, but I’m feeling really alone and I know I can’t be the only one living this reality. My husband was in a serious accident a few years ago, and it was the result of his own choices. Since then, emotional regulation has been a major 
+  - > I know you are just looking to vent, but I can’t stop myself from saying, please consider getting a divorce consultation now. If you wait until you are making more money and have been supporting him s
+  - > I think separating is the right move, but it seems like you’re the one paying for the house, so you should stay in it.
+  - > You need to leave his ass.
+- **Most unhinged burnout tips** (124 upvotes, 129 comments)
+  - Title. What are the most non-traditional things you’ve done to recover from burnout? I feel like my life is a revolving door of responsibility from getting woken up by the dog, taking kid to daycare, work, then the third shift/dog is acting out for attention and kid needs to be e
+  - > Slightly unhinged: Never be home. My kids are so much easy to handle outside the house. My husband is gone this weekend and I'm scouring all the parent group chats for activities. Movie night with fri
+  - > Hey so I’ve got a 3 year old, almost 2 year old, and a husband who works 12 hour night shifts. I feel you. Here’s things I’ve done when I’m overwhelmed with life: Scream into a pillow Taken my kids on
+  - > I luckily have a lot of PTO built up at work. If its really bad, I sometimes tell my husband Im going to work then call out halfway there, come back home after he drops off for daycare and sleep all d
+- **4 day work weeks** (101 upvotes, 40 comments)
+  - A 4 day work week would change my life overall for the better. I’d have a day to complete the household chores without interruptions so when my kid is at home on weekends I can actually spend quality time with him without having to worry about laundry, dishes, cleaning the kitche
+  - > I try to do my tasks during my remote work days. Hopefully my boss is not reading this.
+  - > I went down to 80% time after having kids and that combined with WFH feels like I have hit the work life balance jackpot! Kiddo is home with me on my non working day so it's not always productive but 
+  - > Agreed, it’s life changing. I work longer hours Monday-Thursday in order to have Fridays off. I can’t do this when my child’s new school starts because of the school’s hours, so I’ll have to work Frid
+- **Laid off and haven’t been this relaxed in years** (93 upvotes, 25 comments)
+  - Title nails it. I worked in tech marketing after a career pivot for the last seven years. The first two years were amazing. Different company, great team I’m still friends with. 3+ years ago I moved to a unicorn, and I immediately knew it was a bad fit. I kept thinking they’d lay
+  - > “And worst of all, I realized I stopped trusting my ability to make a better move” ^ wow - this really really hits home. Reading though your post made me realize I’m way more burned out than I let mys
+  - > I feel like I am you but a couple of years behind. Shifted from a totally different career to marketing ops for a tech company, it’s been great but is getting worse as the company and my responsibilit
+  - > Same exact thing happened to me 5 months ago! Right as I decided to quit, they cut me. Best thing that ever happened. I am a new person.
+- **Accepting I won’t have a larger family** (61 upvotes, 25 comments)
+  - I’m a bit raw right now as I’m 6 days post op from a hysterectomy. I’m having a hard time emotionally with the solidity of never having a third child. My spouse and I had to do IVF for our son, and my daughter is from my previous marriage. After our son was born in 2023, we had a
+  - > Let yourself feel your feelings right now. You will eventually grow to accept it. I imagined having 4-5 kids! Two is what I have and more does not make sense. (Autism and depression in my household to
+  - > i haven’t dealt with this, but i just want you to know it’s okay to grieve what you thought your life would look like. it sucks that external factors and circumstances outside of your control are cont
+  - > Hugs from another experienced in IVF. You are entitled to feel your feelings and grieve the circumstances. The surgery is done and there is no going back so it makes sense the finality of it is hittin
+- **Is this burnout?** (60 upvotes, 50 comments)
+  - I’m a senior swe at a FAANG company. My husband is also in tech and very busy. We have a 4 year old. My day starts with getting the kid ready for preschool, get breakfast for him, make coffee for us, drop off the kid. I then come back and either jump into meetings and have a late
+  - > You said he cannot step in earlier but you mentioned you make coffee for both of you which implies he’s home. What is he doing during the morning routine? It always stands out to me when someone says 
+  - > Outsource outsource outsource! I’m assuming you both have high income. Don’t worry about dinner prep, cleaning, shopping, laundry. All of those things can be hired. Focus on time with your kid and hus
+  - > I am a single mom with primary custody. One of the most important things for me is to stay on top of regulating myself. I do therapy, go for walks, take meds, read real books, and I try to focus on th
+- **Advice on Quiet Quitting** (48 upvotes, 20 comments)
+  - I have been unhappy at my job for almost a year. I’ve worked here for 4 years and we went through a restructure last year and I got a lot more responsibilities without any additional pay. I asked for a staff member to be hired to take some of the extra work off my plate. It doesn
+  - > I would not quit with the state of the current job market. It is definitely easier to find a job while you have a job. You're doing the right thing by starting your job search now. I'd stick it out an
+  - > I did the quiet quit thing in my last role and it definitely caused anxiety. During work hours, I was perfectly fine doing the bare minimum and procrastinating…but then I’d wake up the in the middle o
+  - > Rather than “quiet quitting”, which implies doing the bare minimum (and can come back to bite you) I think it’s better to reframe it as “letting some balls drop.” Basically, you work your job 8-5 (or 
+- **Burnout symptoms or signs?** (48 upvotes, 44 comments)
+  - Working moms: what were your signs or symptoms of burnout? How did you "diagnose" yourself, and how did you find time to solve the problem? Mom of a 4 year old and 1 year old, Plus a homeowner and a wife and a senior leader in tech with literally 13 direct reports and I'm trying 
+  - > I had zero patience with my kids. No matter how small of a deal something was, I just felt like snapping at them (and sometimes did). Spill a box of raisins on the floor? I wanted to snap! I don’t hav
+  - > My burnout was so severe - nervous breakdown. It started with me pulling my hair out. I couldn't stand noises - the kids iPads drove me insane. I was overwhelmed by smells, sounds, noises, touching. I
+  - > My burnout became a nervous breakdown. The "little" things I remember showing up were: Easily annoyed, every little inconvenience was too much for me to handle. I'd become overwhelmed to the point of 
+- **Is it time to throw in the towel** (40 upvotes, 27 comments)
+  - UPDATE: I was laid off last month. With some of my payout. It's been an amazing summer! I think I'll give up on the C Suite. I dont think it's worth going through that ever again. However, I feel the clock ticking and the market is rough. I know I don't need to describe the magni
+  - > Would it be worth getting the C suite title, sticking with it for a year or so and add to resume, then quit? Might make going back easier if that’s the plan. If no plans to return to work, yes, quit!
+  - > No major advice but I’d try to think about which path best supports how you want your life to look in 5-10 years. Is it worth pushing a little longer to get you to a role you really want? Or do you fe
+  - > You are in a rat race right now. I would not make any life alerting decisions at this point. It sounds as a rage quitting honestly. What you need is a great vacation first and some sort of a break. Ca
+- **Career moms: Do you need to really want kids, or is doubt normal?** (37 upvotes, 170 comments)
+  - Edit: Wow, I didn’t expect to get so many responses! Thank you all for taking the time to reply. It really helped me a lot, and will definitely freeze my eggs until I meet the right partner. Hey working moms, 33F here — very career-focused, and honestly unsure about having kids. 
+  - > I love being a mom to my 18m old. My life is really full of a kind of joy that makes the hard stuff feel worth it. BUT If I had the option to go back and have a kid with any of my friends husbands ins
+  - > Don’t have kids if you don’t want them! Just get a dog!!! I didn’t want a kid until I wanted a kid. For me the desire just arrived. I was 32 when i started wanting a baby, and went into labor with my 
+  - > Everyone likes to say that you need to be 100% sure you want a kid. I don’t think life is so black and white. I was never SURE, but I was sure that I had a solid partner and that I liked spending time
+- **Burnout with no end in sight, what else can I do or try** (32 upvotes, 27 comments)
+  - I'm so exhausted and done. I'm about to complain a lot so I will preface it with saying Im very grateful to have a job, have my kids, have a house and I know how much worse things could be. But I'm getting to the point that I hate the person I have become and how my kids will rem
+  - > Burnout is very hard to deal with, and tough to get out of without major change. Is there a way to change roles at your current company for a fresh start? Can your husband do something different for w
+  - > Burnout is real and very much physical too. Is there any chance to take a leave and seek treatment?
+  - > OP, what is your husband doing to work on his reactivity?
+- **I feel like I’m not doing life correctly.** (30 upvotes, 12 comments)
+  - I’ll keep it short because right now I’m just crying in the bathroom at work. Warning: mention of suicide (not myself, I’m not in that headspace). 3 degrees, underpaid. Can’t find a new job. Left teaching due partially to burnout but also due to the death of my brother, who shot 
+  - > Your just in a tough spot, therapy should help deal with the loss of your brother. Honestly, look for something outside your field. I felt like I failure when I ended up at the post office and not usi
+  - > You don't suck. You don't! I am really sorry that you are having such a tough time. What a heartbreaking way to lose your brother. There is nothing that you could have done. But I am really sorry that
+  - > Honestly, it sounds like you should put the weight loss on the back burner.
+
+## r/SingleParents (15 posts)
+
+- **Solo parenting is awesome!!** (359 upvotes, 102 comments)
+  - Since there’s a ton of doom and gloom about being a single parent, and even more with solo parenting, I’m here to say it’s amazing and better than having a partner. I’ve been a solo parent for eight years, since my kiddo was a toddler. I get to decide everything about how to rais
+  - > I agree! I’m honestly really glad I don’t have to co-parent. Or concede to some other opinions. My daughter is 17 and a senior now. We go to concerts together, shopping, play games.
+  - > IVF SMBC here due with my first next Thursday (daughter) and STOKED
+  - > ‘We can get as many cats as we want’ 😂
+- **Blue Wave For Our Kids! WE DID IT!! 🇺🇸 🎆 🥹** (240 upvotes, 30 comments)
+  - [M-29] Our Kids Future has been changed by a complete clean sweep tonight and we can now live and raise our kids in peace knowing everything is about to change not just for us parents but for our kids and there Future... What a time to be alive witnessing one of the biggest polit
+  - > Girl mom in georgia i feel a slight relief and hope for the first time in a long time.
+  - > Preach. Last night was the first time I felt hopeful for their futures in years.
+  - > I’m jealous yall experience hope. It’s so repetitive and cyclical and all a big business. So they’ll fix something before they mess things up in a new way. And then reverse. And then reverse. And then
+- **Got broken up with over being a single mom** (84 upvotes, 174 comments)
+  - I’m not really sure how to write this, but I guess I’m just looking for someone to talk to. I’m a fully single mom, and honestly, I’m feeling pretty heartbroken at the moment. I was in a relationship with someone for two years, and he recently decided to leave because he found my
+  - > I'm sorry this happened to you. Unfortunately, we're not for most people. It takes a lot to date a single parent. I would try to focus on the fact that you kept a relationship for 2 years as a single 
+  - > You and your kid dodged a bullet. I've been a single dad for 9 years. I know the feeling of being single forever might get to you but I always look at it as you never want your kid to feel like they n
+  - > For someone to say they are breaking up with you because you are a single mom, after TWO YEARS, is like him saying this isn’t working out because you are too tall for him. It is the most non-excuse ex
+- **Crying my eyes out on yet another holiday** (69 upvotes, 44 comments)
+  - I’m widowed and single w four kids and no family around and no friends who do stuff with us in person etc So I mthr absolutely burnt out overwhelmed adult who has to make all the holiday events etc happen Always so depressing and stressful. Yes I’m doing it for them and no I don’
+  - > Darling, you don’t. The best fourth of julys I remember are running around the neighborhood or in my yard with sparklers. My parents were probably in the house? Grab some sparklers and popsicles and s
+  - > That was me. I kept it simple. Back yard picnic with whatever I had on hand and town fireworks. Remember the blankets for sitting and bug spray. Maybe call around and see if any classmates are also go
+  - > My child is with my mom and I am sofa-rotting. I have a very high stress job and this three day weekend is just me getting some peace that I usually never have, despite how much I absolutely love bein
+- **Single Dad of four boys** (66 upvotes, 64 comments)
+  - I'm 53, going through a divorce after nearly 20 years of marriage, and raising four boys, ages 10–17, who live with me. Between work, finances, school, football, baseball, basketball, groceries, laundry, transportation, maintaining a house, dinner, breakfast and trying to remembe
+  - > What you’re doing is hard. I’m a single dad of three girls and I feel EXACTLY what you do. It’s relentless and can be so, so lonely. There’s no simple answer, but you’re asking the right questions and
+  - > I see you 💪 you got this! It’s real to need community. Can sports (parenting), church, or rotary or any type of community serve you?
+  - > I lost my husband in June of this year and have a 6 year old girl and a 13 year old boy and I never wanted to do this on my own but here I am 🫩. I see you. I hear you. I echo the lonely moments at ni
+- **Co-parenting 6 year old and I'm miserable** (38 upvotes, 45 comments)
+  - I don't know how to do this anymore. I have been an expat for 10 years. I have a 6 year old son and his dad and I coparent with a 2-2-3 schedule. I have absolutely no support system where I live. I don't have friends with kids and I don't have people who step in when I'm overwhel
+  - > Please try reading: The Kazdin Method for Parenting the Defiant Child: With No Pills, No Therapy, No Contest of Wills by Alan E. Kazdin. I used to have the same problem with my 6 year old and was stuc
+  - > The negativity could be coming from parenting time with dad.
+  - > I think the best thing you could do is change the parenting schedule and do 1 week on 1 week off. Constantly going back and forth could be the root of his issues because he never gets to settle before
+- **Single Mom of 2, Finally Snapped** (37 upvotes, 37 comments)
+  - I (27f) have 2 boys (2yrs & 5yrs) and I feel like I’m losing it. Idk if I’m on here for encouragement or advice or what…this is kinda long, so TIA for reading. I work 40hrs/wk, 3rd shift Friday-Sunday & am home w/ my boys Mon-Fri by myself. Some days I’m able to manage all the th
+  - > Single mom of two with no support. Gonna be real with you here: Stop trying to do it all yourself and find a way to move closer to support. I wish I had moved closer to family earlier. It doesn't get 
+  - > Yeah you can’t be a SAHM and a WFH mom at the same time. I mean that’s two full time jobs at once! I’m stressing about a few days closing of school next week with one 6 year old… are there any daycare
+  - > You’re doing a great job as a mom and it is very normal to feel overwhelmed .
+- **Being single mom makes me wanna ķms bc i feel im failing it** (36 upvotes, 29 comments)
+  - Don’t get me wrong im so grateful to have such a beautiful healthy 5yo daughter but trying to manage everything at once sometimes is overwhelming, overstimulating and severely damaging to my unresting multitasking brain/life style. Im trying to be the perfect present mom while al
+  - > Nobody is a perfect parent and trying to be is exhausting. Sometimes the pressure from outside to be this amazing parent is matched by what’s in us as well. No parent is always perfectly present for t
+  - > I hear you. I’m currently in this situation. The weight of responsibility is huge. What I’ve learnt is we don’t have to be perfect. Consistency and connection is priority. Routine is king. Accepting t
+  - > Single parenting and single income is so hard. Obviously, some days are better than others but remembering to acknowledge your small wins is important. I honestly believe that waking up is a success. 
+- **Am I trippin?** (35 upvotes, 35 comments)
+  - Excuse the title, but I’m looking for some outside perspective. My ex has a fiancée (I believe they recently got engaged). When I first met her, I was genuinely excited that my kids would have another adult in their lives who cared about them and looked after them when they were 
+  - > You are not trippin.
+  - > This kind of stuff is my biggest nightmare when my ex husband ends up with someone.
+  - > Yeah definitely proceed with caution on this one. If she is already acting like this towards your children and they aren’t even married yet, that’s not a great sign. Does she want biological children?
+- **Venting** (27 upvotes, 19 comments)
+  - I’m so tired of pretending that I’m okay when inside I feel completely exhausted, overwhelmed, and alone. I’m a single mother like so many of you here, and while I love my children, I don’t love the life I’m living right now.I feel isolated and drained. I feel angry at their fath
+  - > Yep. Totally get it. I'm a guy, but I commiserate. My story is different, but the emotions you are stating I have felt. The drain, the lies I have to tell, including to my daughter. Life can be horrib
+  - > In the early stages I’ve felt that way, then I realized I’ll never be who I was and that’s fine. I realized I’m now a parent, not just (my name/person before delivery). I began to embrace mommy duties
+  - > I feel the same way. I wish I had better advice because damn, it sucks and feels very unfair.
+- **I'm Tired, Boss** (20 upvotes, 10 comments)
+  - I'm exhausted. I have two younger kids, girl and boy, and the 24/7 is just killing me. Every day is just steamrolling into the next. I thought I was feeling burned out 3-4 years ago, but what are the options? You can't quit because then you raise little demons for society. I was 
+  - > You are doing a great job. Mine are 16 and 12 and I can’t believe it. It just gets better and better. They won’t hate you. I used to feel that way too. I still feel that way sometimes. One day you wil
+  - > I remember that feeling and can tell you that it will get easier as they get older. They’re not going to hate you. I used to wake up really early to drink coffee in piece and when they were old enough
+  - > I have 14 year old twin girls. 90% parent for 15 years little family help. It hasn’t always been easy for any of us, but they don’t hate me. They are still excited to show me things and they seek me o
+- **Kid land vs adult land** (18 upvotes, 6 comments)
+  - Just venting… I’m feeling frustrated lately by the way the world has become split into a kid world (where kids are the overwhelming focus and adults are just there to help their kids) vs an adult world (where it’s very uncomfortable to bring your kids). For example: indoor play p
+  - > I think about this all the time. Definitely has comtribut6tp my feelings of loneliness and difficulty building community
+  - > Yes, 100% agree. Another thing is classes - like workshops, fitness classes, crafting, that sort of thing. Once you get past the toddler years and children are assumed to have some independence, there
+  - > Completely agree.
+- **Kid Struggling to Make Friends at New School, Only Solo Parent in Her Class** (18 upvotes, 13 comments)
+  - Attempting to post this here because I think the problem is complicated by the fact that I’m a solo parent, and male. Hope that’s OK. My daughter started first grade in a new town/school at the beginning of the school year. It’s a fantastic town/school system, but much bigger tha
+  - > It sounds like she needs time to adjust to the new town and new school. Some kids take months to adjust to new schools.
+  - > Sign her up for extracurricular in something she might like. Look for something near your house where kids who live near you might go. Go to the park same day/time. It'll take time. These kids have ha
+  - > At her age you have to give it time. One day they will say nobody likes me and won't play with me and out of no where there will be multiple friends and birthday invites. You sound like you're holding
+- **How automatic is 50/50 custody?** (16 upvotes, 43 comments)
+  - I’m 27F about to file for divorce from my husband due to emotional/verbal abuse and being an absentee dad and husband. I’m consulting with lawyers currently but am curious if anyone here has experience with a court not granting 50/50. I’m worried that where we are (CA) that seems
+  - > It's automatic unless you get him to agree to something different before you go to court. Ask him for what you want. He might agree. The court only cares about keeping two full time employed adults pa
+  - > Everyone on Reddit terrified me when I first posted, one even said they’d give my ex custody for alienation even tho I never alienated him I ended up with sole custody and he had supervised visits onl
+  - > Document. every. single. thing. Even if you think it’s useless. I can send you VIA dm everything I’ve documented for my son. My ex was granted every other Saturday for 6 hours. Screenshots are able to
+- **Hey fellas, does being a boyfriend feel like a part time job?** (15 upvotes, 25 comments)
+  - Dating feels like a part time job and I question it all. This situation is unique to everyone and varies greatly based on age, income level, and social status. A little context: I'm a widowed dad of 2 teens, 17&18. I'm poor and on subsidized housing and food stamps. I live in Mas
+  - > As a single mother, dating just feels like another job in my life. Your kids are pretty older, so i find it surprising that you feel that way. However, my kids are still so young that I do not know wh
+  - > I’m another single dad and I feel the same way. It doesn’t help that I’m also the mechanic/handyman in my family and friend group. Some days are just so overwhelming that the idea of having to conside
+  - > You situation may be unique because of the children loosing thier mom. However, for many kids at that age can help around the house. My kids for example do thier own laundry. The 14 year old does it w
+
+## r/selfimprovement (15 posts)
+
+- **Rename this sub r/pornaddiction** (1873 upvotes, 140 comments)
+  - Every day there are posts on this sub from presumably young men, who are trying to quit masturbating. Masturbation is healthy and normal. It’s excessive porn consumption that is problematic. Get a job, move out of your parents house, find a hobby, do all of the above, and stop lo
+  - > It needs to be a megathread at this point. 90% of posts from this sub that Ive seen on my homepage is about “struggling with porn addiction”
+  - > Somebody fucking said it
+  - > The problem here is that they are already addicted. Imagine saying "If you only drink water, you won't get drunk" yes but if they had the power to only drink water they wouldn't be an alcoholic in the
+- **How to do lifemaxxing. A comprehensive guide inspired by Aristotle.** (1445 upvotes, 222 comments)
+  - A few months ago, I wrote a post about Aristotle's formula for lifemaxxing. People seemed to like it because it got over 1M views, 2.5k upvotes, 15 awards, and 300+ comments. But ngl, it kind of left everyone hanging. Last post TLDR: Your best life is one where you’re constantly 
+  - > I'll be dead by the time I finish reading this post
+  - > I like your take on “lifemaxxing .” Thanks for taking the time and effort to write this up
+  - > I don’t know why people are complaining about the post length or the wording or anything. This is a well thought out, beautifully written post. Thank you for this OP.
+- **People pleasers are silently suffering. I’ll teach you in minutes what took me decades of pain and heartache to learn how to heal** (1093 upvotes, 69 comments)
+  - (Note: I spent months writing this and never use AI to write/format because I care about being authentic, so please don't be dismissive of my hard work. Remember there is another person behind this screen who cares deeply about you living a happy and fulfilling life, so be open t
+  - > Thank you for writing this. It felt like I was reading about myself, and I really needed it. I’ve been this way for as long as I can remember. Trying to change now is hard, rewiring my brain isn’t eas
+  - > I was going to leave this subreddit because all that comes up on my home page from it are ai generated posts . I just wanted to thank you for taking the time to put this in writing. It was beautiful. 
+  - > This really resonates. I think so often we confuse being kind with sacrificing ourselves, and it keeps us exhausted and stuck. One thing that’s helped me is realizing my emotions are mine first, and s
+- **Completely changed my life within 4 months. This is how it happened. (updated)** (883 upvotes, 93 comments)
+  - I originally wrote this post almost three years ago, it received a few thousand likes and comments. Apparently my story helped others so I thought I would share again and add some life updates at the end. Cheer! My Breakup Story "Beginnings always hide themselves in ends” - Mike 
+  - > Im a mom of 9. I recently lost my 27 years old second son in a car accident. I read your post thinking I sure wished he had a friend like you while here on planet earth. Because he was a go getter in 
+  - > Idk sounds like bullshit
+  - > Breakups can either shrink someone or wake them up. It sounds like it woke something up in you. Instead of sitting in the fear, you used it as fuel. Gym, grooming, social skills, networking, solo trav
+- **Some uncomfortable truths that are actually freeing once they sink in** (881 upvotes, 107 comments)
+  - Most of these sound harsh at first. Sit with them for a bit. Nobody is thinking about you That embarrassing thing you said at dinner last week? Nobody remembers. They were too busy worrying about what they said. That awkward moment at work? Gone from everyone’s mind except yours.
+  - > I actually disagree with this a bit. It’s comforting to think “no one is thinking about you”, but the truth is… sometimes they are. People judge, compare, and remember more than we like to admit. The 
+  - > #1 is bullshit. Have you honestly never been in a conversation with people who are trashing someone behind their back? I hear several a day. People ARE talking about you, and they ARE judging you. Jus
+  - > I come from a toxic and dysfunctional joint family , so i struggle with the " what are they thinking / talking about me behind my back" stuff A LOT , i am trying to get better at it , but it's been in
+- **I asked 100 people over the age of 60, "What are the biggest regrets of your life?"** (760 upvotes, 79 comments)
+  - I asked 100 people on Onevoicer what their biggest regret is. This is what they said: "It seems many of us are looking back and wishing we'd made different choices, particularly around relationships and family. A significant number of us regret marrying too young or getting invol
+  - > My biggest regret is not taking better of myself. A byproduct of that is caring too much of what other people will be thinking of me if I did something. A goal worth having in life is finding ways to 
+  - > Biggest regret is probably spending endless hours/days/ years being depressed and wasting time doing literally nothing. I can't get that time back but i look at how precious my future is and i soak up
+  - > I’m turning 25 this year so I don’t feel like I have merit to comment on a topic like this saying things I regret or wish I did differently. I will say that where I am now, if I continue this path I w
+- **Is 26 years old too late to change your life for the best?** (731 upvotes, 455 comments)
+  - At the age of 26, I have no degree, no job, no savings, living with parents, no car/driver's license, no experience with women and no real accomplishments. I feel like I am stuck in a deep hole and I want to go out and accomplish a lot of things and live my life to the fullest as
+  - > No. Start today.
+  - > The truth is it’s never too late to completely change your life. But currently dealing with the exact same crisis. Only I’m a little older.
+  - > I’m 40-ish and have reinvented my life a few times already — probably 3 major turnarounds. My advice? Make a list. Split it into education, projects, hobbies, work, etc. Then look for the connections 
+- **24M, Isolated myself for 4 years. I feel emotionally numb and don’t know how to restart life.** (713 upvotes, 103 comments)
+  - I’m 24 years old. For the past 4 years, I’ve basically locked myself inside my bedroom and withdrawn from the world. I don’t even have a solid or clear reason for why I started doing this. At this point, I do almost nothing. I wake up, scroll mindlessly through social media for h
+  - > there's a saying in my language that reads: if you have no debt, and no responsibilities, you're already a fairy
+  - > I am 24 years old as well with a wife and a 15 month old, house, nice vehicles. It wasnt always like this though. I used to be 400 pounds and living with my parents after failing college and not being
+  - > Start walking. Even if it’s inside and in place. Check out YouTube on this. Walking will clear you out and bring in ideas. Your body will release its own things to make you feel better. Just walk and 
+- **I’m 31. What I would do differently in my 20s** (676 upvotes, 51 comments)
+  - 1. Job-hop. Try any and every job. Take every opportunity that comes your way. This allows you to learn what you like and what you don’t - whether you want to work with people, tools, or computers and in which industry. Be a sponge. Ask questions. Learn how industries work. Use a
+  - > Stay home on weekend nights in your 20s??? Lmao
+  - > Some of this advice is... questionable. If you abandon your childhood friends and just hang out with "athletes" and "entrepreneurs", then you'll end up with empty, transactional relationships. And how
+  - > This advice reads like, instead of working in a corporate job all the time, try to learn and work different jobs all the time. It's a step better but misses the point. Have something amazing you are l
+- **Froze during a police interview, ended up reverse-engineering how I talk** (504 upvotes, 44 comments)
+  - I interviewed to become a police officer about a year ago.. They asked me: "Why do you want to do this?" I froze and gave a generic answer "it's my dream and I want to help people." Didn't get the job. On the way home I kept replaying it. They probably hear that from every other 
+  - > This is really nice. Thank you for sharing. As one reply said, you sound like you are learning fast and are more than ok. If you are interested in more skills like the ones you learned here, check out
+  - > I feel like you are being more authentic with your replies, presence, and actions - even with eye contact. This is great in building healthy relationships with others and yourself. Well done! You are 
+  - > What I will say is, I read the entire thing. Normally I would have thought this was a tad bit long but I think you wrote this and conveyed your message beautifully. Just wanted to say that
+- **36 year old ultimate loser** (431 upvotes, 377 comments)
+  - Pretty much full on loser. No kids, never dated or been in relationship, never bought any real estate, only make about $60-70k per year. I have no friends, lost all contact as they got married and had kids. Don’t socialize at all anymore, not in four years now. I know I’m getting
+  - > I like how you include "never bought any real estate" as if that makes you weird. That just makes you a person in 2026. Theres people making $100K+ who cant get into a house, youre not alone or a lose
+  - > My brother, look at that first sentence and what it implies: what you're saying is that if you had a partner and kids and a house and made more money ... then you wouldn't be a loser anymore? There's 
+  - > I’m 34. Living with my dad. In a dead steel mill town. Failed massage therapy business after 5 years investment. Spent additional 5 years to get an Associates degree that I can’t do anything with lol.
+- **How do I turn off "survival mode" after 15 years and learn to experience joy again?** (422 upvotes, 80 comments)
+  - Hi everyone, I’m 27, and I’ve recently gone through the biggest wake-up call of my life following a heavy breakup after a four-year relationship. Analyzing what went wrong made me realize that the core issue was how I’ve been living my life for the past 15 years. To give a bit of
+  - > Get a weird hobby. Something that doesn't really matter but you can just have fun doing it. Something like surfing or skateboarding. You are just going around with no purpose just to enjoy the day.
+  - > There is a quote from a book I like: There is neither happiness nor misery in the world; there is only the comparison of one state with another, nothing more. He who has felt the deepest grief is best
+  - > oh this post just hits home. I knew something was wrong with me but could never figure it out. The point "Every achievement feels like a check mark" is so on point. I am not able to give you the answe
+- **How I got fit while depressed** (414 upvotes, 76 comments)
+  - **How to exercise (and keep doing it until shredded)** Its not that its impossible for you to exercise, its that you overfocus on fast results and end up creating the perfect environment to give up the gym, exercise is the most impactful thing, whether you have problems dating, d
+  - > was depressed for months, couldn't even think about the gym. started with 10min walks and yoga stretches daily, no pressure. 8 months later i'm leaner and it showed me i can push thru anything when i 
+  - > I always picture Uncle Iroh getting shredded in prison for motivation. My goat
+  - > I don’t have a problem showing up to the gym while depressed but depression means that I emotionally eat unfortunately.
+- **Your career is a terrible measure of whether you’ve lived a successful life** (413 upvotes, 66 comments)
+  - Your definition of success is wrong. A successful human life can only really be measured by human standards. Your job, salary, title, or career may matter, but they are poor measures of whether a life has actually been well lived. They are parts of life, not its ultimate meaning.
+  - > I think there’s an interesting trap here, we can stop measuring life by career achievement and immediately replace it with another scoreboard: how close am i getting to my ideal self? then life is sti
+  - > I find this really hard to follow, as much as I want to. My self-worth is tied to my job and my position and without them I feel like a nobody.
+  - > Career is a vehicle, not the destination. The real question is who you're becoming while you build it. Good framing with the Sage/Warrior paths
+- **Are you afraid to be alone all your life?** (377 upvotes, 173 comments)
+  - I'm 36 years old and I haven't had any kind of romantic or sexual relationship with anyone, at this point I think it's over for me. And the future in which I will truly be alone, without parents and without children scares me every time I think about it. Aren't you afraid of a fu
+  - > i'm 31F and honestly, not really anymore. i used to think about singleness as this scary future where eventually everyone pairs off, my parents die and i'm somehow left completely alone. but i've real
+  - > I am 40, and it seems I will be alone as well. But it's somewhat by choice because I think I don't bring anything to the table and also I am scared of the responsibilities, because ultimately you don'
+  - > I mean people have family and children that they have nothing to do with. But yes I think about it all the time and am terrified. Especially if something horrible happens to be medically and I have no
+
+## r/Anxiety (15 posts)
+
+- **I called the cops on my neighbor & I’m super anxious.** (301 upvotes, 62 comments)
+  - I made an emotional decision tonight to call the non emergency number on my neighbor and his kid. this kid has been riding four wheelers, dirt bikes, whatever else, in the middle of our neighborhood up and down the road constantly. every single day for months until about 9-9:30pm
+  - > Well. It is illegal to ride 4 wheelers and dirt bikes on the street (at least it is where I live), so now that you have documented that the parents are aware of it, you shouldnt hesitate to the cops e
+  - > Sounds like what's going on around here... kids on e-bikes taunting the cars at the 4-way stop, ding dong ditching, etc Calling the cops led to finding the parents, which led to warnings of disorderly
+  - > That is super stressful! The best thing is documentation. A camera doorbell will catch them in your yard, porch, maybe even the road. It will time stamp everything. Get one for every external door/sid
+- **Everything gives me anxiety, Everything scares me. I'm 34 years old and wasn't always like this.** (291 upvotes, 136 comments)
+  - I don't know when this really began, I don't know why I feel this way. I've been getting progressively worse this year. Everyday normal activities make me worry and panic for absolutely no reason. I have panic attacks from driving in certain areas, I have anxiety about the weathe
+  - > Your nervous system is stuck in Hypervigilance. A condition where your nervous system treats the world as if danger is right around the corner This constant "on-guard" mode is driven by a mix of envir
+  - > I haven't seen this mentioned, but its important. Becoming pregnant can lead to massive hormonal changes and can lead to Important nutrients being depleted. These feelings need to be mentioned to your
+  - > You’re not alone dude, I am the exact same way with everything you mentioned. It’s hard, especially doing “exposure” therapy is like torture for me. Literally been waiting my whole life to turn 21 to 
+- **Why was I born if my life was going to be filled with this much pain?** (265 upvotes, 48 comments)
+  - I honestly can’t cope anymore. Everything is going against me in life. Why is god punishing me?! I’m 45 now and I’ve been struggling since I was a kid because of things that were out of my control. I’ve lived in fear and shame all my life not because of stuff I’ve done but becaus
+  - > I always think of the Holocaust survivor who said (paraphrase), nowhere on your birth certificate does it say this is going to be easy. I sincerely hope life gets better for you xxx
+  - > Sorry your feeling like this, but I can relate. I feel similar myself. I am 50 and tortured both by dread about the future and also by feelings of nostalgia and how much better, cheaper, easier and si
+  - > 43 was when I realized I was a mess. I covered everything up with booze. Stopped drinking and was not fun. I'm not gonna say everything is great but it's better. I've raised a great kid. I've done not
+- **20 years of chronic anxiety leading to Nervous System Sensitization** (222 upvotes, 82 comments)
+  - I wanted to share my story because I know some of you are living a version of this too. My chronic anxiety issues started about twenty years ago. Before that, I was a pretty normal kid. I smoked weed, I did the usual stuff, and my system handled it. But somewhere along the way, e
+  - > My anxiety and nervous system were so messed up for almost 6 years , I didn’t know anxiety could cause this many sensations, mine started after a bad panic attack, set off anxiety then I got PPPd , I 
+  - > I’ve lived with anxiety since I was a kid. I’ve been on and off different medications over the years, and I’m sorry to say I’ve been taking Xanax for over 15 years. I started sertraline again in Febru
+  - > I could have wrote the first paragraph, very similar story. I've never had any luck with SSRIs though. But I do have a highly sensitised nervous system and suffer from cpps because of it (hypertonic p
+- **The severest case of anxiety? - anyone else like this? (I'm guessing no)** (183 upvotes, 138 comments)
+  - Ok folks, I am deeply ashamed and embarrassed. I do nothing. I literally do nothing. I don't work, I don't cook, I don't look after kids, I don't do grocery shopping, I don't clean the house. Nothing. It is extremely embarrassing. It makes no sense. I've even stopped showering be
+  - > Just because you’ve looked into TMS, ECT and ketamine doesn’t mean they aren’t suitable. How do you know that? Your severe depression/anxiety isn’t unique or some level of extreme that isn’t treatable
+  - > It is super important context that this started only a few months ago.. there was a you before this and there will be a you after this! Not sure what you mean by nervous breakdown but sometimes our bo
+  - > Please try not to be so hard on yourself. I'm in a similar state right now. Your husband has your back right now so he obviously cares! It's the worst feeling in the world and I really wouldn't wish i
+- **I felt ridiculous buying a toddler’s toy for my panic attacks, but it actually works** (166 upvotes, 22 comments)
+  - I had a total don’t knock it until you try it moment this week that I really felt the need to share here. I’ve been struggling with pretty severe insomnia and racing thoughts for a while now, and I kept seeing these sensory plushies popping up in my feed. Honestly, I thought a br
+  - > Nothing is silly if it helps. I'm glad it did.
+  - > What’s the toy?
+  - > what we judge as normal is always an unconscious bias because we have no idea what everyone else keeps private. those basic needs are so primal and written into our dna and survival instincts. how man
+- **My ESA cat died while I was gone over the weekend. I feel so bad for not being there.** (163 upvotes, 27 comments)
+  - I've tried typing this post at least 10 times already. So I'll keep it short. I sometimes spend weekends with my parents and that is where I was this weekend. When I got home and I opened my front door, my cat wasn't there waiting. He would hear me coming up the stairs and wait b
+  - > as far as im aware, cats do not like to die in front of their people. ive heard a lot of stories of cats escaping and dying in the backyard. if it can help ease your pain in any way, your cat was prob
+  - > Your cat had a great, love-filled life. You did that. Sorry, OP, it’s never easy.
+  - > I'm very sorry for your loss. 🫂
+- **If your anxiety is physical and you suffer IBS(especially constipation) please read this** (140 upvotes, 48 comments)
+  - What I am about to say is going to sound ridiculous, especially if you've been trying to heal your anxiety for a long time. Trust me, I am about as wary about placebo as anyone, and I often (not meant in a bad way) roll my eyes a bit when I read posts, because it just reads place
+  - > Note: make sure to drink enough water or psyllium will constipate you more There are different kinds of constipation. If you feel the urge to go but have trouble going, adding viscous fiber like psyll
+  - > I swear to God if Metamucil cures or even reduces anxiety I'm gonna be so relieved and also furious.
+  - > Am I targeted by big psyllium? I swear I see it everywhere all of a sudden. 👀
+- **Turns out there isn't anything wrong with me and my anxiety is just a product of the world I was living in.** (129 upvotes, 8 comments)
+  - So I'm in my mid 30s and have dealt with anxiety since I was in middle school. As a young kid it manifested as throwing up a lot, then as I got a little older, I experienced full blown panic attacks, then for years I self-medicated with drugs and it manifested mostly as me not pu
+  - > This makes complete sense. I'm so happy you've found some peace and I hope you find even more going forward
+  - > Anxiety didn't affect your work? I can't focus enough to learn concepts and it's holding me back. How did you handle that?
+  - > I think that's how it is for a lot of people. I remember reading a quote that said before you label yourself depressed make sure you aren't surrounded by assholes. I really remembered that one because
+- **It will get better. My life is beautiful again and yours will be too ! There is HOPE.** (128 upvotes, 10 comments)
+  - Hey guys, I never ever post on reddit but I have to share my story, because if I had read something like this while I was in the throes of my mental health dilemma it would’ve given me hope. There is so much negativity around, and the internet clings to it - but here is something
+  - > That’s really positive e story. Well done. Some great advice.
+  - > What an amazing journey you’ve had, and how courageous you are! Thank you for sharing the story and giving others hope from your own experience!
+  - > You landed a job...so how did you overcome the job interviews panic/anxiety? Please share your techniques
+- **I'm so tired of being scared all the time** (127 upvotes, 37 comments)
+  - Trigger Warning for mentions of death in general. I've been anxious since I was a little kid, but in the last few years it's really spiralled out of control. I'm trying to work to get to a place financially where I could maybe go back to therapy. Right now it's not really a possi
+  - > I deal with something similar. I’ve been spiraling on and off for around 2 years now. Just recently I have come to accept that sitting in the discomfort and accepting it is the only way. You have to r
+  - > hiii! i just made a similar post. I've been dealing with the exact same thing, the exact same fear of leaving the house, the fear that if I leave someone's side, something terrible will happen to them
+  - > Hey! I just wanted to let you know that I have been dealing with something very similar! I've spent this past year with increasingly severe anxiety that affects every aspect of my life. I'm constantly
+- **How the hell am I supposed to protect my family in this world** (126 upvotes, 22 comments)
+  - My anxiety just feels so real. How am I supposed to tell what to be worried about? The future looks absolutely deep fried from multiple angles and they're all huge and "verifiable" by experts in the field along with early warning signs. It feels like it all went from kinda bad to
+  - > If you enjoy reading, maybe give Meditations by Marcus Aurelius a go. Everything you’ve listed you worry about are things you have absolutely no control over. Worry about the things you can control, l
+  - > The uncertainty is certainly challenging to not worry about. But I keep asking myself - what realistically am I going to do about it? If there are things that I feel like I should do personally, then 
+  - > I can relate, I know everyone says don't worry about what you can't control but it's hard when it is in your face every day. I have no solution but also wanted to vent!
+- **Is anyonr in 40s who still has anxiety?** (113 upvotes, 76 comments)
+  - I turned 40 and im still having anxiety. I didnt have it for some time and i think i outgrow it but its still here I dont have anyone who understand this. I only have few friends who have families and kids and we never talk. Since im not married and never wanted kids. Not having 
+  - > Age isn’t a factor it’s a lifelong journey. I think prioritizing and finding ways to maintain are key.
+  - > You say "still" but I would actually say it started in my 40s. A couple things to remember: mental health doesn't care about age. Also, if it's triggers by lifestyle stuff then 40s is prime time to be
+  - > My anxiety started at 7...I'm 43...its a lifelong journey for me. I unfortunately also have ptsd..so its a hell of a ride. You took the step to share here. Talk to us. We get it. What helps me is stic
+- **Has anyone had anxiety completely change how they emotionally experience life? I’m scared this is permanent** (111 upvotes, 51 comments)
+  - About three weeks ago my life changed in a way I never expected. Before this, I considered myself a pretty optimistic person. I enjoyed spending time with my wife and kids, planning trips, playing video games, watching anime, working on projects, and generally looking forward to 
+  - > You described this perfectly hun, please be sure this will improve, you are taking the best steps at the moment, it takes time and isn't linear! Can be a bit of a roller coaster but you will come out 
+  - > Yes, things will get better. Right now your anxiety is shading everything you think about. You said you initially thought something was medically wrong, and it is. Your nervous system is out of whack 
+  - > hello, i know what you’re going through right now is scary and it probably feels like the world is ending for you, but you’re not alone in this and i wanted to share with you how anxiety has completel
+- **Public Panic Attack - Ambulance and ER** (109 upvotes, 62 comments)
+  - On Tuesday, I was was working at a coffee shop (two toddlers in school twice a week so this is my usual routine). I had a cup of coffee (normally I have more) then went into a meeting. I noticed I was shaky so I bought a muffin and water. The feeling didn’t subside so I went on a
+  - > The big ones are scary. What I’ve learned I have to tell myself is panic attacks are just my body doing its thing and I need to just let it ride. One of the hardest things I’m having to do because I w
+  - > Paramedic here: I understand it's frustrating when we ask you to control your breathing. Its not for lack of understanding, it's because it works, it's free, and it's an easy step to take to try and h
+  - > The cycle of being panicked because of panic. Takes a lot of hard work to rewire your brain after this happens the first time. And every time after it feels like the first time. You didn’t die the fir
+
+## r/socialanxiety (15 posts)
+
+- **Anyone without a job because of social anxiety?** (1313 upvotes, 202 comments)
+  - I'm 28f and never had a job. I have a useless degree and I still live with my parents. They kind of coddling and enabling me but I feel such a failure because I never had a job. Whenever I look for job applications I feel so extremely anxious and I remember all the horrible thing
+  - > I struggled a lot with this and here's my advice: Find somewhere low pressure to work as a volunteer-a library or animal shelter perhaps. This will get you used to interacting with others and taking i
+  - > I relate to you a lot. That's why I decided to learn to code about 4 days ago I think... Take your time to learn something if you can do it at home. Any skills are useful. XD
+  - > 39 year old woman. I have struggled with not having a job my whole life because of social anxiety. Either leaving the job, being miserable while working because I just had anxiety they whole time and 
+- **No one warned me how bad social anxiety gets once you become an adult** (1285 upvotes, 80 comments)
+  - Since being quiet and obedient is often praised during childhood, many kids and even their parents (if they pay attention at all) don’t realize how serious social anxiety can be until it’s too late. More often than not, social anxiety is dismissed as simply being introverted, whe
+  - > They definitely pick up on subtle things and treat you less. Bullying in the workplace or just a few people who don't like me, has followed me my entire life. Those few people really don't like me and
+  - > When I was younger I always thought I would snap out of it and become this confident adult. Now Im in my 40s and my social anxiety is worse than it was at 16.
+  - > As a child, I had a system holding me together everyday. I just had to do my thing with no much additional interactions so I wasnt even aware of how bad anxiety I had.
+- **I just spoke up in class and started a mini argument, still shaking 40 minutes after.** (1176 upvotes, 96 comments)
+  - Someone used a slur in my class chatroom so I tried to nicely tell them, "hey, that's a slur, say this instead." then three people tried telling me it wasn't a slur just because they've been saying it all their lives, the n word is a slur not the r word, and how it's not a slur. 
+  - > You had balls to confront them, be proud of yourself my boy, you did the right thing.
+  - > If it is any consolation, I had hundreds of incidents just like that happen to me when I was in school. I do not remember any of them that well, just seems like a blur now and unimportant Whatever it 
+  - > The idiot was using a slur because nobody has put him in his place before. Good for you for standing up and saying something. Relax, you did the right thing.
+- **I'm almost 30 and still feel like a scared, helpless child. I got completely humiliated today** (1024 upvotes, 98 comments)
+  - Lately ,whenever i get stressed i feel like i revert to my 12yo self again. I freeze up and cant say or do anything. It doesnt help that I look a lot younger than I am. People always assume I'm 18 or 19 and treat me like a teenager. I hate it so much and feel like people are judg
+  - > Bless your heart that’s awful. You’re not alone honestly. I’m 30 and haven’t left my own home alone in well over 9 years now. Im married and still live at home with my grandma who brought me up since 
+  - > Honestly find someone to talk to about it irl, someone who can actually be there for you and help cover up. Maybe get a proper diagnosis with a therapist so you have a thing to point to. Also are ther
+  - > Yeah I hear ya sister. My mom, although very supportive and loving, sometimes embarrasses me in the same way. I have a feeling that she herself is embarrassed by me. I am 27, and have been working sin
+- **I (24M) decided to disrespect someone because they called me out for being ‘too quiet’ today.** (991 upvotes, 106 comments)
+  - My parents and I were having dinner in a restaurant and one of my mom’s friends came by. I greeted him back very politely. He sat down with us and we had some conversations, and drank some wine. Yeah, the whole talking was almost between my parents and this man because I don’t li
+  - > People who ask questions like that can just fuck right off
+  - > you did nothing wrong and reading your post actually made me angry for you. that guy was totally rude, arrogant, insensitive and thick. I don't know what it is, some people act like they've never even
+  - > Honestly sounds like you were being the bigger person when people ask me why I am always quiet, I just shrug and say "because I want too"
+- **20[F] What are some things in life that social anxiety has stopped you from doing?** (725 upvotes, 128 comments)
+  - Here's some of mine: Getting my driver's license Keeping and making friends (any sort of relationship) Ordering for myself at restaurants / cafés Making eye contact Walking anywhere outside alone (very hard for me) Getting a job Moving out of my parents place Being myself around 
+  - > Being myself definitely. Dyeing my hair back in school(afraid I’d get looked at weird). Dating. Close friendships Asking questions in class Setting boundaries at times Going to school dances I think I
+  - > Living
+  - > That last one’s the biggest for me. I can be myself to a certain extent but the rest of my personality never comes out. It’s so hard to connect with people when you always overanalyze how you say thin
+- **I (19M) am expected to entertain two girls my age for the entire evening and I'm losing it** (639 upvotes, 67 comments)
+  - Title says it all. My parents invited some "old friends" over and they bring both (Edit: three daughters) their daughters with them. My parents say that they are "very beautiful" and I should dress properly and provide good entertainment for them (WTF?!). The worst of all things 
+  - > Don’t put them on a pedestal like they’re better than you. Just treat them the same you would treat a friend. Hope it went well loll
+  - > Buy snacks and stick whatever they want to watch on Netflix on.
+  - > Parents always hype up other peoples children when in fact they’re most likely normal people
+- **I SPOKE SO MUCH AT A FAMILY PARTY** (605 upvotes, 24 comments)
+  - Usually I’m the one who sits super quietly, not talking to anyone, head in phone, keeps to myself at gatherings and we have them relatively often. Well today was different. I actually spoke to my cousins and the convo flowed nicely, same with a few other family members - aunts an
+  - > Congrats! It's a nice and important step you took today.
+  - > Way to go!
+  - > Yay! I am so happy for you! We need more success stories on here!!!
+- **Anyone else freaks out about the thought transitioning into the adult life** (583 upvotes, 86 comments)
+  - For context im 20M and a student in university, i completely rely on my parents financially right now. Thanks to SA, i dont think i can fully function as a grown adult like being in a relationship, a job, raising kids . My social anxiety has improved a bit over the years since wh
+  - > every. single. person. >20 = YES! (it's 100% totally natural.)
+  - > I’m lowkey scared of growing up every year after 20. I still can’t believe I’m almost 23 , feels like just yesterday I was 16.
+  - > I'm 36 and I'm still freaking out about it
+- **I (F25) finally talked to someone in the gym, but turned it was a minor (M 17). Their family saw everything. I'm embarrased to go back** (572 upvotes, 35 comments)
+  - I made the decision to finally start talking to people at the gym I go to. I asked for help to a person that didn't seem intimidating and we had a conversation. We just talked about our routines and he taught me about some of the machines. Everybody tells me I look really young, 
+  - > It was an innocent conversation and you didn't know how old he was. Don't sweat it. Easier said than done, I know.
+  - > I think you should absolutely keep talking to people. You didn’t do anything wrong or creepy, but if you’re worried about that I think that continuing to approach other people would make it less weird
+  - > Gratz on getting out of your comfort zone! Id say it's no big deal, It's not like you where hitting on him. Not ever interaction is gonna be perfect. Id say just keep focusing your health and let noth
+- **I have absolutely no friends** (539 upvotes, 55 comments)
+  - I have no one. Not a single person. I’m a freshman in college and I have not talked to a single person. I live with my parents and just commute to class. I have no friends from high school, because I was homeschooled. I have literally no one. I just rot in my room everyday and sp
+  - > I have no doubt that they all hate me now You overestimate how much other people are actively hating other individuals, usually people forget or are indifferent towards their acquaintances. Do you per
+  - > I wonder if a discord group would be helpful in this subreddit. I feel like a lot of us probably struggle with making friends and it would allow people to speak when they wanted to and it’s easier to 
+  - > I have gone through this, to this day i have no friends.. i am almost 28 now and i make up with this situation/life going around alone, playing video games or reading posts such as this which makes me
+- **Recently I went to bakery for the first time in my life alone and I did it** (502 upvotes, 39 comments)
+  - I don't have anyone to share it with as people treat it as weird or claim that smth others already do day to day basis is not an achievement. I would often go to bakery with parents but this time I was asked to go by myself. I was supper stressed and I forgot 6-8 times what I was
+  - > I said "Do you have X?" which felt super cringe as you are supposed to say "X Please" There is no rule that says you should say it one way or the other. You do whatever you like. In fact, the way you 
+  - > Congratulations. I had a bakery near my place that looked super cozy with a place to eat and drink coffee. I never had guts to go in and buy something and sit there, I didn't know how it works. Well, 
+  - > Good job buddy! Im happy for you. Honestly they probably didn't even bat an eye at you; many workers at restaurants etc have to put up with absolute assholes. What you described doesn't even come clos
+- **31, unemployed, living with my parents, is it my fault?** (475 upvotes, 106 comments)
+  - I’m 31, unemployed, still living with my parents, and I’ve lost hope of ever getting married or having kids. I have social anxiety and OCD, and I couldn’t finish my degree. The only times I managed presentations were on high doses of Xanax. Seeing others on this sub with great jo
+  - > Seems a simple answer. But once I started spending a lot of time with myself and finding out who I was as a person and finally loving myself. That’s when my social anxiety faded away and my life fell 
+  - > i am 28 f , unemployed , living with my parents . I though i was the only one who was this old and still living with parents and being unemployed . Never ever i thought there would be others like me u
+  - > Sure, it can be argued that it's your "fault", but life is a struggle and this world is ruthless. One of my favourite phrases is "it is no measure of health to be well adjusted to a profoundly sick so
+- **Perils of not treating social anxiety at a young age** (468 upvotes, 82 comments)
+  - Hello everyone I'm a 27 years old man who has been extremely shy and anxious for as a long as I can remember. I haven't been officially diagnosed or anything, but I'm treating social anxiety as "extreme shyness that leads to me not being able to live the life I want". I'm at an a
+  - > Yes I relate to this so much I’m a 27 year old woman and I try to push myself but then I start to worry about being seen as a weirdo or creep for not doing what most people my age have already done.
+  - > I feel you man, I’m 30 in a few months and share a lot of similar experiences as you. I’ve been lucky in that I’ve had a few people force me out of my comfort zone but yeah it does suck to see life ki
+  - > wow. the reading self help books in hopes of triggering my brain to do something is me. I guess just reading and not putting things into practice won't actually lead to long term change huh? though pu
+- **Anyone 35 or older and still struggling with social anxiety/isolation?** (463 upvotes, 85 comments)
+  - I’m having a really difficult time right now. I stopped working about 3 years ago because it was too stressful to be around people and began isolating a lot more. I was later diagnosed with a medical disability at the beginning of this year that only made my social anxiety and de
+  - > I don’t necessarily enjoy talking about myself with complete honesty, but if my predicament gives you a quantum of solace in knowing that we’re in the same-ish boat, I’m happy to add to this conversat
+  - > 78 and still as bad as ever. (have tried everything)
+  - > I’m 46 and it’s only getting worse… I stopped going to work about 2 months ago and I’m running out of money… no friends, no family and now no health insurance… I don’t know what I’m going to do!!! I l
+
+## r/confidence (15 posts)
+
+- **Books That Helped Me Become a More Confident Man** (555 upvotes, 33 comments)
+  - I used to struggle with anxiety, self-doubt and a lack of direction. Some of these books changed my life, others just gave me a small mindset shift, but all of them added something to my journey. Remember, this was my experience. I am not saying every book here will work for you,
+  - > If you like Subtle Art, you should also check out Mark Manson’s Models. I didn’t read it for the longest time because I thought it was about how to sleep with models, but its title is actually about m
+  - > It’s a weird one but… the way of the superior man by David Deida.
+  - > Congrats. One of the few useful posts in this self-help sub!
+- **I just got this swimsuit and I look gross in it I am so embarrassed of my body and I have to go swimming tomorrow with my friends and I wanna cry because my body is so fat and ugly sorry for wasting y** (310 upvotes, 119 comments)
+  - > Hi friend, I'm so sorry you're struggling with this right now. From where I'm sitting, your body does NOT look fat or ugly to me. And I don't need to see your knees to know they look just. god. damn. 
+  - > You wouldn’t like it if a friend talked to you like that. Why do you accept that kind of talk from yourself?
+  - > Fuck everyone else’s opinion and have a good time. No one cares about your weight as much as you do, at the end of the day everybody is worrying about their own problems. If their trying to spread neg
+- **Lack of communication skills and low self esteem are ruining my career** (260 upvotes, 43 comments)
+  - People keep saying I am good at my work but the lack of communication skills and self esteem are ruining my professional development. Since I didn’t have that much social interaction during my childhood/teen years because of being bullied, I became super quiet and not very talkat
+  - > Ohh my dear I feel you. Same childhood , horrible social skills…I am ashamed of myself every single day. I send you a hug
+  - > I feel this man...it feels even if I am the best at my job the person who is more "social" always seems to advance..I literally have been let go because I wasn't meshing well with "the culture" I hate
+  - > I hear you, that combination of being bullied, an emotionally absent parent, a toxic relationship, and health limits is a brutal recipe for shrinking into yourself. It makes total sense you feel behin
+- **You don't always have to talk** (259 upvotes, 11 comments)
+  - When we think of "confidence", we tend to think of motivational speakers on a stage, faced with a large audience. However, I (17F) had an epiphany today which has given me some food for thought. My family and I had invited my boyfriend over for dinner and my stepfather started ta
+  - > On the other hand, there's me, with very little knowledge about crypto. I'm very booksmart (I know exactly how to study for exams) but unfortunately don't know much about the world around me and "life
+  - > The best elite people who are at top of their fields wether it be in career, life, relationships will mostly tell you. That the only way to learn is to listen, and actively gather more information. We
+  - > Totally agree! I've found that when I'm feeling nervous or insecure, I tend to try to talk more to not seem quiet, like somehow that'd be a bad thing. Talking more gives me a sense of confidence maybe
+- **We can’t change the things we dislike about our parents. We can only change how we react to their shortcomings.** (257 upvotes, 14 comments)
+  - For a lot of people, we lack self confidence because we are seeking something from our parents but we never obtained it. Maybe your mom or dad never listened to you growing up and so you have a need for frequent validation. Maybe they still don’t listen to you even to this day no
+  - > True. My mom was devastated that I, a girl had to get glasses when I was 16. I was bummed out about her glass-shaming me, but now she needs glasses due to hypermetropia and she refuses to wear glasses
+  - > This is interesting. It's kind of like if we can accept others' shortcomings, we can accept ours.
+  - > This is something that took me very long to realize.
+- **What do you think about the statement, "Once you’ve accepted your flaws, no one can use them against you."?** (233 upvotes, 24 comments)
+  - > Very similar to the line Tyrion told to Jon Snow in Game of Thrones: “Never forget what you are, the rest of the world will not. Wear it like armor and it can never be used to hurt you.” Good advice!
+  - > Ah yes, the ‘8 mile principle.’ It’s brilliant, and taking your theory just a tiny step further...once you’ve not only accepted your flaws but also embraced and expressed your vulnerabilities, how cou
+  - > Eminem goes into detail about his bullying in his song Brain Damage, which is not an exagerration, he was brutally beaten at one point. And he turned that pain into art, wonderful.
+- **I just can’t win** (183 upvotes, 128 comments)
+  - I’m 26 and this year has probably been the toughest year of my life. Lost my girl of two years, been let go twice this year from my jobs due to budget cuts and another due to being shutdown. I’m about 10k in debt, on the verge of losing my car. Been without a job for 3 months and
+  - > The fact that you’re still trying to exercise/find a job despite everything that’s happened is way better than many people could say if they were in a similar position. If you want to build your confi
+  - > the only thing you can do is keep applying, try cash in hand jobs (physical stuff like gardening, washing, tutoring, etc), reach out family for help if that's an option, and/or any benefits actions ba
+  - > My advice would be to have little "wins" everyday. Get out of the house at least once a day and do something productive like grocery shopping or tidying up. They don't make life good but they'll keep 
+- **I want to learn how to be OK with making and sharing things I find funny if I'm not 100% certain the other person does** (177 upvotes, 17 comments)
+  - Spamming this in a bunch of places since I've just realised it's a bigger anxiety source than I thought at first. So I'm reaching out to an old friend after a little while (who's a lady, so despite not hitting on her here, additional nervousness) They're chronically ill and prone
+  - > Friend, you must ditch that “girls decide whether I’m a man or a boy” mentality. You know yourself better than anyone. We all struggle, and you’re not alone! Don’t think that this lack of mindfulness 
+  - > If you think it’s funny and want to share, by all means share it.
+  - > I have dealt with this by putting my enjoyment first (to an extent obviously, don’t be a dick about it). I can’t change my sense of humor for you. I would rather give the person I’m talking to the opp
+- **I feel like I’m just never good enough** (173 upvotes, 26 comments)
+  - All too often I’ll be at work or out running errands and will see all the happy couples about, having a nice time together just shopping or walking and enjoying the day. Holding hands, or arms locked, sometimes going for a quick kiss without a care as to who sees. I see it and it
+  - > Comparing yourself to others doesn't help buddy. No matter who you are, what height you are, what hair color, skin color, whatever you'll find to feel bad about yourself. Tell me if this sounds famili
+  - > My husband is 5’4” and we’ve been married since 2007. Your height does not matter to everyone. Your attitude does and woe is me people are exhausting. Hit the gym and offer strangers kindness. You’ll 
+  - > You are what you attract. If you’re thinking that you’re not good enough and having these negative thoughts, you won’t attract anything. Your thoughts are EVERYTHING. The more you believe in yourself 
+- **how do i stop chasing others approval? how do i stop being needy or desperate for attention? how do i make friends w/o chasing them?** (172 upvotes, 18 comments)
+  - Its always me chasing others. no one chases me or likes me. i try so hard to make friends but it doesnt work. maybe im just a boring "pretending to be nice guy" i dont know how to love my self or how to make friends or how to stop chasing others or how to be smart. what does "sto
+  - > Be careful with social media. What you are seeing on Youtube is very different from real life. I would suggest looking at your favorite YouTubers earliest work and see where they started out. Comparin
+  - > Yes stop chasing. If somebody shows signs of not liking you, do not try to further seek their approval. It will make them dislike you more.
+  - > Start recognizing every time you feel the need for others approval. And I’m sorry your town only offers soccer, that’s very sad. Can you start a group of people who want to do art classes? There must 
+- **How can I help my girlfriend feel beautiful?** (157 upvotes, 62 comments)
+  - I recently started dating this girl & she told me she doesn't feel beautiful because during her childhood family member including her mom would always tell her she was ugly or this & that. It just kinda stuck with her & I don't know exactly how to gage it. When I do tell her she'
+  - > I am going to throw somewhat different advice. While I definitely think it's important to tell your girlfriend she looks beautiful, here is an important point to consider... If 80% of your compliments
+  - > Tell her why, every chance you get. Right down to the very last detail (Because your hair smells like coconuts and I think your smile is adorable). Smother her with it. Make it so that she never doubt
+  - > i think your best bet is replying case-by-case. if she says she doesn't know why you think that, you should tell her why
+- **How am I still not confident?** (153 upvotes, 27 comments)
+  - I’m more confident than I was a few years ago, but I feel like I’m just never going to get where I want to be. I know - only compare to yourself, blah, blah, but I feel like I’m stuck and I want to be confident and socially free in my interactions Quick about me - 22, used to be 
+  - > I am in no way qualified to give you an substantial and good answer. I can only tell you what helps me with the topic as a very self-critical person. Recalling that "nobody" gives a shit about you ("O
+  - > 24F! Here is the best tip that helped me: Take up space. My lack of confidence came from a place of believing that what I have to say doesn't matter, I don't matter, I'm not like everyone else (in a b
+  - > Imagine confidence like in a video game like Skyrim. If you never talked with people 1:1 before, your 1:1 skill will be level 1. This means you probably will struggle and sometimes you can't use speci
+- **My 19-year-old daughter is hardworking but has become completely isolated. She has no friends, won't eat, and struggles with deep body dysmorphia. How can I help her?** (140 upvotes, 31 comments)
+  - I have a beautiful daughter who is about to turn 20. She is incredibly hardworking, but lately, I am heartbroken watching her struggle. This year, she stopped going to the gym, stopped playing, and has become completely isolated. She has no friends literally zero. Her phone conta
+  - > No advice but...I wish my mom cared like you.
+  - > Is she open to going to therapy?
+  - > I had a friendship ending conflict, lost my job cant find another, depressed, withdrew a bit other friends didnt notice, withdrew some more The point is i was already feeling insecure and that stuff f
+- **I’ve made animated summaries of 50 of the best self improvement books. I’ve made a list of the links for each of the videos so you can find and watch the summary of the book you are interested in more** (134 upvotes, 14 comments)
+  - I created these summaries with a team and hope you find them useful. Let me know what you think and if you have any suggestions of what videos i should do next please let me know. Have a great day. If you're interested in future videos and want to subscribe here's a link: https:/
+  - > Wow amazing work. Liked and subscribed!
+  - > which one do you think is best for self esteem?
+  - > this is amazing. subscribed. thank you for doing this. how long did this take you? how did you manage to read all these books? i have struggle to read 30 minutes a day.
+- **I wish I was my own person earlier** (133 upvotes, 9 comments)
+  - I look back at my teenage years ad wish I was a lot different. I’m now 26 and still not the most confident person. When I was a teenager I listened to heavy metal music, had long hair and let the music influence the way I was and how I dressed. I thought because of the music I ha
+  - > Your post actually touched me since I was kinda the same. It's something psychological imo since I guess you wanted to be like your brother - he may have seen strong and confident which were things yo
+  - > You might regret how you spent your teen years, but at least you were able to grow and learn from it. That's not something many people can say about themselves!
+  - > Totally agree. Glad you posted this. Something I needed to hear. Thanks:)
+

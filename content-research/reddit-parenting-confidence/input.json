@@ -1,0 +1,37 @@
+{
+  "actor": "automation-lab/reddit-scraper",
+  "runId": "yMkdVlmVoRwxTP1AU",
+  "ranAt": "2026-12-11",
+  "maxTotalChargeUsd": 2.5,
+  "input": {
+    "urls": [
+      "https://www.reddit.com/r/Parenting/search/?q=overwhelmed&restrict_sr=1&sort=top&t=year",
+      "https://www.reddit.com/r/Parenting/search/?q=yelling&restrict_sr=1&sort=top&t=year",
+      "https://www.reddit.com/r/Parenting/search/?q=time%20for%20myself&restrict_sr=1&sort=top&t=year",
+      "https://www.reddit.com/r/Parenting/search/?q=anxiety&restrict_sr=1&sort=top&t=year",
+      "https://www.reddit.com/r/Mommit/search/?q=lost%20myself&restrict_sr=1&sort=top&t=year",
+      "https://www.reddit.com/r/Mommit/search/?q=mom%20guilt&restrict_sr=1&sort=top&t=year",
+      "https://www.reddit.com/r/Mommit/search/?q=confidence&restrict_sr=1&sort=top&t=year",
+      "https://www.reddit.com/r/Mommit/search/?q=touched%20out&restrict_sr=1&sort=top&t=year",
+      "https://www.reddit.com/r/daddit/search/?q=stressed&restrict_sr=1&sort=top&t=year",
+      "https://www.reddit.com/r/daddit/search/?q=lost%20myself&restrict_sr=1&sort=top&t=year",
+      "https://www.reddit.com/r/daddit/search/?q=snapped&restrict_sr=1&sort=top&t=year",
+      "https://www.reddit.com/r/beyondthebump/search/?q=identity&restrict_sr=1&sort=top&t=year",
+      "https://www.reddit.com/r/beyondthebump/search/?q=anxious&restrict_sr=1&sort=top&t=year",
+      "https://www.reddit.com/r/toddlers/search/?q=losing%20my%20patience&restrict_sr=1&sort=top&t=year",
+      "https://www.reddit.com/r/workingmoms/search/?q=burnout&restrict_sr=1&sort=top&t=year",
+      "https://www.reddit.com/r/SingleParents/search/?q=overwhelmed&restrict_sr=1&sort=top&t=year",
+      "https://www.reddit.com/r/selfimprovement/search/?q=parent&restrict_sr=1&sort=top&t=year",
+      "https://www.reddit.com/r/Anxiety/search/?q=my%20kids&restrict_sr=1&sort=top&t=year",
+      "https://www.reddit.com/r/socialanxiety/search/?q=other%20parents&restrict_sr=1&sort=top&t=all",
+      "https://www.reddit.com/r/confidence/search/?q=mom%20OR%20dad&restrict_sr=1&sort=top&t=all"
+    ],
+    "maxPostsPerSource": 15,
+    "includeComments": true,
+    "maxCommentsPerPost": 5,
+    "commentDepth": 1,
+    "commentSort": "top",
+    "includeNsfw": false,
+    "deduplicatePosts": true
+  }
+}
