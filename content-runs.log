@@ -536,3 +536,17 @@ Section 10: pass.
               five-minute rule only in body with "back to twenty".
   Skipped or blocked: none.
   Parent rows queued: 55
+
+2026-12-16  Manual refresh (by hand, weekly run paused): when-20-minutes-feels-like-too-much
+  Baseline: no Search Console data (0 impressions in 28 days). Gate before: FAIL, 851 words,
+    5 H2, 8 links, grade 6.3, no FAQPage schema.
+  After: PASS, 2144 words, 9 H2, 13 links, grade 4.7, six FAQs with matching schema.
+  Title: "What to Do When Your 20 Minutes Feels Like Too Much" ->
+    "Can't Face Your Habit? What I Do When 20 Minutes Is Too Much". Image regenerated.
+  Fixes: "protect the streak" -> "protect the promise, let the size flex" (anchor renamed);
+    twenty minutes stated as the bar, five only on a genuinely hard day then back to twenty;
+    "one minute still counts" FAQ answer removed; catch-it-first section; parent section
+    (capacity, links feeling-stuck-in-life and the hub); what does not work; GP, health
+    visitor, NHS 111, Samaritans, alongside; /contact text link.
+  Inbound links: none added, already linked from nine posts.
+  Build: green.

@@ -1928,30 +1928,39 @@ export const manualPosts: ManualPost[] = [
   },
   {
     slug: 'when-20-minutes-feels-like-too-much',
-    title: 'What to Do When Your 20 Minutes Feels Like Too Much',
-    description: 'Some days even 20 minutes feels impossible. Here is exactly what I do on those days, and why shrinking the habit works better than skipping it entirely.',
+    title: 'Can\'t Face Your Habit? What I Do When 20 Minutes Is Too Much',
+    description: 'What to do when you cannot face your habit: catch the feeling first, keep twenty minutes as the bar, and shrink it only on a genuinely hard day.',
     category: 'Personal Development',
     publishedAt: '2026-02-27',
-    readingTime: 7,
+    updatedAt: '2026-12-16',
+    readingTime: 11,
     image: '/blog/when-20-minutes-feels-like-too-much.jpg',
     html: `
 <p>Some mornings, twenty minutes feels like a mountain. Not because the habit is hard, but because everything feels hard that day.</p>
+
+<p>Maybe you slept badly. Maybe a little one was up at three. Maybe the week has simply taken everything you had.</p>
 
 <p>If that is where you are right now, this is the post for that exact day, not the good ones.</p>
 
 <div style="background:rgba(255,215,0,0.06);border:1px solid rgba(255,215,0,0.22);border-radius:14px;padding:24px 28px;margin:32px 0;">
   <p style="font-family:'Montserrat',sans-serif;font-size:0.68rem;font-weight:800;letter-spacing:0.14em;text-transform:uppercase;color:#FFD700;margin:0 0 14px;">TL;DR</p>
-  <p style="margin:0;color:rgba(255,255,255,0.82);line-height:1.85;">Some days a normal habit genuinely feels too big, usually because of stress, poor sleep or a hard week, not because the habit stopped working. On those days, do a smaller version instead of nothing. A five-minute walk still counts. This is not failing the habit, it is protecting the streak instead of the size. What matters long term is that you kept showing up, not how much you did on any single day.</p>
+  <p style="margin:0;color:rgba(255,255,255,0.82);line-height:1.85;">The bar is twenty minutes, every day. Some days that genuinely feels too big, usually because of stress, poor sleep or a hard week, not because the habit stopped working. When you cannot face it, catch the feeling first, because the heaviness is a feeling, not a fact. Then do your twenty. Only on a genuinely hard day, do a smaller version rather than nothing, and go back to twenty the next day. Forcing it, guilt and starting again from day one all make it worse. What matters long term is that you kept your word to yourself, not how much you did on any single day.</p>
 </div>
+
+<p><strong>So what do you do when you cannot face your habit?</strong> Name the feeling that is stopping you and let it sit for a minute before you decide anything. Most of the time it fades and you can do your twenty. If it is a genuinely hard day, do a smaller version instead of skipping, then go back to twenty tomorrow.</p>
 
 <div style="background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.1);border-radius:14px;padding:24px 28px;margin:32px 0;">
   <p style="font-family:'Montserrat',sans-serif;font-size:0.68rem;font-weight:800;letter-spacing:0.14em;text-transform:uppercase;color:rgba(255,255,255,0.4);margin:0 0 14px;">In this article</p>
   <ol style="margin:0 0 0 20px;padding:0;color:rgba(255,255,255,0.65);line-height:1.85;">
     <li style="margin-bottom:8px;"><a href="#why-this-happens">Why twenty minutes suddenly feels too much</a></li>
-    <li style="margin-bottom:8px;"><a href="#the-5-minute-version">The five-minute version of any habit</a></li>
+    <li style="margin-bottom:8px;"><a href="#catch-it-first">Catch the feeling before you decide</a></li>
+    <li style="margin-bottom:8px;"><a href="#the-5-minute-version">The smaller version is for genuinely hard days</a></li>
+    <li style="margin-bottom:8px;"><a href="#busy-parents">When you are a parent with nothing left</a></li>
     <li style="margin-bottom:8px;"><a href="#this-is-not-failing">This is not failing, it is adjusting</a></li>
-    <li style="margin-bottom:8px;"><a href="#protect-the-streak">Protect the streak, not the size</a></li>
-    <li style="margin-bottom:0;"><a href="#faq-too-much">Common questions about hard days</a></li>
+    <li style="margin-bottom:8px;"><a href="#what-does-not-work">What does not work</a></li>
+    <li style="margin-bottom:8px;"><a href="#protect-the-promise">Protect the promise, let the size flex</a></li>
+    <li style="margin-bottom:8px;"><a href="#more-than-a-bad-day">When it is more than a bad day</a></li>
+    <li style="margin-bottom:0px;"><a href="#faq-too-much">Common questions about hard days</a></li>
   </ol>
 </div>
 
@@ -1961,13 +1970,37 @@ export const manualPosts: ManualPost[] = [
 
 <p>Once you notice that, you can stop treating the heaviness as proof the habit was never working. It is a sign something else is going on, not a verdict on <a href="/blog/the-20-minute-rule-for-self-belief" style="color:#FFD700;">the twenty-minute rule</a> itself.</p>
 
-<h2 id="the-5-minute-version">The Five-Minute Version of Any Habit</h2>
+<p>The same walk that felt easy on Tuesday can feel impossible on Thursday. The walk did not change. You did, for a day.</p>
 
-<p>Every habit has a smaller version hiding inside it. Twenty minutes of walking has a five-minute version. A full workout has a ten-press-up version. A chapter has a single page.</p>
+<p>That matters, because it tells you where to look. Not at the habit. At the feeling sitting in front of it.</p>
 
-<p>On a genuinely hard day, do that version instead. Not because it replaces the real thing, but because it keeps the promise alive until you have the capacity for more again.</p>
+<h2 id="catch-it-first">Catch the Feeling Before You Decide</h2>
 
-<p>This only works if you are honest about when to use it. It is for days you truly cannot manage more, not for days you simply do not feel like it. I go into that honesty check in more depth in <a href="/blog/how-to-keep-a-promise-to-yourself" style="color:#FFD700;">How to Keep a Promise to Yourself</a>.</p>
+<p>When I cannot face my twenty minutes, the first thing I try to do is not decide anything at all.</p>
+
+<p>Instead I use the first three steps of the method I use for everything else. Catch it. Let it go. Ask what is true.</p>
+
+<p><strong>Catch it.</strong> Name what is actually there. Tired. Flat. Resentful that one more thing is being asked of you. Dread. A name is enough.</p>
+
+<p><strong>Let it go.</strong> Find where it sits in your body. Chest, stomach, jaw, behind the eyes. Stay with it. Do not argue with it, and do not push it away. The energy behind a feeling is limited. It runs out if you stop fighting it.</p>
+
+<p><strong>Ask what is true.</strong> What actually happened is that you are tired and it is time for your walk. The rest is a story added on top. "I never stick at anything." "What is the point." That part is not a fact.</p>
+
+<p>This takes about a minute. On most days, once the feeling has had its minute, the twenty minutes stops looking like a mountain. It looks like a walk again.</p>
+
+<p>I learned the letting go part from a book, not from my own cleverness. I explain how I do it every day in <a href="/blog/how-to-let-go-of-negative-thoughts" style="color:#FFD700;">how I let go of negative thoughts</a>. It took me weeks of practice before it started to feel natural, and I still do not always manage it.</p>
+
+<h2 id="the-5-minute-version">The Smaller Version Is for Genuinely Hard Days</h2>
+
+<p>The bar is twenty minutes, every day. I want to be clear about that, because the smaller version only works if the bar stays where it is.</p>
+
+<p>But every habit has a smaller version hiding inside it. Twenty minutes of walking has a five-minute version. A full workout has a ten-press-up version. A chapter has a single page.</p>
+
+<p>On a genuinely hard day, do that version instead of nothing. Not because it replaces the real thing, but because it keeps the promise alive until you have the capacity for more again. Then go back to twenty the next day.</p>
+
+<p>This only works if you are honest about when to use it. It is for days you truly cannot manage more, not for days you simply do not feel like it. Not feeling like it is what the minute of letting go is for. I go into that honesty check in more depth in <a href="/blog/how-to-keep-a-promise-to-yourself" style="color:#FFD700;">How to Keep a Promise to Yourself</a>.</p>
+
+<p>There is one more option I use a lot, and it is not a smaller version at all. If the morning is gone, I do the same work before bed. Twenty minutes of letting go meditation at the end of a hard day still keeps the practice alive. Moving it is not failing it.</p>
 
 <div style="background:linear-gradient(135deg,rgba(0,43,69,0.9),rgba(0,85,133,0.5));border:1.5px solid rgba(255,215,0,0.22);border-radius:16px;padding:28px 32px;margin:40px 0;text-align:center;">
   <p style="font-family:'Montserrat',sans-serif;font-size:1.05rem;font-weight:900;color:#fff;margin:0 0 10px;letter-spacing:-0.02em;">Want more of this kind of thing?</p>
@@ -1975,15 +2008,29 @@ export const manualPosts: ManualPost[] = [
   <a href="https://www.skool.com/the-catalyst-method-6847/about" target="_blank" rel="noopener noreferrer" style="display:inline-flex;align-items:center;gap:8px;background:#FFD700;color:#002B45;border-radius:9px;padding:13px 26px;font-size:0.875rem;font-weight:800;font-family:'Montserrat',sans-serif;text-decoration:none;border-bottom:none;box-shadow:0 4px 20px rgba(255,215,0,0.32);">Start Your Free 30 Day Challenge</a>
 </div>
 
+<h2 id="busy-parents">When You Are a Parent With Nothing Left</h2>
+
+<p>If you have young children, "too much" can stop being a bad day and start being a whole season.</p>
+
+<p>I know that one well. When my first was born, the practice that had changed my life quietly disappeared. The meditation, the yoga, all of it. My second came along about three years later. For six years I was stuck, and I did not fully see it.</p>
+
+<p>It was not a lack of willpower. Two kids under school age is a genuine capacity limit. The practice was the first thing to go, and stuck followed from the practice stopping. I write about those years in <a href="/blog/feeling-stuck-in-life" style="color:#FFD700;">feeling stuck in life</a>.</p>
+
+<p>So if you are a mum or dad reading this with nothing left, here is what I would say. You are not failing. You are full.</p>
+
+<p>The season may have to change before twenty minutes feels easy again. But the smaller version on the genuinely hard days is always there, and so is the before-bed version. Keep the thread unbroken, even if it is thin for a while.</p>
+
+<p>If you feel stretched thin as a parent more generally, <a href="/blog/overwhelmed-as-a-parent" style="color:#FFD700;">overwhelmed as a parent</a> is where I would start.</p>
+
 <h2 id="this-is-not-failing">This Is Not Failing, It Is Adjusting</h2>
 
-<p>There is a difference between failing a habit and adjusting it. Failing means it quietly disappears. Adjusting means it shrinks for a day and then grows back.</p>
+<p>There is a difference between failing a habit and adjusting it. Failing means it quietly disappears. Adjusting means it shrinks for a day and then grows back to twenty.</p>
 
-<p>I learned this the slow way, through years in the same job that gradually wore me down without any single dramatic moment. I write about that slower kind of burnout in <a href="/blog/burnout-and-self-belief" style="color:#FFD700;">Burnout Isn't Just Tiredness</a>. The lesson carried over directly: small adjustments protect you far better than forcing through or giving up entirely.</p>
+<p>I learned this the slow way, through years in the same line of work that gradually wore me down without any single dramatic moment. I write about that slower kind of burnout in <a href="/blog/burnout-and-self-belief" style="color:#FFD700;">Burnout Isn't Just Tiredness</a>. The lesson carried over directly: small adjustments protect you far better than forcing through or giving up entirely.</p>
 
 <h3>How to Actually Start a Habit</h3>
 
-<p>James Clear covers the same principle here, starting smaller than feels necessary so the habit survives contact with a bad day.</p>
+<p>James Clear covers a similar idea here: start smaller than feels necessary, so the habit survives contact with a bad day. Where I part ways with some of this advice is further down.</p>
 
 <div style="border-radius:14px;overflow:hidden;background:#000;border:1px solid rgba(255,215,0,0.15);box-shadow:0 16px 48px rgba(0,0,0,0.4);margin:28px 0;">
   <div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;">
@@ -1991,15 +2038,41 @@ export const manualPosts: ManualPost[] = [
   </div>
 </div>
 
-<h2 id="protect-the-streak">Protect the Streak, Not the Size</h2>
+<h2 id="what-does-not-work">What Does Not Work</h2>
 
-<p>What actually matters, months from now, is not how big any single day's effort was. It is whether you kept showing up.</p>
+<p>Most of the advice out there for this exact moment either pushes you harder or lets you off completely. In my experience neither holds.</p>
 
-<p>A five-minute day followed by another five-minute day, followed by a return to twenty, is still a habit intact. A skipped week is where habits actually die.</p>
+<p><strong>Forcing it.</strong> "No excuses." "Push through." That is discipline, and discipline runs on the idea that without force you would be lazy. It works for a few weeks, then it cracks, and you decide the crack proves something about you. It does not. I explain why in <a href="/blog/why-discipline-is-a-negative-mindset" style="color:#FFD700;">why being disciplined is a negative mindset</a>.</p>
 
-<p>Protect the streak. Let the size flex. This is the same reason micro-habits beat big overhauls, which I write about in <a href="/blog/micro-habits-vs-big-life-changes" style="color:#FFD700;">Micro-Habits vs Big Life Changes</a>.</p>
+<p><strong>Guilt.</strong> Beating yourself up for a hard day makes the next day harder, not easier. Back yourself, don't beat yourself.</p>
 
-<p>Shrinking the habit instead of dropping it is what keeps the evidence accumulating. Why that evidence matters so much is in <a href="/blog/how-to-build-self-belief" style="color:#FFD700;">how to build self-belief</a>.</p>
+<p><strong>Making the habit tiny forever.</strong> A lot of popular advice says to make the habit so small it is almost nothing, and call that a win every day. I think that quietly moves the bar. The smaller version is a tool for a genuinely hard day, not a new normal. Twenty minutes is the bar, and the next day you go back to it.</p>
+
+<p><strong>Starting again from day one.</strong> If you miss a day, carry on at the next one. Restarting the count turns one hard day into a punishment, and punishment is the engine that runs out.</p>
+
+<p><strong>Waiting until you feel like it.</strong> Doing comes first. Belief follows after. If I waited to feel like it on the hard days, there would be a lot fewer days.</p>
+
+<h2 id="protect-the-promise">Protect the Promise, Let the Size Flex</h2>
+
+<p>What actually matters, months from now, is not how big any single day's effort was. It is whether you kept your word to yourself.</p>
+
+<p>A five-minute day on a genuinely hard day, followed by a return to twenty, is still a promise kept. A skipped week is where habits actually die.</p>
+
+<p>Protect the promise. Let the size flex on the days that need it, then let it grow back. This is the same reason micro-habits beat big overhauls, which I write about in <a href="/blog/micro-habits-vs-big-life-changes" style="color:#FFD700;">Micro-Habits vs Big Life Changes</a>.</p>
+
+<p>It is like going to the gym. The value is in the routine, not in any single session. Keeping the promise, even in a smaller shape, is what keeps the evidence building. Why that evidence matters so much is in <a href="/blog/how-to-build-self-belief" style="color:#FFD700;">how to build self-belief</a>.</p>
+
+<h2 id="more-than-a-bad-day">When It Is More Than a Bad Day</h2>
+
+<p>Sometimes "too much" is not about the habit, and not about a hard week either.</p>
+
+<p>If you cannot face anything for more than a couple of weeks, if your sleep has gone, or if you feel low most days, please speak to your GP. If you had a baby in the last year, your health visitor is there for exactly this too.</p>
+
+<p>If you need help urgently, call NHS 111. If you are struggling to cope and need someone to talk to, Samaritans are free on 116 123, day or night.</p>
+
+<p>What I share here is what has helped me, from my own experience. If you need proper support, please get it, alongside this rather than instead of it.</p>
+
+<p>And if you would rather just talk it through, you can <a href="/contact" style="color:#FFD700;">send me a message</a>. I reply myself.</p>
 
 <h2 id="faq-too-much">Common Questions About Hard Days</h2>
 
@@ -2007,30 +2080,92 @@ export const manualPosts: ManualPost[] = [
 
   <div style="border-bottom:1px solid rgba(255,255,255,0.08);padding:22px 0;">
     <p style="font-family:'Montserrat',sans-serif;font-size:1rem;font-weight:800;color:#fff;margin:0 0 10px;line-height:1.4;">How do I know if I am adjusting or just making excuses?</p>
-    <p style="color:rgba(255,255,255,0.65);line-height:1.85;margin:0;">Ask yourself honestly whether you could manage the full version if you truly had to. If the answer is yes and you are just avoiding it, do the full version. If the answer is genuinely no, shrink it without guilt.</p>
+    <p style="color:rgba(255,255,255,0.65);line-height:1.85;margin:0;">Ask yourself honestly whether you could manage the full twenty minutes if you truly had to. If the answer is yes and you are just avoiding it, do the full twenty. If the answer is genuinely no, do five minutes without guilt, and go back to twenty tomorrow.</p>
   </div>
 
   <div style="border-bottom:1px solid rgba(255,255,255,0.08);padding:22px 0;">
-    <p style="font-family:'Montserrat',sans-serif;font-size:1rem;font-weight:800;color:#fff;margin:0 0 10px;line-height:1.4;">What if the five-minute version still feels like too much?</p>
-    <p style="color:rgba(255,255,255,0.65);line-height:1.85;margin:0;">Then shrink it again. One minute still counts. The point is keeping the promise alive in some form, not hitting a specific number.</p>
+    <p style="font-family:'Montserrat',sans-serif;font-size:1rem;font-weight:800;color:#fff;margin:0 0 10px;line-height:1.4;">What if even five minutes feels like too much?</p>
+    <p style="color:rgba(255,255,255,0.65);line-height:1.85;margin:0;">Then the habit is probably not the problem. Catch the feeling first, find where it sits in your body, and let it be there for a minute. Most days that is enough to get you moving. If five minutes is beyond you for days on end, that is a sign to talk to your GP, not a sign to try harder.</p>
   </div>
 
   <div style="border-bottom:1px solid rgba(255,255,255,0.08);padding:22px 0;">
     <p style="font-family:'Montserrat',sans-serif;font-size:1rem;font-weight:800;color:#fff;margin:0 0 10px;line-height:1.4;">How many shrunk days in a row is too many?</p>
-    <p style="color:rgba(255,255,255,0.65);line-height:1.85;margin:0;">If it stretches past a week, something bigger than a bad day is probably going on. Worth being honest with yourself about what that is, and worth talking to someone if it does not lift.</p>
+    <p style="color:rgba(255,255,255,0.65);line-height:1.85;margin:0;">If it stretches past a week, something bigger than a bad day is probably going on. Be honest with yourself about what that is. If it does not lift after a couple of weeks, speak to your GP, alongside anything you are doing here.</p>
   </div>
 
   <div style="border-bottom:1px solid rgba(255,255,255,0.08);padding:22px 0;">
     <p style="font-family:'Montserrat',sans-serif;font-size:1rem;font-weight:800;color:#fff;margin:0 0 10px;line-height:1.4;">Should I feel guilty about a shrunk day?</p>
-    <p style="color:rgba(255,255,255,0.65);line-height:1.85;margin:0;">No. Guilt tends to push people towards giving up entirely. Treat the smaller version as a genuine win, because compared to skipping it altogether, it is one.</p>
+    <p style="color:rgba(255,255,255,0.65);line-height:1.85;margin:0;">No. Guilt tends to push people towards giving up entirely. A shrunk day on a genuinely hard day is the promise kept, not broken. Treat it that way, then go back to twenty the next day.</p>
+  </div>
+
+  <div style="border-bottom:1px solid rgba(255,255,255,0.08);padding:22px 0;">
+    <p style="font-family:'Montserrat',sans-serif;font-size:1rem;font-weight:800;color:#fff;margin:0 0 10px;line-height:1.4;">Does shrinking the habit slow down my progress?</p>
+    <p style="color:rgba(255,255,255,0.65);line-height:1.85;margin:0;">Barely, and it is far better than the alternative. A habit that survives a hard week at a smaller size beats a habit that disappears completely and has to be rebuilt from nothing. It is like going to the gym. The value is in the routine, not in any single session.</p>
   </div>
 
   <div style="padding:22px 0 0;">
-    <p style="font-family:'Montserrat',sans-serif;font-size:1rem;font-weight:800;color:#fff;margin:0 0 10px;line-height:1.4;">Does shrinking the habit slow down my progress?</p>
-    <p style="color:rgba(255,255,255,0.65);line-height:1.85;margin:0;">Barely, and it is far better than the alternative. A habit that survives a hard week at a smaller size beats a habit that disappears completely and has to be rebuilt from nothing.</p>
+    <p style="font-family:'Montserrat',sans-serif;font-size:1rem;font-weight:800;color:#fff;margin:0 0 10px;line-height:1.4;">Do I have to start again from day one if I miss a day?</p>
+    <p style="color:rgba(255,255,255,0.65);line-height:1.85;margin:0;">No. Miss a day, carry on at the next one. Starting over is a punishment, and punishment is the engine that cracks. Nothing about one missed day undoes the days before it.</p>
   </div>
 
 </div>
+
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "How do I know if I am adjusting or just making excuses?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Ask yourself honestly whether you could manage the full twenty minutes if you truly had to. If the answer is yes and you are just avoiding it, do the full twenty. If the answer is genuinely no, do five minutes without guilt, and go back to twenty tomorrow."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What if even five minutes feels like too much?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Then the habit is probably not the problem. Catch the feeling first, find where it sits in your body, and let it be there for a minute. Most days that is enough to get you moving. If five minutes is beyond you for days on end, that is a sign to talk to your GP, not a sign to try harder."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How many shrunk days in a row is too many?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "If it stretches past a week, something bigger than a bad day is probably going on. Be honest with yourself about what that is. If it does not lift after a couple of weeks, speak to your GP, alongside anything you are doing here."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Should I feel guilty about a shrunk day?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "No. Guilt tends to push people towards giving up entirely. A shrunk day on a genuinely hard day is the promise kept, not broken. Treat it that way, then go back to twenty the next day."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Does shrinking the habit slow down my progress?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Barely, and it is far better than the alternative. A habit that survives a hard week at a smaller size beats a habit that disappears completely and has to be rebuilt from nothing. It is like going to the gym. The value is in the routine, not in any single session."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Do I have to start again from day one if I miss a day?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "No. Miss a day, carry on at the next one. Starting over is a punishment, and punishment is the engine that cracks. Nothing about one missed day undoes the days before it."
+   }
+  }
+ ]
+}
+</script>
 
 <div style="background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.08);border-radius:14px;padding:24px 28px;margin:40px 0 0;">
   <p style="font-family:'Montserrat',sans-serif;font-size:0.88rem;font-weight:800;color:#fff;margin:0 0 6px;">Written by Harry</p>
