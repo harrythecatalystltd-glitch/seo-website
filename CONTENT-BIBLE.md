@@ -853,7 +853,12 @@ and it is in line with his free promise. To keep it that way:
   was removed from the About page on 3 December 2026 and replaced with "No sales pitch, ever." The blog
   index still says "not to sell you anything" (`app/blog/page.tsx`), which is loose rather than false. Flagged for the next website edit; Harry has
   asked for no website changes for now.
-- The price of the session is not set in this document yet. Do not state it.
+- **There is no set price. It is pay what you want** (Harry, 16 December 2026): instead of charging
+  for the hour, Harry asks people to donate what they think is the right value for them. Payment is
+  through a Stripe link (one-off, GBP, £5 suggested, £1 minimum, no maximum):
+  https://buy.stripe.com/9B64gC2vEdOAfGS0Oh5wI0a. Like the Cal.com link, it only goes to people who
+  have asked for a session. Never put a figure on the session in copy, and never use the donation
+  link as a CTA in posts, pages or emails.
 - It is one hour, booked through Cal.com (Harry, 9 December 2026): https://cal.com/harry-snape-ytnj1y/1-1-session.
   Slots are **12pm and 6pm, Monday to Friday** (UK time), no other times. The event is hidden from the public
   Cal.com page and has no payment attached yet, so the link only goes to people who ask for a session.
@@ -1131,6 +1136,7 @@ Run this on every piece before it goes out. Every line must pass.
 
 | Date | Change |
 |---|---|
+| 16 Dec 2026 | On Harry's instruction. Section 8: the 1-1 session has no set price. People donate what they think is right, through a Stripe pay what you want link (£5 suggested, £1 minimum). Sent only to people who ask for a session, never a CTA. |
 | 11 Dec 2026 | On Harry's instruction, after a whole-site SEO and CTA review. Section 5: the website now leads with busy parents too. Sections 4, 9 and 10: `/contact` is linked again as a quiet text link (menu, footer, homepage, About, under every post), never a button; Skool stays the only CTA button. `/30-day-challenge` and `/self-belief-email-series` redirect to the homepage, the three tools are noindexed, the teachers' rosters post is removed. Parent plan, both pipelines and the post checker changed to match. Homepage, pillar pages and About page reframed for parents. |
 | 10 Dec 2026 | On Harry's instruction. The website points only to the Skool group. Every email series button and form, the menu link, the tool pages' links and every `/contact` link in posts and pages now go to Skool. Section 4 blog structure, Section 9 and the Section 10 CTA line changed to match, along with the weekly blog routine and the post checker. Old pages kept but unlinked. |
 | 10 Dec 2026 | On Harry's instruction. Section 3: three books he has read added to the reading list (Autobiography of a Yogi, Yogananda's God Talks With Arjuna, Sri Yukteswar's The Holy Science), with his start order, Letting Go then Autobiography of a Yogi. The Easwaran Gita stays on the to-read list. Section 9 updated. Built as the Skool reading list PDF. |
