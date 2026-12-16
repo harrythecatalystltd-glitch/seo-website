@@ -1,8 +1,10 @@
 # Content Plan: Busy Parents
 
-The publishing queue for the **weekday parent blog run**. Every weekday, Monday to Friday, at
-06:00, the Claude app scheduled task "Catalyst Method parent blogs" publishes **one** new post
-from this file, by following `content-pipeline/parent-blogs.md`. That is five posts a week.
+The publishing queue for the **Friday parent blog run**. Every Friday at 06:00, the Claude app
+scheduled task "Catalyst Method parent blogs" publishes **five** new posts from this file, one
+after another, by following `content-pipeline/parent-blogs.md`. That is five posts a week, all on
+Fridays. (It ran one post every weekday until 16 December 2026, when Harry asked for everything
+to go out on a Friday.)
 
 The Friday run (`CONTENT-PLAN.md`, `/weekly-blogs`) is separate and unchanged. It never takes
 rows from this file, and this run never takes rows from that one.
@@ -23,12 +25,12 @@ what gets written and in what order.
 
 ## How the queue works
 
-1. Each weekday run takes the **first** row with status `queued`, in file order. The week
+1. Each Friday run takes the **first five** rows with status `queued`, in file order, one at a time. The week
    headings are only grouping.
-2. It researches, writes, illustrates, gates and publishes that one post.
+2. It researches, writes, illustrates, gates and publishes each post in turn.
 3. It changes the row to `published YYYY-MM-DD` and commits this file with the post.
 4. If the post fails the quality gate twice, the row becomes `blocked: reason` and nothing is
-   published that day. The next run takes the next row.
+   published for that row. The run moves on, and the blocked row counts as one of the five.
 
 Statuses: `queued`, `published YYYY-MM-DD`, `blocked: reason`, `skip: reason`.
 

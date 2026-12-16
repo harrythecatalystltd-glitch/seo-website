@@ -1,20 +1,42 @@
-# Daily parent blog run
+# Friday parent blog run
 
-Publish the next post from the parent plan, live, with no questions asked. One post per run.
+Publish the next **five** posts from the parent plan, live, with no questions asked. Five posts per run.
 
-This runs unattended every weekday, Monday to Friday, at 06:00, from the Claude app scheduled
+**Since 16 December 2026 this runs once a week, on Fridays at 06:00**, not every weekday (Harry: "make it so they all go out on a friday so its not every day"). Same five posts a week, all on one day.
+
+This runs unattended every Friday at 06:00, from the Claude app scheduled
 task "Catalyst Method parent blogs". **Never stop to ask anything.** If a decision is unclear,
-take the conservative option, note it in the run summary, and carry on. If the post is
-genuinely unsafe to publish, block it, publish nothing, and say so.
+take the conservative option, note it in the run summary, and carry on. If a post is
+genuinely unsafe to publish, block it, publish nothing for that row, and move on to the next.
 
 It is the sister of the Friday run (`.claude/commands/weekly-blogs.md`, `/weekly-blogs`). Same
-house structure, same quality gate, same bible. It differs in four ways: it takes one row, it
+house structure, same quality gate, same bible. It differs in four ways: it takes five rows, it
 takes it from `CONTENT-PLAN-PARENTS.md`, the reader is a busy parent, and it holds a lock so the
 Friday run waits for it instead of tripping over it.
 
 To run it by hand, open a session in this folder and say: follow `content-pipeline/parent-blogs.md`.
 
 Work through the phases in order. Do not skip a phase.
+
+## The five-post loop
+
+Phases 0 and 1 run once. Then **Phases 2 to 8 run once per post, five times**, one post at a time:
+pick, write, image, gate, build, commit and push that post, then start the next. Phase 9 runs once
+at the end and covers all five.
+
+- **Five rows per run, no more.** A row that ends `blocked` or `skip` still counts as one of the
+  five, so the run always ends. If the queue runs out first, stop there.
+- **Every post gets the full treatment.** Fresh keyword research, the full bible rules, its own gate
+  and its own build. Never batch-write, never copy structure or paragraphs between the five, and
+  never let a later post repeat an earlier one's hook, examples or FAQ questions.
+- **All five carry the same `publishedAt`, today's date.** That is expected. Several posts on one
+  date is not a duplicate run, so never skip a row because a post already went out today.
+- **Commit and push each post on its own** (Phase 8), so a problem with post four never holds back
+  posts one to three.
+- **Refresh the lock before each post:** `date -Iseconds > "C:/Users/harry/.claude/catalyst-parent-run.lock"`.
+  The Friday weekly run waits while the lock is less than three hours old, so refreshing it keeps a
+  long run from looking crashed.
+- Run `git pull --ff-only` before each post's commit.
 
 ---
 
@@ -56,7 +78,7 @@ Take the first row with status `queued` in `CONTENT-PLAN-PARENTS.md`, in file or
 slug does not already exist in `lib/manual-posts.ts`. If it does, mark the row
 `skip: already published` and take the next one. Never reorder the queue or invent a topic.
 
-If no rows are queued, publish nothing, remove the lock, and say so loudly in the summary.
+If no rows are queued, publish nothing more, remove the lock, and say so loudly in the summary.
 
 ## Phase 3: Research
 
@@ -170,12 +192,13 @@ Pushing to `main` deploys to Vercel. Live at `https://www.thecatalystmethod.co.u
 
 ## Phase 9: Summary
 
-Remove the lock. Append a dated entry to `content-runs.log`, commit and push it:
+Remove the lock. Append one dated entry to `content-runs.log` covering all five posts, commit and push it:
 
 ```
-YYYY-MM-DD  Parent blog run  commit <sha>
-  <slug>  <words> words, grade <g>, <links> links
+YYYY-MM-DD  Parent blog run (five posts)
+  <slug>  <words> words, grade <g>, <links> links  commit <sha>
     <title>
+  (one block like this per post, five in all)
   Gate: pass/fail. Build: green/red.
   Section 10: one line per checklist group, plus the parent rules.
   Skipped or blocked: ...
