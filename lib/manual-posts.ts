@@ -11849,4 +11849,272 @@ export const manualPosts: ManualPost[] = [
 </div>
 `,
   },
+  {
+    slug: 'how-to-stop-yelling-at-your-kids',
+    title: 'How to Stop Yelling at Your Kids When You Have Tried Everything',
+    description: 'Tried counting to ten, whispering and promising to do better tomorrow? Why I think the yell starts hours earlier, and what helped me stop snapping at the people I love.',
+    category: 'Parenting',
+    publishedAt: '2026-12-16',
+    readingTime: 12,
+    image: '/blog/how-to-stop-yelling-at-your-kids.jpg',
+    html: `
+<p>I snapped at my wife and took it out on the kids.</p>
+
+<p>That was me during the six years when our two were small. That is the honest version, and I am not going to dress it up.</p>
+
+<p>If you are reading this at the end of a day where you shouted again, and you have already tried the tips, I want to give you something different. Not another trick for the moment. What I think is actually going on underneath, and what helped me.</p>
+
+<div style="background:rgba(255,215,0,0.06);border:1px solid rgba(255,215,0,0.22);border-radius:14px;padding:24px 28px;margin:32px 0;">
+  <p style="font-family:'Montserrat',sans-serif;font-size:0.68rem;font-weight:800;letter-spacing:0.14em;text-transform:uppercase;color:#FFD700;margin:0 0 14px;">TL;DR</p>
+  <p style="margin:0;color:rgba(255,255,255,0.82);line-height:1.85;">I do not think the yell is the problem. I think it is the end of a chain that started hours earlier, with feelings you never got the chance to let go of. Tips for the moment, like counting to ten or whispering, try to stop the last link. Promises to do better tomorrow run on discipline, and discipline cracks. What helped me was catching the feeling earlier, letting it go in my body instead of through my voice, checking what had actually happened, and doing twenty minutes a day that made the pile smaller. I still do not always catch it. This is about the parent's side only, not how to handle a child's behaviour. If you are struggling to cope, speak to your GP or health visitor, alongside this.</p>
+</div>
+
+<div style="background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.1);border-radius:14px;padding:24px 28px;margin:32px 0;">
+  <p style="font-family:'Montserrat',sans-serif;font-size:0.68rem;font-weight:800;letter-spacing:0.14em;text-transform:uppercase;color:rgba(255,255,255,0.4);margin:0 0 14px;">In this article</p>
+  <ol style="margin:0 0 0 20px;padding:0;color:rgba(255,255,255,0.65);line-height:1.85;">
+    <li style="margin-bottom:8px;"><a href="#what-it-looked-like">What it looked like for me</a></li>
+    <li style="margin-bottom:8px;"><a href="#the-chain">The yell is the end of a chain</a></li>
+    <li style="margin-bottom:8px;"><a href="#why-tips-stop-working">Why the usual tips stop working</a></li>
+    <li style="margin-bottom:8px;"><a href="#catch-it-earlier">Catch it earlier than you think you can</a></li>
+    <li style="margin-bottom:8px;"><a href="#let-it-go">Let it go in your body, not through your voice</a></li>
+    <li style="margin-bottom:8px;"><a href="#what-is-true">Then ask what is actually true</a></li>
+    <li style="margin-bottom:8px;"><a href="#daily-part">The daily part that makes the moment easier</a></li>
+    <li style="margin-bottom:8px;"><a href="#bedtime-guilt">What to do with the bedtime guilt</a></li>
+    <li style="margin-bottom:8px;"><a href="#more-support">When you need more than this</a></li>
+    <li style="margin-bottom:0;"><a href="#faq-yelling">Common questions about yelling at your kids</a></li>
+  </ol>
+</div>
+
+<h2 id="what-it-looked-like">What It Looked Like for Me</h2>
+
+<p>Nothing dramatic happened. There was no one day I can point to.</p>
+
+<p>My first was born, then my second, and for a long stretch we had two kids under school age. The meditation, the yoga and the looking inward that had kept me steady before kids all fell away. There was no room left for them.</p>
+
+<p>Looking back, this is what those years were like:</p>
+
+<ul style="color:rgba(255,255,255,0.75);line-height:1.85;margin:0 0 20px 20px;">
+  <li>Stressed and overwhelmed.</li>
+  <li>A busy brain I did not know how to clear.</li>
+  <li>Feeling low, with low confidence.</li>
+  <li>Doubting myself.</li>
+  <li>Problems with sleep.</li>
+  <li>Snapping at my wife, and taking it out on the kids and my wife.</li>
+</ul>
+
+<p>The snapping was the part people could see. But it was only the last item on that list. Everything above it came first.</p>
+
+<p>I think that is true for a lot of mums and dads who keep yelling and hate it. The shouting is the bit you notice. It is not where it starts.</p>
+
+<p>And I want to say this early. Two kids under school age is a genuine limit on what one person can hold. The practice going was capacity, not a character flaw. If you are in a season like that, the yelling does not prove you are a bad parent. I think it proves the season is full.</p>
+
+<p>I wrote more about those years in <a href="/blog/overwhelmed-as-a-parent" style="color:#FFD700;">overwhelmed as a parent</a>.</p>
+
+<h2 id="the-chain">The Yell Is the End of a Chain</h2>
+
+<p>A lot of parents say the same thing. Patient all morning. Fine at lunch. Then the shoes will not go on, or a drink goes over, and suddenly they are shouting.</p>
+
+<p>Then comes the guilt. It was such a small thing. Why did I react like that?</p>
+
+<p>Here is my honest read.</p>
+
+<p>Through the day you feel things. A flash of frustration at the school run. Worry about money. Tiredness from a bad night. Feeling like you are not doing any of it well enough.</p>
+
+<p>Most of those feelings you never get the chance to feel properly. You push them down and get on with the next job, because there is always a next job.</p>
+
+<p>They do not go anywhere. They pile up.</p>
+
+<p>So when the drink goes over, you are not shouting about the drink. You are shouting with the whole day behind you. The drink is just the last thing on the pile.</p>
+
+<p>That is why I call it a chain. The yell is the last link. The first link was hours earlier, maybe days, and nobody saw it, including you.</p>
+
+<p><strong>Try this:</strong> tonight, look back at the last time you shouted. Ask what you were already carrying before the moment it happened. Not to beat yourself up. Just to see the chain.</p>
+
+<h2 id="why-tips-stop-working">Why the Usual Tips Stop Working</h2>
+
+<p>If you have searched this before, you have seen the tips. Count to ten. Whisper instead. Walk out of the room. Know your triggers.</p>
+
+<p>Some of them help a bit. I am not saying they are useless. But I think there is a reason they stop working after a week or two.</p>
+
+<p>They all go after the last link.</p>
+
+<p><strong>Counting to ten</strong> buys you a few seconds. But if the pile is still there, it is still there at eleven.</p>
+
+<p><strong>Whispering instead of shouting</strong> changes the volume, not the feeling. You can whisper through gritted teeth. To me that is the same anger, just quieter. Suppression wearing a nicer outfit.</p>
+
+<p><strong>Knowing your triggers</strong> sounds useful, and I get why people say it. But in my experience the trigger is usually just the last thing on the pile. Spilled milk is not the cause. It is the moment the pile tipped.</p>
+
+<p><strong>Walking away</strong> is better than shouting, honestly. But if you walk away and scroll your phone until you calm down, you have escaped the feeling, not let it go. It will be back.</p>
+
+<p>And then the big one. <strong>Promising yourself you will do better tomorrow.</strong> I did this. Bedtime guilt, a firm promise, then the same thing the next day.</p>
+
+<p>That promise runs on discipline. Forcing yourself to hold it together. And I think discipline is a negative mindset, because it runs on the belief that, without force, you would be no good. Force runs out. When it does, you decide the crack proves something about you. It does not. I explain why in <a href="/blog/why-discipline-is-a-negative-mindset" style="color:#FFD700;">why being disciplined is a negative mindset</a>.</p>
+
+<div style="background:linear-gradient(135deg,rgba(0,43,69,0.9),rgba(0,85,133,0.5));border:1.5px solid rgba(255,215,0,0.22);border-radius:16px;padding:28px 32px;margin:40px 0;text-align:center;">
+  <p style="font-family:'Montserrat',sans-serif;font-size:1.05rem;font-weight:900;color:#fff;margin:0 0 10px;letter-spacing:-0.02em;">Want more of this kind of thing?</p>
+  <p style="font-size:0.875rem;color:rgba(255,255,255,0.6);margin:0 0 20px;line-height:1.75;">Start The Catalyst Method 30 Day Challenge in my free Skool group, with other busy parents doing it too. The example goal on Day 1 is not snapping at the kids at bedtime, and Day 21 teaches catching the snap. Twenty minutes a day. No sales pitch, ever.</p>
+  <a href="https://www.skool.com/the-catalyst-method-6847/about" target="_blank" rel="noopener noreferrer" style="display:inline-flex;align-items:center;gap:8px;background:#FFD700;color:#002B45;border-radius:9px;padding:13px 26px;font-size:0.875rem;font-weight:800;font-family:'Montserrat',sans-serif;text-decoration:none;border-bottom:none;box-shadow:0 4px 20px rgba(255,215,0,0.32);">Start Your Free 30 Day Challenge</a>
+</div>
+
+<h2 id="catch-it-earlier">Catch It Earlier Than You Think You Can</h2>
+
+<p>What helped me works in three steps, in order. They take about a minute. The first one is the hardest.</p>
+
+<p><strong>Catch it.</strong> Notice the feeling before you start the story about it.</p>
+
+<p>Most of us only notice we are angry once we are already shouting. By then it is too late to catch anything. So the skill is noticing earlier.</p>
+
+<p>Your body usually knows first. Your jaw sets. Your shoulders go up. Your chest goes tight. Your voice gets a little sharper on an ordinary sentence.</p>
+
+<p>That is the moment. Before you work out whose fault it is.</p>
+
+<p>Then name it. Frustration. Fear. Tired. Embarrassed. One word is enough. You do not need to explain it.</p>
+
+<p>Naming it does something small but real. It turns "I am angry" into "there is anger here". You are the one noticing it, not the one being run by it.</p>
+
+<p>At first you will catch it late. Mid-shout, or just after. That still counts. Catching it late is how you learn to catch it earlier next time.</p>
+
+<p><strong>Try this:</strong> pick one time of day when it usually goes wrong. Teatime, the school run, bedtime. For the next week, just watch for the first sign in your body during that window. Do not try to fix anything yet.</p>
+
+<h2 id="let-it-go">Let It Go in Your Body, Not Through Your Voice</h2>
+
+<p><strong>Let it go.</strong> Find where the feeling sits in your body, and stay with it until it runs out.</p>
+
+<p>This is the step I think most advice skips, and it is the engine of the whole thing.</p>
+
+<p>When a feeling turns up, there are really only four things you can do with it. Push it down. Vent it out. Escape it. Or let it go.</p>
+
+<p>Yelling is venting. It feels like release for a second. But it does not remove the feeling. It spreads it onto the people nearest to you, and then guilt gets added to the pile.</p>
+
+<p>Letting go is different. You find the feeling. Chest, stomach, throat, jaw. You do not argue with it. You do not push it down. You let it be there.</p>
+
+<p>The energy behind a feeling is limited. If you stop fighting it, it burns out. Sometimes in a few seconds. Sometimes it takes longer.</p>
+
+<p>You can do this while you are still in the room. You do not need silence or a cushion. Just your attention on the feeling instead of on the story.</p>
+
+<p>If you are not sure where anger sits for you, <a href="/blog/where-you-feel-feelings-in-your-body" style="color:#FFD700;">where you feel feelings in your body</a> walks through it. And <a href="/blog/what-to-do-with-anger-you-cannot-act-on" style="color:#FFD700;">what to do with anger you cannot act on</a> goes deeper into anger in particular.</p>
+
+<h2 id="what-is-true">Then Ask What Is Actually True</h2>
+
+<p><strong>Ask what is true.</strong> Separate what actually happened from what your head added on top.</p>
+
+<p>Something happened. A drink went over. Then your head added a meaning to it. "Nobody listens to me. I can never get anything done. I am a terrible parent."</p>
+
+<p>The meaning is usually bigger and more personal than the event. And I think it is the meaning we shout at, not the drink.</p>
+
+<p>So ask yourself which one you are reacting to. Can you say the plain facts out loud with the meaning taken off? "A drink went over. It needs wiping up."</p>
+
+<p>Then respond. Not perfectly. Just from a calmer place than you were in a minute ago.</p>
+
+<p>The order matters. If you try to think a nicer thought while the anger is still in your chest, you are just covering it up. Let the feeling go first. Then check the story. Then act.</p>
+
+<p>I will be straight with you. This did not feel natural at first, and I still do not always catch it. Some days the feeling wins before I notice. I am still doing the work, not reporting back from the finish line.</p>
+
+<h2 id="daily-part">The Daily Part That Makes the Moment Easier</h2>
+
+<p>Those three steps help in the moment. But on their own, I do not think they change much. If the pile stays big, you are trying to catch a lot of feelings at once.</p>
+
+<p>What made the real difference for me was making the pile smaller every day, whether the day went well or not.</p>
+
+<p>For me that was meditation first. Meditation focused on letting go, not general clear-your-mind meditation.</p>
+
+<p>The way I do it is simple. Sit in a chair or on a cushion. Hands face up on your lap. Close your eyes. Breathe normally and count every breath up to ten, then start again. When you lose count, smile and go back to one. When a feeling turns up, let it sit until it runs out.</p>
+
+<p>One honest note. Sitting still can bring things up, and some people feel worse before they feel better. If you get panic that will not settle, feel detached from yourself, start reliving trauma, or cannot sleep or function, stop and get support. For anything milder, go shorter and gentler. <a href="/blog/why-meditation-makes-you-feel-worse" style="color:#FFD700;">Why meditation can make you feel worse</a> explains what is normal.</p>
+
+<p>My own version is twenty minutes of letting-go meditation, twenty minutes of yoga and twenty minutes of reading. I get up at 6 or 6:30 for it. Not 5am. If the morning is gone, I do it before bed instead.</p>
+
+<p>Yours does not have to look like mine. A walk with no phone. Reading. Moving your body. It just has to mean something to you, because forced self-improvement rarely lasts past day three.</p>
+
+<p>The bar is twenty minutes, every day. On a genuinely hard day, when twenty feels impossible, do five minutes rather than nothing, then go back to twenty the next day. That is how it survives a busy season.</p>
+
+<p>It is like going to the gym. The value is in the routine, not in any single session. The full idea is in <a href="/blog/the-20-minute-rule-for-self-belief" style="color:#FFD700;">the 20-minute rule</a>, and the letting-go technique itself is in <a href="/blog/how-to-let-go-of-negative-thoughts" style="color:#FFD700;">how I let go of negative thoughts and feelings every day</a>.</p>
+
+<h2 id="bedtime-guilt">What to Do With the Bedtime Guilt</h2>
+
+<p>The kids are asleep. The house is quiet. And you replay the shouting.</p>
+
+<p>I know that feeling. Here is what I think about it now.</p>
+
+<p>Guilt is a feeling too. It can go on the pile like any other. If you lie there beating yourself up, you go into tomorrow carrying more, not less. That makes the next snap more likely, not less.</p>
+
+<p>So treat it the same way. Catch it. Find where it sits. Let it run out. Then ask what is true. "I shouted today. I did not want to." That is the fact. "I am a terrible parent" is the story on top.</p>
+
+<p>The last step of the method is back yourself, don't beat yourself. Hold yourself to what you said you would do, out of respect rather than force.</p>
+
+<p>That means you do not make a giant promise at bedtime. You keep the small one. Your twenty minutes tomorrow. If you miss a day, you carry on the next day. You do not start again from nothing, and you do not decide the miss proves something about you.</p>
+
+<p>You are enough as you are. Even on the days you shout. Especially on those days, because those are the days you need to hear it.</p>
+
+<p>Where I am now, I feel much happier and calmer. I am present with the kids. I often feel joy at the small things. Those are my results, not a promise about yours. But I do not think the calm was something I had to go and find. It was underneath the pile all along.</p>
+
+<h2 id="more-support">When You Need More Than This</h2>
+
+<p>What I share is what has helped me. It is not medical help, and I cannot diagnose anything.</p>
+
+<p>If the anger feels out of proportion, or it comes with feeling low most days, not sleeping even when you can, or feeling you cannot cope, please speak to your GP. If you have a baby or a young child, your health visitor is there for you too, and a midwife can help in the early weeks.</p>
+
+<p>Postnatal depression, anxiety and rage are common, in mums and in dads. They are not a character flaw, and they are treatable. Get that support first, and do this alongside it, never instead of it.</p>
+
+<p>If you are struggling to cope right now, call NHS 111. If you feel unsafe, or you are worried you might hurt someone, or you just need to talk, Samaritans are there day and night on 116 123.</p>
+
+<p>And if you have a worry about your child's behaviour or development, your GP, health visitor or school is the right place to start. I only write about the parent's side.</p>
+
+<p>If you would rather not join anything and just want to ask me something, you can <a href="/contact" style="color:#FFD700;">send me a message</a>. I reply myself.</p>
+
+<h2 id="faq-yelling">Common Questions About Yelling at Your Kids</h2>
+
+<div style="margin:8px 0 0;">
+
+  <div style="border-bottom:1px solid rgba(255,255,255,0.08);padding:22px 0;">
+    <p style="font-family:'Montserrat',sans-serif;font-size:1rem;font-weight:800;color:#fff;margin:0 0 10px;line-height:1.4;">Is it normal to yell at your kids?</p>
+    <p style="color:rgba(255,255,255,0.65);line-height:1.85;margin:0;">A lot of parents do it, and a lot of them hate it. I snapped at my wife and took it out on the kids during the years when ours were small. I do not think it makes you a bad parent. I think it usually means the pile of unreleased feelings is big and your capacity is small. If it feels constant or frightening, speak to your GP or health visitor as well.</p>
+  </div>
+
+  <div style="border-bottom:1px solid rgba(255,255,255,0.08);padding:22px 0;">
+    <p style="font-family:'Montserrat',sans-serif;font-size:1rem;font-weight:800;color:#fff;margin:0 0 10px;line-height:1.4;">Why do I yell over such small things?</p>
+    <p style="color:rgba(255,255,255,0.65);line-height:1.85;margin:0;">My honest read is that you are not yelling about the small thing. Feelings you never got the chance to let go of pile up through the day, and the small thing is just the last one on the pile. That is why being more patient rarely fixes it. Letting go of a bit of the pile every day does more.</p>
+  </div>
+
+  <div style="border-bottom:1px solid rgba(255,255,255,0.08);padding:22px 0;">
+    <p style="font-family:'Montserrat',sans-serif;font-size:1rem;font-weight:800;color:#fff;margin:0 0 10px;line-height:1.4;">I have tried counting to ten and it does not work. What else is there?</p>
+    <p style="color:rgba(255,255,255,0.65);line-height:1.85;margin:0;">Counting buys you a few seconds, but the feeling is still there at eleven. What helped me was catching the feeling earlier, letting it go where it sits in my body, then checking what actually happened before I spoke. Underneath that, twenty minutes a day of letting-go meditation kept the pile smaller, so there was less to catch.</p>
+  </div>
+
+  <div style="border-bottom:1px solid rgba(255,255,255,0.08);padding:22px 0;">
+    <p style="font-family:'Montserrat',sans-serif;font-size:1rem;font-weight:800;color:#fff;margin:0 0 10px;line-height:1.4;">My parents shouted at me. Am I just repeating that?</p>
+    <p style="color:rgba(255,255,255,0.65);line-height:1.85;margin:0;">I think people are shaped by how they were raised and by fears they never looked at. That explains a pattern. It does not mean you are stuck with it. You can let the old feeling go when it turns up, rather than fight it. If what you went through was harder than shouting, trained support can help, alongside this.</p>
+  </div>
+
+  <div style="border-bottom:1px solid rgba(255,255,255,0.08);padding:22px 0;">
+    <p style="font-family:'Montserrat',sans-serif;font-size:1rem;font-weight:800;color:#fff;margin:0 0 10px;line-height:1.4;">Could my anger be a sign of postnatal depression or rage?</p>
+    <p style="color:rgba(255,255,255,0.65);line-height:1.85;margin:0;">It can be, in mums and in dads, and I am not the person to tell you either way. Postnatal depression, anxiety and rage are common, they are not a character flaw, and they are treatable. Your GP, midwife or health visitor is the first call. Do this alongside that support, never instead of it.</p>
+  </div>
+
+  <div style="padding:22px 0 0;">
+    <p style="font-family:'Montserrat',sans-serif;font-size:1rem;font-weight:800;color:#fff;margin:0 0 10px;line-height:1.4;">How long does it take to stop yelling at your kids?</p>
+    <p style="color:rgba(255,255,255,0.65);line-height:1.85;margin:0;">I cannot promise you a timeline, and I would be wary of anyone who does. I still do not always catch it myself. What I can say is that catching it late still counts, and the daily twenty minutes is what makes catching it earlier possible. Small and every day beats a big promise at bedtime.</p>
+  </div>
+
+</div>
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Is it normal to yell at your kids?","acceptedAnswer":{"@type":"Answer","text":"A lot of parents do it, and a lot of them hate it. I snapped at my wife and took it out on the kids during the years when ours were small. I do not think it makes you a bad parent. I think it usually means the pile of unreleased feelings is big and your capacity is small. If it feels constant or frightening, speak to your GP or health visitor as well."}},
+{"@type":"Question","name":"Why do I yell over such small things?","acceptedAnswer":{"@type":"Answer","text":"My honest read is that you are not yelling about the small thing. Feelings you never got the chance to let go of pile up through the day, and the small thing is just the last one on the pile. That is why being more patient rarely fixes it. Letting go of a bit of the pile every day does more."}},
+{"@type":"Question","name":"I have tried counting to ten and it does not work. What else is there?","acceptedAnswer":{"@type":"Answer","text":"Counting buys you a few seconds, but the feeling is still there at eleven. What helped me was catching the feeling earlier, letting it go where it sits in my body, then checking what actually happened before I spoke. Underneath that, twenty minutes a day of letting-go meditation kept the pile smaller, so there was less to catch."}},
+{"@type":"Question","name":"My parents shouted at me. Am I just repeating that?","acceptedAnswer":{"@type":"Answer","text":"I think people are shaped by how they were raised and by fears they never looked at. That explains a pattern. It does not mean you are stuck with it. You can let the old feeling go when it turns up, rather than fight it. If what you went through was harder than shouting, trained support can help, alongside this."}},
+{"@type":"Question","name":"Could my anger be a sign of postnatal depression or rage?","acceptedAnswer":{"@type":"Answer","text":"It can be, in mums and in dads, and I am not the person to tell you either way. Postnatal depression, anxiety and rage are common, they are not a character flaw, and they are treatable. Your GP, midwife or health visitor is the first call. Do this alongside that support, never instead of it."}},
+{"@type":"Question","name":"How long does it take to stop yelling at your kids?","acceptedAnswer":{"@type":"Answer","text":"I cannot promise you a timeline, and I would be wary of anyone who does. I still do not always catch it myself. What I can say is that catching it late still counts, and the daily twenty minutes is what makes catching it earlier possible. Small and every day beats a big promise at bedtime."}}
+]}
+</script>
+
+<p>If you want somewhere to start, the free Skool group is full of parents doing the same twenty minutes a day, and nobody there is keeping score.</p>
+
+<div style="background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.08);border-radius:14px;padding:24px 28px;margin:40px 0 0;">
+  <p style="font-family:'Montserrat',sans-serif;font-size:0.88rem;font-weight:800;color:#fff;margin:0 0 6px;">Written by Harry</p>
+  <p style="font-size:0.82rem;color:rgba(255,255,255,0.45);margin:0;line-height:1.7;">Just sharing what has helped me on my own journey. For more free guides on confidence, self-belief and letting go, <a href="/blog">visit the blog</a>. To read the full story, see the <a href="/about">about page</a>.</p>
+</div>
+`,
+  },
 ]
