@@ -1,5 +1,10 @@
 # Content Plan
 
+
+> **Paused since 16 December 2026** (Harry: "i dont need that second run only the one"). The
+> Friday weekly task is switched off, so nothing in this file is published until it is turned back
+> on. Only the parent run (`CONTENT-PLAN-PARENTS.md`) publishes now.
+
 The publishing queue for the weekly blog run. Every Friday the run publishes **two new posts**
 from the new-post queue and **refreshes two existing posts** from the refresh queue.
 
