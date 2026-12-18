@@ -13145,4 +13145,222 @@ export const manualPosts: ManualPost[] = [
 </div>
 `,
   },
+  {
+    slug: 'mum-guilt',
+    title: 'Mum Guilt: How to Stop Feeling Guilty About Everything',
+    description: 'Mum guilt feels like a verdict on what kind of parent you are. Why I think it is a feeling, not the truth, and how to let it go instead of carrying it around.',
+    category: 'Parenting',
+    publishedAt: '2026-12-18',
+    readingTime: 13,
+    image: '/blog/mum-guilt.jpg',
+    html: `
+<p>Mum guilt does not need a big reason. It will take any reason it can get.</p>
+
+<p>The shop bought birthday cake. The tablet on for twenty minutes so you could answer an email. Forgetting it was non-uniform day. Feeling relief, not sadness, when you dropped them at nursery.</p>
+
+<p>Each one comes with the same quiet voice. A good mum would not have done that.</p>
+
+<p>If that voice is with you most days, I want to offer you a different way to see it. Not a trick to drown it out. A way to see what it actually is.</p>
+
+<div style="background:rgba(255,215,0,0.06);border:1px solid rgba(255,215,0,0.22);border-radius:14px;padding:24px 28px;margin:32px 0;">
+  <p style="font-family:'Montserrat',sans-serif;font-size:0.68rem;font-weight:800;letter-spacing:0.14em;text-transform:uppercase;color:#FFD700;margin:0 0 14px;">TL;DR</p>
+  <p style="margin:0;color:rgba(255,255,255,0.82);line-height:1.85;">I think mum guilt is a feeling that has been mistaken for a verdict. Something small happens, and your head adds a big story on top about what kind of mum you are. You end up reacting to the story, not the event. Pushing the guilt down, arguing with it or covering it with positive thoughts does not clear it. What helps me is to catch the feeling, let it sit in my body until it runs out, then ask what actually happened. If there is something to put right, do it after, from a calmer place. Underneath most mum guilt is the old idea that you are not good enough, and I do not think that is true. Dads get it too. If guilt comes with feeling low or worthless most days, please speak to your GP or health visitor, alongside this.</p>
+</div>
+
+<div style="background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.1);border-radius:14px;padding:24px 28px;margin:32px 0;">
+  <p style="font-family:'Montserrat',sans-serif;font-size:0.68rem;font-weight:800;letter-spacing:0.14em;text-transform:uppercase;color:rgba(255,255,255,0.4);margin:0 0 14px;">In this article</p>
+  <ol style="margin:0 0 0 20px;padding:0;color:rgba(255,255,255,0.65);line-height:1.85;">
+    <li style="margin-bottom:8px;"><a href="#feeling-not-verdict">A feeling, not a verdict</a></li>
+    <li style="margin-bottom:8px;"><a href="#what-happened">What happened, and the story on top</a></li>
+    <li style="margin-bottom:8px;"><a href="#why-it-sticks">Why guilt sticks around</a></li>
+    <li style="margin-bottom:8px;"><a href="#letting-it-go">How I let a guilty feeling go</a></li>
+    <li style="margin-bottom:8px;"><a href="#reframing-too-early">Why positive thinking too early does not work</a></li>
+    <li style="margin-bottom:8px;"><a href="#when-guilt-points">When the guilt is pointing at something</a></li>
+    <li style="margin-bottom:8px;"><a href="#not-good-enough">The bigger story underneath</a></li>
+    <li style="margin-bottom:8px;"><a href="#more-support">When guilt needs more than this</a></li>
+    <li style="margin-bottom:0;"><a href="#faq-mum-guilt">Common questions about mum guilt</a></li>
+  </ol>
+</div>
+
+<h2 id="feeling-not-verdict">A Feeling, Not a Verdict</h2>
+
+<p>Here is the first thing I would want you to know. Guilt is a feeling. It is not a judge.</p>
+
+<p>That sounds obvious. But mum guilt rarely feels like a feeling. It feels like the truth. Like evidence. Like a report card on your parenting that someone else has filled in.</p>
+
+<p>I think your negative thoughts and feelings are not you. They arrive, often to keep you safe, and they pass if you let them. They are not a verdict on who you are.</p>
+
+<p>That is true of guilt as much as anything. It turns up. It feels strong. It is still just a feeling.</p>
+
+<p>And it is not only mums who carry it. Dads get it too, even if it is talked about less. I snapped at my wife and took it out on the kids during my stuck years, so I know guilt is not only a mum thing. I would not call my experience the same as mum guilt, because a lot of mums carry a heavier and more constant load. But the shape is familiar.</p>
+
+<p><strong>Try this:</strong> next time the guilt turns up, say to yourself, there is guilt here. Not I am guilty. Just there is guilt here. Notice how different that feels.</p>
+
+<h2 id="what-happened">What Happened, and the Story on Top</h2>
+
+<p>There is an idea I lean on a lot. I call it essence and appearance.</p>
+
+<p>Essence is what actually happened. Appearance is the story your head adds on top.</p>
+
+<p>Take non-uniform day. Essence: you forgot. Your child went in school uniform. That is it. That is the whole event.</p>
+
+<p>Appearance: everyone noticed. My child was embarrassed. The other mums would never forget. I cannot keep track of anything. I am failing at this.</p>
+
+<p>Look at how much bigger the second part is. And look at what most of the guilt is attached to. Not the event. The story.</p>
+
+<p>I think most suffering is a reaction to the story treated as if it were the event. With mum guilt, the story is nearly always the same one wearing different clothes. I am not a good enough mum.</p>
+
+<p><strong>Try this:</strong> pick one thing you felt guilty about this week. Write two lines. What actually happened, in plain words. Then what you added on top. Do not try to fix either line yet. Just see the gap between them.</p>
+
+<h2 id="why-it-sticks">Why Guilt Sticks Around</h2>
+
+<p>If guilt is just a feeling, why does it hang around for days?</p>
+
+<p>Here is my honest read. When a hard feeling turns up, I think there are only four things you can do with it. Push it down. Vent it. Escape it. Or let it go.</p>
+
+<p>Most of us do the first three with guilt.</p>
+
+<p><strong>We push it down.</strong> We tell ourselves to stop being silly and get on with it. The feeling does not leave. It just goes quiet for a while.</p>
+
+<p><strong>We vent it.</strong> Often at ourselves. Going over it again and again. Telling a friend, then telling another one. It feels like dealing with it. But the guilt is just as strong at the end.</p>
+
+<p><strong>We escape it.</strong> Busy ourselves, scroll, stay up late. It buys a break. It does not clear anything.</p>
+
+<p>Only the fourth one actually removes the feeling. And it is the one almost nobody teaches.</p>
+
+<p>Meanwhile, every guilty feeling you do not let go of stacks on the last one. Over weeks and months the pile gets heavy. That is when tiny things start to set it off, because the pile is already right at the top.</p>
+
+<div style="background:linear-gradient(135deg,rgba(0,43,69,0.9),rgba(0,85,133,0.5));border:1.5px solid rgba(255,215,0,0.22);border-radius:16px;padding:28px 32px;margin:40px 0;text-align:center;">
+  <p style="font-family:'Montserrat',sans-serif;font-size:1.05rem;font-weight:900;color:#fff;margin:0 0 10px;letter-spacing:-0.02em;">Want more of this kind of thing?</p>
+  <p style="font-size:0.875rem;color:rgba(255,255,255,0.6);margin:0 0 20px;line-height:1.75;">Start The Catalyst Method 30 Day Challenge in my free Skool group, with other mums and dads doing it too. In the challenge chat you share what you did and noticed, never proof. Missed a few days? Post anyway. Twenty minutes a day. No sales pitch, ever.</p>
+  <a href="https://www.skool.com/the-catalyst-method-6847/about" target="_blank" rel="noopener noreferrer" style="display:inline-flex;align-items:center;gap:8px;background:#FFD700;color:#002B45;border-radius:9px;padding:13px 26px;font-size:0.875rem;font-weight:800;font-family:'Montserrat',sans-serif;text-decoration:none;border-bottom:none;box-shadow:0 4px 20px rgba(255,215,0,0.32);">Start Your Free 30 Day Challenge</a>
+</div>
+
+<h2 id="letting-it-go">How I Let a Guilty Feeling Go</h2>
+
+<p>This is what I do. Three steps, in this order. It takes about a minute, and you can do it while doing something else.</p>
+
+<p><strong>1. Catch it.</strong> Notice the guilt before the story gets going. It often shows up as a sinking in the stomach, a heaviness in the chest, or a heat in the face. Name it. Guilt. One word is enough.</p>
+
+<p><strong>2. Let it go.</strong> Find where it sits in your body, and stay with it until it runs out. Do not argue with it. Do not tell yourself you should not feel it. Do not push it down. Just let it be there.</p>
+
+<p>I think the energy behind any feeling is limited. If you stop fighting it, it burns out. Sometimes in seconds. Sometimes it takes a while, or comes back in waves. That is fine. Each time, the same thing. Let it sit until it fades.</p>
+
+<p><strong>3. Ask what is true.</strong> Once the feeling has eased, look at the two lines again. What actually happened? What did I add? Can you say the plain facts out loud with the story taken off? I forgot non-uniform day. That is all.</p>
+
+<p>The full technique is in <a href="/blog/how-to-let-go-of-negative-thoughts" style="color:#FFD700;">how I let go of negative thoughts and feelings every day</a>.</p>
+
+<p>I will be honest. This did not feel natural to me at first. It took weeks of practice before it started to feel normal, and I still do not always manage it. Some days the story wins before I notice. That is part of it.</p>
+
+<h2 id="reframing-too-early">Why Positive Thinking Too Early Does Not Work</h2>
+
+<p>A lot of advice on mum guilt tells you to reframe it. Swap the guilty thought for a kinder one. Make a list of everything you do well. Tell yourself you are a great mum.</p>
+
+<p>I understand why. And a kinder, truer thought does help. But I think the order matters.</p>
+
+<p>If you try to put a positive thought on top of a feeling you have not let go of, you are hiding it under a nicer sentence. The guilt is still there underneath. It just has a nice sentence on top. To me that is suppression wearing a nicer outfit.</p>
+
+<p>There is also a problem with telling yourself you are a great mum when part of you does not believe it. It becomes an argument in your own head. And the guilty side usually wins that argument.</p>
+
+<p>So let the feeling go first. Then ask what is true. Then, if you want, put a true thought into the space that opens up. Not a big claim. Something you actually believe, like I did my best with what I had today.</p>
+
+<h2 id="when-guilt-points">When the Guilt Is Pointing at Something</h2>
+
+<p>Not all guilt is just noise. Sometimes it is pointing at something you genuinely want to do differently.</p>
+
+<p>Maybe you snapped and want to say sorry. Maybe something keeps happening that you want to change.</p>
+
+<p>That is fine. But I would still do it in the same order. Let the feeling go first. Then check what is true. Then act.</p>
+
+<p>If you act while the guilt is still burning, the action tends to come out wrong. An apology becomes a plea for forgiveness. A change becomes a huge promise you cannot keep. When the promise cracks, you add more guilt to the pile.</p>
+
+<p>Act from a calmer place, and the action is usually smaller and cleaner. One honest sentence. One small change you can actually keep.</p>
+
+<p>And if the guilt is about taking time for yourself, I do not think that guilt is pointing at anything you need to fix. I wrote about why in <a href="/blog/why-you-feel-guilty-resting" style="color:#FFD700;">why you feel guilty resting</a>.</p>
+
+<h2 id="not-good-enough">The Bigger Story Underneath</h2>
+
+<p>If you follow most mum guilt down far enough, you hit the same floor. I am not good enough.</p>
+
+<p>I do not think that is true. I think feeling not good enough is a false reality. It is a leftover way of seeing yourself, built from old fears and other people's expectations. It is not evidence about who you are.</p>
+
+<p>You are enough as you are. Right now, not once you have got everything right. That is the single most important thing I believe, and it applies to you on the days you forgot non-uniform day too.</p>
+
+<p>I go into this properly in <a href="/blog/why-not-good-enough-is-a-false-reality" style="color:#FFD700;">why not good enough is a false reality</a>.</p>
+
+<p>The daily part that helped me most with this was twenty minutes of letting-go meditation. I sit with my back straight, hands face up, eyes closed, and count each breath up to ten. When I lose count, I smile and go back to one. When a feeling turns up, I let it sit. Over time, that kept the pile smaller, so less of it was there to fire up over small things.</p>
+
+<p>One honest note on meditation. Sitting still can bring up feelings you have been too busy to feel. If you get panic that will not settle, feel detached from yourself, or cannot sleep or function, stop and get support. For anything milder, go shorter and gentler.</p>
+
+<p>The bar is twenty minutes every day. On a genuinely hard day, five minutes rather than nothing, then back to twenty. And if you miss a day, you carry on the next one. You do not start again, and the miss is not another thing to feel guilty about.</p>
+
+<p>If the guilt is part of a wider feeling that you have lost track of yourself since having kids, <a href="/blog/lost-myself-after-having-kids" style="color:#FFD700;">I lost myself after having kids</a> might help too. And my own story is in <a href="/blog/overwhelmed-as-a-parent" style="color:#FFD700;">overwhelmed as a parent</a>.</p>
+
+<h2 id="more-support">When Guilt Needs More Than This</h2>
+
+<p>What I share is what has helped me. It is not medical help, and I cannot tell you what is going on for you.</p>
+
+<p>Constant guilt can sometimes be part of postnatal depression or anxiety, in mums and in dads. If the guilt is there most of the day, comes with feeling low or worthless, stops you sleeping or enjoying anything, or makes you feel your family would be better off without you, please speak to your GP, midwife or health visitor. It is common, it is not a character flaw, and it is treatable. Get that support first, and use this alongside it, never instead of it.</p>
+
+<p>If you are struggling to cope right now, call NHS 111. If you feel unsafe, Samaritans are there day and night on 116 123.</p>
+
+<p>If you have a worry about your child, your GP, health visitor or school is the place to start. I only write about the parent's side.</p>
+
+<p>And if you would rather not join anything and just want to ask me something, you can <a href="/contact" style="color:#FFD700;">send me a message</a>. I reply myself.</p>
+
+<h2 id="faq-mum-guilt">Common Questions About Mum Guilt</h2>
+
+<div style="margin:8px 0 0;">
+
+  <div style="border-bottom:1px solid rgba(255,255,255,0.08);padding:22px 0;">
+    <p style="font-family:'Montserrat',sans-serif;font-size:1rem;font-weight:800;color:#fff;margin:0 0 10px;line-height:1.4;">What is mum guilt?</p>
+    <p style="color:rgba(255,255,255,0.65);line-height:1.85;margin:0;">It is the name a lot of mums give to the near constant feeling that they are getting something wrong. Working too much, not working, screen time, shop bought food, wanting a break. It is not a medical term. I think of it as a feeling that has been mistaken for a verdict on what kind of parent you are.</p>
+  </div>
+
+  <div style="border-bottom:1px solid rgba(255,255,255,0.08);padding:22px 0;">
+    <p style="font-family:'Montserrat',sans-serif;font-size:1rem;font-weight:800;color:#fff;margin:0 0 10px;line-height:1.4;">Why does mum guilt show up over such tiny things?</p>
+    <p style="color:rgba(255,255,255,0.65);line-height:1.85;margin:0;">My honest read is that the tiny thing is not really what the guilt is about. It is about the story underneath, usually some version of I am not a good enough mum. That story is always running in the background, so almost anything can set it off. The small event just gives it somewhere to land.</p>
+  </div>
+
+  <div style="border-bottom:1px solid rgba(255,255,255,0.08);padding:22px 0;">
+    <p style="font-family:'Montserrat',sans-serif;font-size:1rem;font-weight:800;color:#fff;margin:0 0 10px;line-height:1.4;">Is any mum guilt useful?</p>
+    <p style="color:rgba(255,255,255,0.65);line-height:1.85;margin:0;">Sometimes guilt points at something real you want to put right. If so, let the feeling go first, then do the thing, calmly, from a clear head. But most mum guilt is not like that. It is about things that were fine, or not in your control, or just part of being a person. That kind has nothing to teach you.</p>
+  </div>
+
+  <div style="border-bottom:1px solid rgba(255,255,255,0.08);padding:22px 0;">
+    <p style="font-family:'Montserrat',sans-serif;font-size:1rem;font-weight:800;color:#fff;margin:0 0 10px;line-height:1.4;">Should I just think positive thoughts when the guilt kicks in?</p>
+    <p style="color:rgba(255,255,255,0.65);line-height:1.85;margin:0;">I do not think that works on its own. If you try to cover a guilty feeling with a nicer thought before you have let it go, you are only hiding it. It stays underneath and comes back. Let the feeling run out first. Then ask what actually happened. A true thought fits much better into the space that opens up.</p>
+  </div>
+
+  <div style="border-bottom:1px solid rgba(255,255,255,0.08);padding:22px 0;">
+    <p style="font-family:'Montserrat',sans-serif;font-size:1rem;font-weight:800;color:#fff;margin:0 0 10px;line-height:1.4;">How do I stop feeling guilty for taking time for myself?</p>
+    <p style="color:rgba(255,255,255,0.65);line-height:1.85;margin:0;">Notice the guilt when it turns up, let it sit until it fades, and then take the time anyway. In my experience, twenty minutes a day that is yours is what lets you show up for your kids as yourself. The guilt may still visit for a while. You do not have to obey it.</p>
+  </div>
+
+  <div style="padding:22px 0 0;">
+    <p style="font-family:'Montserrat',sans-serif;font-size:1rem;font-weight:800;color:#fff;margin:0 0 10px;line-height:1.4;">When is mum guilt a sign I need more support?</p>
+    <p style="color:rgba(255,255,255,0.65);line-height:1.85;margin:0;">If it is there most of the day, if it comes with feeling low or worthless, if you cannot sleep or enjoy anything, or if you feel your family would be better off without you, please speak to your GP, midwife or health visitor. If you feel unsafe, call Samaritans on 116 123. You deserve proper support, alongside this.</p>
+  </div>
+
+</div>
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"What is mum guilt?","acceptedAnswer":{"@type":"Answer","text":"It is the name a lot of mums give to the near constant feeling that they are getting something wrong. Working too much, not working, screen time, shop bought food, wanting a break. It is not a medical term. I think of it as a feeling that has been mistaken for a verdict on what kind of parent you are."}},
+{"@type":"Question","name":"Why does mum guilt show up over such tiny things?","acceptedAnswer":{"@type":"Answer","text":"My honest read is that the tiny thing is not really what the guilt is about. It is about the story underneath, usually some version of I am not a good enough mum. That story is always running in the background, so almost anything can set it off. The small event just gives it somewhere to land."}},
+{"@type":"Question","name":"Is any mum guilt useful?","acceptedAnswer":{"@type":"Answer","text":"Sometimes guilt points at something real you want to put right. If so, let the feeling go first, then do the thing, calmly, from a clear head. But most mum guilt is not like that. It is about things that were fine, or not in your control, or just part of being a person. That kind has nothing to teach you."}},
+{"@type":"Question","name":"Should I just think positive thoughts when the guilt kicks in?","acceptedAnswer":{"@type":"Answer","text":"I do not think that works on its own. If you try to cover a guilty feeling with a nicer thought before you have let it go, you are only hiding it. It stays underneath and comes back. Let the feeling run out first. Then ask what actually happened. A true thought fits much better into the space that opens up."}},
+{"@type":"Question","name":"How do I stop feeling guilty for taking time for myself?","acceptedAnswer":{"@type":"Answer","text":"Notice the guilt when it turns up, let it sit until it fades, and then take the time anyway. In my experience, twenty minutes a day that is yours is what lets you show up for your kids as yourself. The guilt may still visit for a while. You do not have to obey it."}},
+{"@type":"Question","name":"When is mum guilt a sign I need more support?","acceptedAnswer":{"@type":"Answer","text":"If it is there most of the day, if it comes with feeling low or worthless, if you cannot sleep or enjoy anything, or if you feel your family would be better off without you, please speak to your GP, midwife or health visitor. If you feel unsafe, call Samaritans on 116 123. You deserve proper support, alongside this."}}
+]}
+</script>
+
+<p>If you want somewhere to start, the free Skool group is a place to share what you did and noticed, not prove anything. And if you missed some days, you post anyway.</p>
+
+<div style="background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.08);border-radius:14px;padding:24px 28px;margin:40px 0 0;">
+  <p style="font-family:'Montserrat',sans-serif;font-size:0.88rem;font-weight:800;color:#fff;margin:0 0 6px;">Written by Harry</p>
+  <p style="font-size:0.82rem;color:rgba(255,255,255,0.45);margin:0;line-height:1.7;">Just sharing what has helped me on my own journey. For more free guides on confidence, self-belief and letting go, <a href="/blog">visit the blog</a>. To read the full story, see the <a href="/about">about page</a>.</p>
+</div>
+`,
+  },
 ]
