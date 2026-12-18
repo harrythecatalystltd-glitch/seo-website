@@ -12722,4 +12722,226 @@ export const manualPosts: ManualPost[] = [
 </div>
 `,
   },
+  {
+    slug: 'christmas-stress-as-a-parent',
+    title: 'Stressed at Christmas With Kids? Let the Perfect Day Go',
+    description: 'Stressed at Christmas with kids? Why I think chasing the perfect day is what wears parents out, and how to put in the work, let go of the result and enjoy it.',
+    category: 'Parenting',
+    publishedAt: '2026-12-18',
+    readingTime: 13,
+    image: '/blog/christmas-stress-as-a-parent.jpg',
+    html: `
+<p>It is a week before Christmas. The list in your head is longer than the one on the fridge.</p>
+
+<p>Presents still to wrap. Food to order. The nativity costume. Who is going where on which day. And underneath all of it, a picture. The Christmas you are trying to give your kids. The one where everyone is happy, nothing goes wrong and you somehow enjoy it too.</p>
+
+<p>If you are stressed at Christmas with kids, I do not think it is because you are bad at Christmas. I think it might be the picture.</p>
+
+<div style="background:rgba(255,215,0,0.06);border:1px solid rgba(255,215,0,0.22);border-radius:14px;padding:24px 28px;margin:32px 0;">
+  <p style="font-family:'Montserrat',sans-serif;font-size:0.68rem;font-weight:800;letter-spacing:0.14em;text-transform:uppercase;color:#FFD700;margin:0 0 14px;">TL;DR</p>
+  <p style="margin:0;color:rgba(255,255,255,0.82);line-height:1.85;">A lot of Christmas stress for parents comes from gripping a picture of the perfect day, and most of that picture is out of your control. What helps me is a simple belief I call THE WORK: put in the work, then let go of the result. Do the parts that are truly yours, kindly and well, and let the day turn out however it turns out. I also believe life is about experiences, not things, and some of the best ones cost nothing. When the day starts to go wrong, catch the feeling, let it run out, then check what actually happened. Keep your own twenty minutes going through the holidays. And if Christmas is hard for deeper reasons, you do not have to get through it alone.</p>
+</div>
+
+<div style="background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.1);border-radius:14px;padding:24px 28px;margin:32px 0;">
+  <p style="font-family:'Montserrat',sans-serif;font-size:0.68rem;font-weight:800;letter-spacing:0.14em;text-transform:uppercase;color:rgba(255,255,255,0.4);margin:0 0 14px;">In this article</p>
+  <ol style="margin:0 0 0 20px;padding:0;color:rgba(255,255,255,0.65);line-height:1.85;">
+    <li style="margin-bottom:8px;"><a href="#picture-in-your-head">The Christmas in your head</a></li>
+    <li style="margin-bottom:8px;"><a href="#gripping-the-day">Why gripping the perfect day wears you out</a></li>
+    <li style="margin-bottom:8px;"><a href="#work-and-result">Put in the work, let go of the result</a></li>
+    <li style="margin-bottom:8px;"><a href="#experiences">Experiences, not things</a></li>
+    <li style="margin-bottom:8px;"><a href="#everyone-else">The Christmas everyone else seems to be having</a></li>
+    <li style="margin-bottom:8px;"><a href="#on-the-day">When it starts to go wrong on the day</a></li>
+    <li style="margin-bottom:8px;"><a href="#your-twenty">Keep your twenty minutes through the holidays</a></li>
+    <li style="margin-bottom:8px;"><a href="#harder-christmas">If Christmas is hard for other reasons</a></li>
+    <li style="margin-bottom:0;"><a href="#faq-christmas-stress">Common questions about Christmas stress as a parent</a></li>
+  </ol>
+</div>
+
+<h2 id="picture-in-your-head">The Christmas in Your Head</h2>
+
+<p>A lot of parents carry a picture of what Christmas should look like.</p>
+
+<p>Some of it comes from our own childhood. The Christmas we had, or the one we wished we had. Some of it comes from films, adverts and other people's photos. Some of it is just love. We want our kids to feel the magic.</p>
+
+<p>There is nothing wrong with wanting that. The problem starts when the picture becomes a test you can pass or fail.</p>
+
+<p>Because the picture includes things you cannot control. Whether the kids are tired. Whether a present lands. Whether a relative is in a good mood. Whether the turkey is ready on time. Whether you feel happy at the exact moment you are meant to.</p>
+
+<p>When the day is a test, every small thing that goes off plan feels like a mark against you. And with young kids, a lot goes off plan.</p>
+
+<p><strong>Try this:</strong> take two minutes and write down the picture. What does the perfect Christmas Day look like in your head? Then circle the parts that are fully in your control. It is usually a lot fewer than you think.</p>
+
+<h2 id="gripping-the-day">Why Gripping the Perfect Day Wears You Out</h2>
+
+<p>Here is what I think is going on.</p>
+
+<p>The work of Christmas is tiring. That part is real. Extra shopping, extra cooking, extra everything, often on top of a normal working week.</p>
+
+<p>But I do not think the work is what makes it stressful. I think it is the gripping.</p>
+
+<p>When you desperately want a result, you are using force. You push yourself and everyone around you towards a picture. And force runs out. It runs out on the third late night of wrapping, or when the kids are wild on Christmas Eve, or when someone says the wrong thing at dinner.</p>
+
+<p>When it runs out, it often comes out sideways. Snapping at your partner over the roast potatoes. Shouting at the kids for being excited, which is exactly what you wanted them to be. If that sounds familiar, I wrote about where that anger comes from in <a href="/blog/mum-rage" style="color:#FFD700;">mum rage</a>.</p>
+
+<p>There is also something sad about gripping. When you are busy making the day perfect, you are often not in it. You are running it. You are watching the clock, the oven and everyone's faces, checking whether it is working.</p>
+
+<p>The day happens around you, and you miss it.</p>
+
+<h2 id="work-and-result">Put In the Work, Let Go of the Result</h2>
+
+<p>There is a belief at the centre of how I try to live. I call it THE WORK. It has three parts, thoughts, lifestyle and meditation, but underneath all of it is one simple idea.</p>
+
+<p>Put in the work. Let go of the result. Take what comes.</p>
+
+<p>The two halves always go together. Letting go of the result without doing the work is just waiting, and Christmas will not wrap itself. But doing the work while gripping the result is force, and force runs out.</p>
+
+<p>So for Christmas, it looks like this.</p>
+
+<p><strong>Do your part.</strong> Buy the presents you can afford. Cook what you are cooking. Make the plans that need making. Do it kindly and well, with good intentions.</p>
+
+<p><strong>Then let go of how it turns out.</strong> Whether the kids love the present. Whether the dinner is perfect. Whether everyone gets on. Leave that part to God, the universe or the divine, whatever you call it, or just to the day itself.</p>
+
+<p>Letting go of the outcome is not giving up. You still care. You still try. You just stop holding on so tight to something you could never fully control. I wrote more about that difference in <a href="/blog/letting-go-is-not-giving-up" style="color:#FFD700;">letting go is not giving up</a>.</p>
+
+<p>I believe this, and I have felt how freeing it is. When I let go of the result, I am more relaxed, and I am in the moment instead of in my head. I will be honest though. I do not always manage it. Gripping is a habit, and habits come back.</p>
+
+<div style="background:linear-gradient(135deg,rgba(0,43,69,0.9),rgba(0,85,133,0.5));border:1.5px solid rgba(255,215,0,0.22);border-radius:16px;padding:28px 32px;margin:40px 0;text-align:center;">
+  <p style="font-family:'Montserrat',sans-serif;font-size:1.05rem;font-weight:900;color:#fff;margin:0 0 10px;letter-spacing:-0.02em;">Want more of this kind of thing?</p>
+  <p style="font-size:0.875rem;color:rgba(255,255,255,0.6);margin:0 0 20px;line-height:1.75;">Start The Catalyst Method 30 Day Challenge in my free Skool group, with other busy parents doing it too. Day 1 is setting a goal that is entirely in your control. Not a perfect Christmas. Something you can actually feel and keep. Twenty minutes a day. No sales pitch, ever.</p>
+  <a href="https://www.skool.com/the-catalyst-method-6847/about" target="_blank" rel="noopener noreferrer" style="display:inline-flex;align-items:center;gap:8px;background:#FFD700;color:#002B45;border-radius:9px;padding:13px 26px;font-size:0.875rem;font-weight:800;font-family:'Montserrat',sans-serif;text-decoration:none;border-bottom:none;box-shadow:0 4px 20px rgba(255,215,0,0.32);">Start Your Free 30 Day Challenge</a>
+</div>
+
+<h2 id="experiences">Experiences, Not Things</h2>
+
+<p>My two kids are my why. They are the reason I do everything.</p>
+
+<p>What I want to give them is the most experiences I possibly can. Travel, live music, films. And just as much, an afternoon at the local park with nothing planned and no phone in my hand.</p>
+
+<p>None of that has to be expensive. Half of it is the park.</p>
+
+<p>I believe life is about experiences, not things. That is not a rule against presents. It is a reminder of what I think lasts.</p>
+
+<p>At Christmas, it is easy to measure the day in things. How many presents. How big the dinner. How much the tree glows. Those things are fine. But I think they are the wrapping, not the gift.</p>
+
+<p>What if the measure was simpler? Were you there? Not running the day. Actually there.</p>
+
+<p><strong>Try this:</strong> plan one small thing over the holidays with nothing attached to it. A walk to the park. A film on the sofa. No photos needed, no phone in your hand. Let it be whatever it turns out to be.</p>
+
+<h2 id="everyone-else">The Christmas Everyone Else Seems to Be Having</h2>
+
+<p>December is the month of other people's perfect photos.</p>
+
+<p>The matching pyjamas. The beautiful table. The kids in a row, all smiling at once. It is very easy to scroll through those and feel that your Christmas is falling short.</p>
+
+<p>Here is something I come back to. What you see is someone's best second of the day, chosen and shared. You are comparing it with your whole messy, real day, including the bits nobody would ever post.</p>
+
+<p>That is not a fair fight. And I think comparison is really borrowed self-worth. You hand your sense of whether you are doing OK to people who do not know you, based on photos they chose.</p>
+
+<p>You are enough as you are. So is your Christmas, as it is.</p>
+
+<p>If you find yourself scrolling and feeling worse, that feeling is worth catching. I go into it properly in <a href="/blog/stop-comparing-yourself-on-social-media" style="color:#FFD700;">how to stop comparing yourself on social media</a>.</p>
+
+<h2 id="on-the-day">When It Starts to Go Wrong on the Day</h2>
+
+<p>Something will go off plan. That is not pessimism. That is Christmas with kids.</p>
+
+<p>The dinner runs late. Someone cries because the batteries are not in. A relative makes a comment. A child who was up at five is falling apart by two.</p>
+
+<p>When you feel it starting to rise, this is what I do. Three steps, in this order. About a minute.</p>
+
+<p><strong>Catch it.</strong> Notice the feeling before you start the story about it. Disappointment. Embarrassment. Frustration. Name it with one word.</p>
+
+<p><strong>Let it go.</strong> Find where it sits in your body. Chest, stomach, throat, jaw. Do not argue with it. Let it be there until it runs out. You can do this standing at the oven. Nobody needs to know.</p>
+
+<p><strong>Ask what is true.</strong> What actually happened? The dinner is forty minutes late. What did your head add? Christmas is ruined, I cannot do anything right. Say the plain fact to yourself. Dinner is late. People can have a snack.</p>
+
+<p>Then carry on. Not perfectly. Just from a calmer place.</p>
+
+<p>The order matters. If you try to tell yourself to cheer up while the disappointment is still tight in your chest, you are only covering it up. Let the feeling go first. Then check the story. Then act.</p>
+
+<h2 id="your-twenty">Keep Your Twenty Minutes Through the Holidays</h2>
+
+<p>The holidays are when routines fall apart. No school run, late nights, family staying, no normal days.</p>
+
+<p>That is often exactly when the stress piles up most. So it is worth protecting one small thing.</p>
+
+<p>For me, it is twenty minutes of meditation focused on letting go, and I add yoga and reading. I usually get up at 6 or 6:30 for it. Not 5am. When the morning is gone, I do the meditation before bed instead. Walking and reading are things I do every day.</p>
+
+<p>Yours can be anything that grows you and means something to you. A walk with no phone. A book. Moving your body.</p>
+
+<p>The bar is twenty minutes a day. On a genuinely chaotic day, Christmas Day itself maybe, do five minutes rather than nothing. Then go back to twenty when you can. It is like going to the gym. The value is in the routine, not in any one session.</p>
+
+<p>That twenty minutes is not selfish. I think it is the thing that lets you be present for the rest of the day. There is more on the idea in <a href="/blog/the-20-minute-rule-for-self-belief" style="color:#FFD700;">the 20-minute rule</a>.</p>
+
+<p>Where I am now, I often feel joy at the small things. That is mine, not a promise about yours. But I do not think the joy needed a perfect day. It needed me to be there for it.</p>
+
+<h2 id="harder-christmas">If Christmas Is Hard for Other Reasons</h2>
+
+<p>For some parents, the stress of Christmas is about much more than the perfect day.</p>
+
+<p>It might be money. It might be grief, and an empty chair. It might be a family that is not safe or kind to be around. It might be feeling alone, even in a full house.</p>
+
+<p>If that is you, please be gentle with yourself. A hard season is not a verdict on you or how you live.</p>
+
+<p>What I share is what has helped me, not professional help. If you are feeling low most days, or not coping, please speak to your GP. If you have a baby or young child, your health visitor is there too. Do this alongside that support, never instead of it.</p>
+
+<p>If you are struggling to cope, NHS 111 is there over the holidays. If you feel unsafe, or you just need someone to talk to, Samaritans answer on 116 123, day and night, every day of the year, Christmas Day included.</p>
+
+<p>If you would rather just send me a question, you can <a href="/contact" style="color:#FFD700;">get in touch here</a>. I reply myself. And if the stress has been building for a lot longer than December, <a href="/blog/overwhelmed-as-a-parent" style="color:#FFD700;">overwhelmed as a parent</a> is where I tell my own story.</p>
+
+<h2 id="faq-christmas-stress">Common Questions About Christmas Stress as a Parent</h2>
+
+<div style="margin:8px 0 0;">
+
+  <div style="border-bottom:1px solid rgba(255,255,255,0.08);padding:22px 0;">
+    <p style="font-family:'Montserrat',sans-serif;font-size:1rem;font-weight:800;color:#fff;margin:0 0 10px;line-height:1.4;">Why do I get so stressed at Christmas as a parent?</p>
+    <p style="color:rgba(255,255,255,0.65);line-height:1.85;margin:0;">My honest read is that you are carrying two loads at once. There is the real work, the shopping, the cooking, the wrapping, on top of a normal week. And there is the picture in your head of how the day should go. The work is tiring. Gripping the picture is what makes it stressful, because the picture is mostly out of your control.</p>
+  </div>
+
+  <div style="border-bottom:1px solid rgba(255,255,255,0.08);padding:22px 0;">
+    <p style="font-family:'Montserrat',sans-serif;font-size:1rem;font-weight:800;color:#fff;margin:0 0 10px;line-height:1.4;">How do I let go of wanting a perfect Christmas?</p>
+    <p style="color:rgba(255,255,255,0.65);line-height:1.85;margin:0;">Not by forcing yourself to stop caring. Notice the wanting when it shows up, often as a tight chest or a racing list in your head. Let that feeling sit until it runs out. Then pick the few things that are actually yours to do, do them well, and leave the rest of the day to unfold however it does.</p>
+  </div>
+
+  <div style="border-bottom:1px solid rgba(255,255,255,0.08);padding:22px 0;">
+    <p style="font-family:'Montserrat',sans-serif;font-size:1rem;font-weight:800;color:#fff;margin:0 0 10px;line-height:1.4;">Will my kids be upset if Christmas is not perfect?</p>
+    <p style="color:rgba(255,255,255,0.65);line-height:1.85;margin:0;">I cannot speak for your kids, and I am not an expert on children. What I believe for my own is that life is about experiences, not things, and that time together with nothing planned counts for a lot. If you are worried about how your child is coping with anything, your GP, health visitor or school can help.</p>
+  </div>
+
+  <div style="border-bottom:1px solid rgba(255,255,255,0.08);padding:22px 0;">
+    <p style="font-family:'Montserrat',sans-serif;font-size:1rem;font-weight:800;color:#fff;margin:0 0 10px;line-height:1.4;">Is it normal to feel low or teary over Christmas?</p>
+    <p style="color:rgba(255,255,255,0.65);line-height:1.85;margin:0;">A lot of parents feel it, and there is often a reason. Less sleep, more pressure, family you only see once a year, and memories of people who are not here. Feeling teary is often a feeling finally getting room to come out. If it is more than that, or you feel unsafe, Samaritans answer on 116 123 every day of the year, Christmas Day included.</p>
+  </div>
+
+  <div style="border-bottom:1px solid rgba(255,255,255,0.08);padding:22px 0;">
+    <p style="font-family:'Montserrat',sans-serif;font-size:1rem;font-weight:800;color:#fff;margin:0 0 10px;line-height:1.4;">What if my family expects a big Christmas and I cannot do it?</p>
+    <p style="color:rgba(255,255,255,0.65);line-height:1.85;margin:0;">You can only do your part. What other people expect is a want of theirs, and it is not yours to fix. Do what is honestly in your control, kindly and well, and let go of how it is received. Saying that out loud to yourself first, before you say anything to anyone else, makes it easier to hold.</p>
+  </div>
+
+  <div style="padding:22px 0 0;">
+    <p style="font-family:'Montserrat',sans-serif;font-size:1rem;font-weight:800;color:#fff;margin:0 0 10px;line-height:1.4;">How do I keep any time for myself over the holidays?</p>
+    <p style="color:rgba(255,255,255,0.65);line-height:1.85;margin:0;">Make it small and keep it daily. Twenty minutes of something that grows you, done before the house wakes up or after everyone is in bed. On a genuinely chaotic day, five minutes instead of nothing, then back to twenty. The routine matters more than any one session.</p>
+  </div>
+
+</div>
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Why do I get so stressed at Christmas as a parent?","acceptedAnswer":{"@type":"Answer","text":"My honest read is that you are carrying two loads at once. There is the real work, the shopping, the cooking, the wrapping, on top of a normal week. And there is the picture in your head of how the day should go. The work is tiring. Gripping the picture is what makes it stressful, because the picture is mostly out of your control."}},
+{"@type":"Question","name":"How do I let go of wanting a perfect Christmas?","acceptedAnswer":{"@type":"Answer","text":"Not by forcing yourself to stop caring. Notice the wanting when it shows up, often as a tight chest or a racing list in your head. Let that feeling sit until it runs out. Then pick the few things that are actually yours to do, do them well, and leave the rest of the day to unfold however it does."}},
+{"@type":"Question","name":"Will my kids be upset if Christmas is not perfect?","acceptedAnswer":{"@type":"Answer","text":"I cannot speak for your kids, and I am not an expert on children. What I believe for my own is that life is about experiences, not things, and that time together with nothing planned counts for a lot. If you are worried about how your child is coping with anything, your GP, health visitor or school can help."}},
+{"@type":"Question","name":"Is it normal to feel low or teary over Christmas?","acceptedAnswer":{"@type":"Answer","text":"A lot of parents feel it, and there is often a reason. Less sleep, more pressure, family you only see once a year, and memories of people who are not here. Feeling teary is often a feeling finally getting room to come out. If it is more than that, or you feel unsafe, Samaritans answer on 116 123 every day of the year, Christmas Day included."}},
+{"@type":"Question","name":"What if my family expects a big Christmas and I cannot do it?","acceptedAnswer":{"@type":"Answer","text":"You can only do your part. What other people expect is a want of theirs, and it is not yours to fix. Do what is honestly in your control, kindly and well, and let go of how it is received. Saying that out loud to yourself first, before you say anything to anyone else, makes it easier to hold."}},
+{"@type":"Question","name":"How do I keep any time for myself over the holidays?","acceptedAnswer":{"@type":"Answer","text":"Make it small and keep it daily. Twenty minutes of something that grows you, done before the house wakes up or after everyone is in bed. On a genuinely chaotic day, five minutes instead of nothing, then back to twenty. The routine matters more than any one session."}}
+]}
+</script>
+
+<p>If you want somewhere to start in the new year, or tomorrow, the free Skool group has mums and dads setting a goal that is fully in their control and doing twenty minutes a day towards it.</p>
+
+<div style="background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.08);border-radius:14px;padding:24px 28px;margin:40px 0 0;">
+  <p style="font-family:'Montserrat',sans-serif;font-size:0.88rem;font-weight:800;color:#fff;margin:0 0 6px;">Written by Harry</p>
+  <p style="font-size:0.82rem;color:rgba(255,255,255,0.45);margin:0;line-height:1.7;">Just sharing what has helped me on my own journey. For more free guides on confidence, self-belief and letting go, <a href="/blog">visit the blog</a>. To read the full story, see the <a href="/about">about page</a>.</p>
+</div>
+`,
+  },
 ]
