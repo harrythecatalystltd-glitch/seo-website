@@ -12944,4 +12944,205 @@ export const manualPosts: ManualPost[] = [
 </div>
 `,
   },
+  {
+    slug: 'lost-myself-after-having-kids',
+    title: 'I Lost Myself After Having Kids. How I Started Coming Back',
+    description: 'Feel like you lost yourself after having a baby? Why I do not think you need to find yourself again, and the small daily thing that helped me start coming back.',
+    category: 'Parenting',
+    publishedAt: '2026-12-18',
+    readingTime: 12,
+    image: '/blog/lost-myself-after-having-kids.jpg',
+    html: `
+<p>Somewhere in the first year, you notice it.</p>
+
+<p>You cannot remember the last thing you did just because you liked it. Your days are full, but none of it feels like yours. When someone asks what you are into these days, you have no answer.</p>
+
+<p>If you have typed something like lost myself after having kids into a search bar, I want to start with this. I do not think you are lost. I think you are buried. There is a difference, and it changes everything about what you do next.</p>
+
+<div style="background:rgba(255,215,0,0.06);border:1px solid rgba(255,215,0,0.22);border-radius:14px;padding:24px 28px;margin:32px 0;">
+  <p style="font-family:'Montserrat',sans-serif;font-size:0.68rem;font-weight:800;letter-spacing:0.14em;text-transform:uppercase;color:#FFD700;margin:0 0 14px;">TL;DR</p>
+  <p style="margin:0;color:rgba(255,255,255,0.82);line-height:1.85;">Losing yourself after having kids is common, for mums and dads, and it is not a failure. Most advice tells you to find yourself again, as if something is missing. I do not think anything is missing. I think who you are gets blocked, by stress you never get to let go of and by the practices that kept you steady being the first thing to go. So coming back is not a search. It is clearing the way. What helped me was meditation first, then a simple daily practice, twenty minutes a day of something that is yours. Coming back is not going back, and I cannot promise a timeline. If losing yourself comes with feeling low most days, please speak to your GP, midwife or health visitor, alongside this.</p>
+</div>
+
+<div style="background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.1);border-radius:14px;padding:24px 28px;margin:32px 0;">
+  <p style="font-family:'Montserrat',sans-serif;font-size:0.68rem;font-weight:800;letter-spacing:0.14em;text-transform:uppercase;color:rgba(255,255,255,0.4);margin:0 0 14px;">In this article</p>
+  <ol style="margin:0 0 0 20px;padding:0;color:rgba(255,255,255,0.65);line-height:1.85;">
+    <li style="margin-bottom:8px;"><a href="#what-it-feels-like">What losing yourself feels like</a></li>
+    <li style="margin-bottom:8px;"><a href="#my-version">I have lost myself twice</a></li>
+    <li style="margin-bottom:8px;"><a href="#nothing-missing">Why I do not think you need to find yourself</a></li>
+    <li style="margin-bottom:8px;"><a href="#what-blocks-you">What is actually in the way</a></li>
+    <li style="margin-bottom:8px;"><a href="#not-going-back">Coming back is not going back</a></li>
+    <li style="margin-bottom:8px;"><a href="#twenty-that-is-yours">Twenty minutes that are yours</a></li>
+    <li style="margin-bottom:8px;"><a href="#when-it-is-more">When it is more than identity</a></li>
+    <li style="margin-bottom:0;"><a href="#faq-lost-myself">Common questions about losing yourself after kids</a></li>
+  </ol>
+</div>
+
+<h2 id="what-it-feels-like">What Losing Yourself Feels Like</h2>
+
+<p>It rarely happens in one moment. It creeps in.</p>
+
+<p>First the hobbies go, because there is no time. Then the friends you only saw for fun. Then the quiet you used to think in. Then one day you realise you introduce yourself as someone's mum or dad, and you cannot think what else to add.</p>
+
+<p>A lot of parents say they miss their old life, and then feel awful for saying it. A lot say they love their kids completely and still do not recognise the person in the mirror. Some describe it as losing their personality. Others just say they feel a bit lost.</p>
+
+<p>I want to say clearly that none of that makes you a bad parent. I think it makes you a person whose whole world changed shape, very fast, without much room left over for them.</p>
+
+<p><strong>Try this:</strong> finish this sentence without thinking too hard. Before kids, I felt most like me when I was... Do not judge the answer. Just notice it.</p>
+
+<h2 id="my-version">I Have Lost Myself Twice</h2>
+
+<p>I have been here before, in two different ways.</p>
+
+<p>The first time was before kids. Nothing dramatic happened. I just woke up one day with no real sense of who I was or what I was for. I spent about a year with questions and no answer. I would check what everyone else wanted before I worked out what I wanted. Things I used to love felt flat. I was tired in a way sleep did not fix. I wrote about that year in <a href="/blog/losing-your-sense-of-self" style="color:#FFD700;">losing your sense of self</a>.</p>
+
+<p>That stretch is what pushed me to go. My wife and I got married, then we both quit our jobs and went travelling for six months. It was a big leap of faith, and we took it together. On that trip, meditation and looking inward changed how I saw everything. I came home wanting to experience life, not just live it.</p>
+
+<p>Then my first was born. I threw myself into being a parent, and the meditation, the yoga and the inner work all fell away.</p>
+
+<p>For the six years after that, I was stuck. Going through the motions. Stressed, low, doubting myself, snapping at my wife and taking it out on the kids. And much further from the person I had become while travelling than I realised.</p>
+
+<p>That second time, I did not even notice I had lost myself. I just thought this was what being a dad felt like.</p>
+
+<h2 id="nothing-missing">Why I Do Not Think You Need to Find Yourself</h2>
+
+<p>Most advice on this says you need to find yourself again. Rediscover who you are. Find your passion. Work out your purpose.</p>
+
+<p>I understand why. But I think it points you the wrong way.</p>
+
+<p>Find yourself suggests something is missing. That the real you is out there somewhere, and you have to go looking. When you are already exhausted, that sounds like one more job on the list.</p>
+
+<p>Here is what I actually believe. You do not need to find anything. You are already enough, right now, not once you have fixed something.</p>
+
+<p>Who you are has not gone anywhere. It has been blocked. Covered over by stress, worry, guilt and tiredness that never got the chance to clear. Belief in yourself is not something you collect. It is something that stops being blocked.</p>
+
+<p>That matters, because it changes the job. You are not searching for a lost person. You are clearing the way back to someone who is already here.</p>
+
+<p>When I went back to the work, I did not discover a new me. The version of me who had looked inward was happier and more himself, and he was still there. He was just underneath six years of stuff.</p>
+
+<div style="background:linear-gradient(135deg,rgba(0,43,69,0.9),rgba(0,85,133,0.5));border:1.5px solid rgba(255,215,0,0.22);border-radius:16px;padding:28px 32px;margin:40px 0;text-align:center;">
+  <p style="font-family:'Montserrat',sans-serif;font-size:1.05rem;font-weight:900;color:#fff;margin:0 0 10px;letter-spacing:-0.02em;">Want more of this kind of thing?</p>
+  <p style="font-size:0.875rem;color:rgba(255,255,255,0.6);margin:0 0 20px;line-height:1.75;">Start The Catalyst Method 30 Day Challenge in my free Skool group, with other mums and dads doing it too. On Day 2 you pick your twenty minutes, something that is yours, not the kids'. Then you do it daily. No sales pitch, ever.</p>
+  <a href="https://www.skool.com/the-catalyst-method-6847/about" target="_blank" rel="noopener noreferrer" style="display:inline-flex;align-items:center;gap:8px;background:#FFD700;color:#002B45;border-radius:9px;padding:13px 26px;font-size:0.875rem;font-weight:800;font-family:'Montserrat',sans-serif;text-decoration:none;border-bottom:none;box-shadow:0 4px 20px rgba(255,215,0,0.32);">Start Your Free 30 Day Challenge</a>
+</div>
+
+<h2 id="what-blocks-you">What Is Actually in the Way</h2>
+
+<p>If nothing is missing, what is in the way? From my own experience, two things.</p>
+
+<p><strong>The practice goes first.</strong> Whatever kept you steady before kids, a run, a class, reading, time on your own, is usually the first thing to go when life gets full. Not because you stopped caring. Because there was no space.</p>
+
+<p>For me, two kids under school age was a genuine limit on what I could hold. That was capacity, not failure. But once the practice stopped, nothing was clearing the stress anymore.</p>
+
+<p><strong>The stuck builds up.</strong> Every day you feel things you never get time to feel. Worry, frustration, guilt, loneliness. If you do not let them go, they do not leave. They pile up, quietly, until they are running the show.</p>
+
+<p>And when they run the show, it gets very hard to hear yourself. You are not choosing what you want. You are just reacting, getting through, managing.</p>
+
+<p>That is what stuck means to me. Stuck is not the same as lost. Lost means you do not know where you are. Stuck means you know, roughly, but you cannot move. And stuck can change.</p>
+
+<p>I tell the fuller version of those years in <a href="/blog/overwhelmed-as-a-parent" style="color:#FFD700;">overwhelmed as a parent</a>, and the quiet burnout side of it in <a href="/blog/parental-burnout" style="color:#FFD700;">parental burnout</a>.</p>
+
+<h2 id="not-going-back">Coming Back Is Not Going Back</h2>
+
+<p>There is one trap I want to name, because I think it keeps a lot of parents stuck.</p>
+
+<p>It is the idea that you have to get back to exactly who you were before kids.</p>
+
+<p>I do not think that person is coming back, and I do not think that is a loss. You have been through something huge. It would be strange if it had not changed you.</p>
+
+<p>When I came back to the work, I was not trying to become the man I was before my first was born. I was trying to clear what was blocking the person underneath.</p>
+
+<p>My two kids are now my why. They keep me grounded and actually growing, instead of standing still. Without them, I do not think I would have anything to aim my energy at.</p>
+
+<p>So if you are waiting to feel exactly like your old self again, I would gently ask a different question. Not who was I? But what is in the way of who I am now?</p>
+
+<p>If you want help with that question, <a href="/blog/how-to-find-your-why" style="color:#FFD700;">how to find your why</a> is a good next read. It is less about searching and more about noticing what already matters to you.</p>
+
+<h2 id="twenty-that-is-yours">Twenty Minutes That Are Yours</h2>
+
+<p>So how do you clear the way? This is what helped me.</p>
+
+<p>Meditation first. Twenty minutes of meditation focused on letting go, not trying to empty my head. I sit on a cushion with my back straight, hands face up on my legs, eyes closed, and count each breath up to ten. When I lose count, I smile and go back to one. When a feeling turns up, I let it sit where it is in my body until it runs out.</p>
+
+<p>That is the part that slowly clears the stuck. Not thinking about who I am. Letting go of what was in the way.</p>
+
+<p>A quick honest note. Sitting still can bring up old feelings, and some people feel worse before they feel better. If you get panic that will not settle, feel detached from yourself, start reliving trauma, or cannot sleep or function, stop and get support. For anything milder, go shorter and gentler.</p>
+
+<p>Alongside the meditation I do twenty minutes of yoga and twenty minutes of reading. I walk every day too. I get up at 6 or 6:30 for it. Not 5am. When the morning goes, the meditation happens before bed instead.</p>
+
+<p>Yours does not have to look like mine. The one rule I would give is that it has to be yours. Not something for the kids. Not something you feel you should do. Something that means something to you. A walk with no phone. A book you chose. Moving your body. Making something.</p>
+
+<p>The bar is twenty minutes, every day. On a genuinely hard day, do five minutes rather than nothing, then back to twenty. That is how a practice survives the years when kids are small. I go into the idea in <a href="/blog/the-20-minute-rule-for-self-belief" style="color:#FFD700;">the 20-minute rule</a>.</p>
+
+<p>What does not work, in my experience, is waiting for a free weekend to sort yourself out. A weekend away is lovely. But you come home to the same days, and the pile starts again. Small and every day does more than big and rare.</p>
+
+<p>Where I am now, I feel much happier and calmer. I look inward rather than chasing things outside me. That is my result, and I am still doing the work. It is not a promise about yours. But I do not think I found anything new. I think I just stopped blocking what was there. You are enough as you are, and I wrote more on that in <a href="/blog/you-are-enough" style="color:#FFD700;">you are enough</a>.</p>
+
+<h2 id="when-it-is-more">When It Is More Than Identity</h2>
+
+<p>What I share is what has helped me. It is not medical help, and I cannot tell you what is going on for you.</p>
+
+<p>Feeling lost after having a baby is common. But sometimes it is part of something more, like postnatal depression or anxiety. That can happen to mums and to dads, and it can start months after the birth.</p>
+
+<p>If you feel low most days, have lost interest in almost everything, cannot sleep even when you get the chance, or are struggling to get through the day, please speak to your GP, midwife or health visitor. It is common, it is not a character flaw, and it is treatable. Get that support first, and use this alongside it, never instead of it.</p>
+
+<p>If you are struggling to cope right now, call NHS 111. If you feel unsafe, Samaritans are there day and night on 116 123.</p>
+
+<p>And if you would rather just ask me something without joining anything, you can <a href="/contact" style="color:#FFD700;">send me a message</a>. I reply myself.</p>
+
+<h2 id="faq-lost-myself">Common Questions About Losing Yourself After Kids</h2>
+
+<div style="margin:8px 0 0;">
+
+  <div style="border-bottom:1px solid rgba(255,255,255,0.08);padding:22px 0;">
+    <p style="font-family:'Montserrat',sans-serif;font-size:1rem;font-weight:800;color:#fff;margin:0 0 10px;line-height:1.4;">Is it normal to feel like you lost yourself after having a baby?</p>
+    <p style="color:rgba(255,255,255,0.65);line-height:1.85;margin:0;">Yes, I think it is very common, for mums and for dads. Your days, your body, your sleep and your sense of who you are all change at once, and the things that made you feel like you are usually the first to go. Feeling lost in that is not a failure. It is what happens when there is no room left for you.</p>
+  </div>
+
+  <div style="border-bottom:1px solid rgba(255,255,255,0.08);padding:22px 0;">
+    <p style="font-family:'Montserrat',sans-serif;font-size:1rem;font-weight:800;color:#fff;margin:0 0 10px;line-height:1.4;">Will I ever feel like my old self again?</p>
+    <p style="color:rgba(255,255,255,0.65);line-height:1.85;margin:0;">I cannot promise you that, and I am wary of anyone who does. I am not sure the old self is the right aim anyway. What I can say is that, for me, the person I was had not gone. It was buried under years of stress I never let go of. Coming back felt less like going back and more like clearing the way.</p>
+  </div>
+
+  <div style="border-bottom:1px solid rgba(255,255,255,0.08);padding:22px 0;">
+    <p style="font-family:'Montserrat',sans-serif;font-size:1rem;font-weight:800;color:#fff;margin:0 0 10px;line-height:1.4;">Does losing yourself after kids happen to dads too?</p>
+    <p style="color:rgba(255,255,255,0.65);line-height:1.85;margin:0;">It does. I am a dad, and in the six years after my first was born I ended up much further from the person I had become than I realised. It may look different for dads, and a lot of mums carry a heavier load, but the feeling of not knowing who you are anymore is not only a mum thing.</p>
+  </div>
+
+  <div style="border-bottom:1px solid rgba(255,255,255,0.08);padding:22px 0;">
+    <p style="font-family:'Montserrat',sans-serif;font-size:1rem;font-weight:800;color:#fff;margin:0 0 10px;line-height:1.4;">Is it selfish to want time that is just mine?</p>
+    <p style="color:rgba(255,255,255,0.65);line-height:1.85;margin:0;">I do not think so. Twenty minutes a day that is about you, not the kids, is not taking something away from them. In my experience it is what lets you show up for them as yourself, instead of as someone running on empty. Wanting it is not selfish. Feeling guilty about it is just another feeling to let go of.</p>
+  </div>
+
+  <div style="border-bottom:1px solid rgba(255,255,255,0.08);padding:22px 0;">
+    <p style="font-family:'Montserrat',sans-serif;font-size:1rem;font-weight:800;color:#fff;margin:0 0 10px;line-height:1.4;">Why do I feel guilty for missing my old life?</p>
+    <p style="color:rgba(255,255,255,0.65);line-height:1.85;margin:0;">I think a lot of parents believe that missing anything about life before kids means they do not love their kids enough. I do not see it that way. You can love your children completely and still miss lie-ins, quiet and freedom. Both can be true. The guilt is a story on top of a very normal feeling.</p>
+  </div>
+
+  <div style="padding:22px 0 0;">
+    <p style="font-family:'Montserrat',sans-serif;font-size:1rem;font-weight:800;color:#fff;margin:0 0 10px;line-height:1.4;">What if losing myself comes with feeling low all the time?</p>
+    <p style="color:rgba(255,255,255,0.65);line-height:1.85;margin:0;">Then please talk to your GP, midwife or health visitor. Feeling low most days, losing interest in everything or struggling to get through the day can be signs of postnatal depression, in mums and in dads. It is common, it is not a character flaw, and it is treatable. Get that support first, and do this alongside it.</p>
+  </div>
+
+</div>
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Is it normal to feel like you lost yourself after having a baby?","acceptedAnswer":{"@type":"Answer","text":"Yes, I think it is very common, for mums and for dads. Your days, your body, your sleep and your sense of who you are all change at once, and the things that made you feel like you are usually the first to go. Feeling lost in that is not a failure. It is what happens when there is no room left for you."}},
+{"@type":"Question","name":"Will I ever feel like my old self again?","acceptedAnswer":{"@type":"Answer","text":"I cannot promise you that, and I am wary of anyone who does. I am not sure the old self is the right aim anyway. What I can say is that, for me, the person I was had not gone. It was buried under years of stress I never let go of. Coming back felt less like going back and more like clearing the way."}},
+{"@type":"Question","name":"Does losing yourself after kids happen to dads too?","acceptedAnswer":{"@type":"Answer","text":"It does. I am a dad, and in the six years after my first was born I ended up much further from the person I had become than I realised. It may look different for dads, and a lot of mums carry a heavier load, but the feeling of not knowing who you are anymore is not only a mum thing."}},
+{"@type":"Question","name":"Is it selfish to want time that is just mine?","acceptedAnswer":{"@type":"Answer","text":"I do not think so. Twenty minutes a day that is about you, not the kids, is not taking something away from them. In my experience it is what lets you show up for them as yourself, instead of as someone running on empty. Wanting it is not selfish. Feeling guilty about it is just another feeling to let go of."}},
+{"@type":"Question","name":"Why do I feel guilty for missing my old life?","acceptedAnswer":{"@type":"Answer","text":"I think a lot of parents believe that missing anything about life before kids means they do not love their kids enough. I do not see it that way. You can love your children completely and still miss lie-ins, quiet and freedom. Both can be true. The guilt is a story on top of a very normal feeling."}},
+{"@type":"Question","name":"What if losing myself comes with feeling low all the time?","acceptedAnswer":{"@type":"Answer","text":"Then please talk to your GP, midwife or health visitor. Feeling low most days, losing interest in everything or struggling to get through the day can be signs of postnatal depression, in mums and in dads. It is common, it is not a character flaw, and it is treatable. Get that support first, and do this alongside it."}}
+]}
+</script>
+
+<p>If you want a place to start, the free Skool group has mums and dads each picking twenty minutes that is theirs, not the kids, and doing it together.</p>
+
+<div style="background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.08);border-radius:14px;padding:24px 28px;margin:40px 0 0;">
+  <p style="font-family:'Montserrat',sans-serif;font-size:0.88rem;font-weight:800;color:#fff;margin:0 0 6px;">Written by Harry</p>
+  <p style="font-size:0.82rem;color:rgba(255,255,255,0.45);margin:0;line-height:1.7;">Just sharing what has helped me on my own journey. For more free guides on confidence, self-belief and letting go, <a href="/blog">visit the blog</a>. To read the full story, see the <a href="/about">about page</a>.</p>
+</div>
+`,
+  },
 ]
