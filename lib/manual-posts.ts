@@ -12252,4 +12252,244 @@ export const manualPosts: ManualPost[] = [
 </div>
 `,
   },
+  {
+    slug: 'mum-rage',
+    title: 'Mum Rage: Why It Happens and What to Do in the Moment',
+    description: 'Mum rage is anger far bigger than the thing that set it off. Why I think it builds up, why letting it out does not help, and what to do in the moment.',
+    category: 'Parenting',
+    publishedAt: '2026-12-18',
+    readingTime: 15,
+    image: '/blog/mum-rage.jpg',
+    html: `
+<p>If you searched for mum rage, I am guessing something just happened that scared you a little.</p>
+
+<p>Maybe it was a cupboard door left open for the tenth time. Maybe it was someone calling your name again, a second after you sat down. And the anger that came up was far bigger than the thing itself.</p>
+
+<p>I am a dad, so I will not pretend I know your version of this. But I snapped at my wife and took it out on the kids during the six years when ours were small. I know the shape of it. And I know what helped me.</p>
+
+<div style="background:rgba(255,215,0,0.06);border:1px solid rgba(255,215,0,0.22);border-radius:14px;padding:24px 28px;margin:32px 0;">
+  <p style="font-family:'Montserrat',sans-serif;font-size:0.68rem;font-weight:800;letter-spacing:0.14em;text-transform:uppercase;color:#FFD700;margin:0 0 14px;">TL;DR</p>
+  <p style="margin:0;color:rgba(255,255,255,0.82);line-height:1.85;">Mum rage is anger that is far bigger than the thing that set it off. I think that is because it is not one feeling. It is a stack of feelings you never got to let go of, meeting a day where you have no capacity left. That is not a character flaw. Letting the rage out does not release it, and pushing it down does not either. What helped me was catching the feeling early, letting it run out where it sits in my body, then checking what actually happened. Underneath that, twenty minutes a day kept the stack smaller. I still do not always catch it. If the rage feels out of your control, or comes with feeling low or unsafe, speak to your GP, midwife or health visitor first, and do this alongside it.</p>
+</div>
+
+<div style="background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.1);border-radius:14px;padding:24px 28px;margin:32px 0;">
+  <p style="font-family:'Montserrat',sans-serif;font-size:0.68rem;font-weight:800;letter-spacing:0.14em;text-transform:uppercase;color:rgba(255,255,255,0.4);margin:0 0 14px;">In this article</p>
+  <ol style="margin:0 0 0 20px;padding:0;color:rgba(255,255,255,0.65);line-height:1.85;">
+    <li style="margin-bottom:8px;"><a href="#what-mum-rage-is">What mum rage actually is</a></li>
+    <li style="margin-bottom:8px;"><a href="#out-of-proportion">Why it feels so out of proportion</a></li>
+    <li style="margin-bottom:8px;"><a href="#zero-capacity">Zero capacity is not a character flaw</a></li>
+    <li style="margin-bottom:8px;"><a href="#letting-it-out">Why letting it all out does not help</a></li>
+    <li style="margin-bottom:8px;"><a href="#in-the-moment">What to do in the moment</a></li>
+    <li style="margin-bottom:8px;"><a href="#after-it-passes">After it passes</a></li>
+    <li style="margin-bottom:8px;"><a href="#smaller-stack">Keeping the stack smaller every day</a></li>
+    <li style="margin-bottom:8px;"><a href="#something-more">When it might be something more</a></li>
+    <li style="margin-bottom:0;"><a href="#faq-mum-rage">Common questions about mum rage</a></li>
+  </ol>
+</div>
+
+<h2 id="what-mum-rage-is">What Mum Rage Actually Is</h2>
+
+<p>Mum rage is not a medical term. It is the name mums gave to something a lot of them feel and nobody warned them about.</p>
+
+<p>It tends to look like this. You are fine. Then you are suddenly not fine. A heat comes up through your chest. Your voice goes sharp. Sometimes you slam a door, or throw something soft, or shout words you would never say on a calm day.</p>
+
+<p>Then it drains away, and what is left is guilt. Who was that? Why did I react like that to something so small?</p>
+
+<p>A lot of mums describe it as rage sitting just under the surface all day. Not always boiling over. Just there, waiting.</p>
+
+<p>I want to say this plainly before anything else. Feeling rage does not make you a bad mum. It does not mean you do not love your kids. I think it means something has been building for a long time with nowhere to go.</p>
+
+<p><strong>Try this:</strong> next time it happens, do not ask what is wrong with you. Ask what you had been carrying all day before it came out.</p>
+
+<h2 id="out-of-proportion">Why It Feels So Out of Proportion</h2>
+
+<p>The thing that confuses most people about mum rage is the size of it. The trigger is tiny. The reaction is huge.</p>
+
+<p>Here is my honest read of why.</p>
+
+<p>You are not reacting to one thing. You are reacting to everything that came before it.</p>
+
+<p>Through a normal day, you feel a lot. Worry when the nursery calls. Frustration in the traffic. Embarrassment when you forget something. Loneliness at three in the afternoon. Tiredness that never really lifts.</p>
+
+<p>Most of those feelings get no time at all. There is a nappy to change, a meal to make, a bag to pack. So you push each one down and move on.</p>
+
+<p>But a feeling you push down does not disappear. It stays. And the next one lands on top of it.</p>
+
+<p>By teatime, you are carrying the whole day. Then someone leaves the cupboard open again, and the stack tips over. The rage is not about the cupboard. The cupboard was just the last thing on the pile.</p>
+
+<p>I think of it as stuck feelings piling up until they start running the show. When I stopped doing my daily practice, that is exactly what happened to me. Nothing dramatic. Just a pile that got bigger every week.</p>
+
+<p><strong>Try this:</strong> on a calm evening, write down every feeling you remember from today, even the small ones. Most people are surprised how long the list is.</p>
+
+<h2 id="zero-capacity">Zero Capacity Is Not a Character Flaw</h2>
+
+<p>There is a second part to this, and it matters just as much.</p>
+
+<p>The stack only tips when there is no room left. And when you have young kids, there is often no room left.</p>
+
+<p>For me, the years with two kids under school age were a genuine limit on what one person could hold. Before kids, I meditated, did yoga and spent a lot of time looking inward. When my first was born, all of that fell away. Not because I stopped caring. Because there was no space.</p>
+
+<p>And once the practice stopped, the stuck feelings started to pile up. That is the order it happened in. Full life first. Then the practice went. Then the stuck.</p>
+
+<p>I think a lot of mums blame themselves for the rage as if it proves they are failing. I do not see it that way. I see a sequence, not a flaw. Too much load. No time to let anything go. A pile that grows.</p>
+
+<p>That does not mean nothing can be done until life calms down. A smaller version of the daily work is always there. I will come to that.</p>
+
+<p>But please hear this first. You are enough as you are, on the days the rage wins too. I wrote about my own version of those years in <a href="/blog/overwhelmed-as-a-parent" style="color:#FFD700;">overwhelmed as a parent</a>.</p>
+
+<div style="background:linear-gradient(135deg,rgba(0,43,69,0.9),rgba(0,85,133,0.5));border:1.5px solid rgba(255,215,0,0.22);border-radius:16px;padding:28px 32px;margin:40px 0;text-align:center;">
+  <p style="font-family:'Montserrat',sans-serif;font-size:1.05rem;font-weight:900;color:#fff;margin:0 0 10px;letter-spacing:-0.02em;">Want more of this kind of thing?</p>
+  <p style="font-size:0.875rem;color:rgba(255,255,255,0.6);margin:0 0 20px;line-height:1.75;">Start The Catalyst Method 30 Day Challenge in my free Skool group, with other mums and dads doing it too. Day 21 teaches letting go as catching the snap, before it lands on someone you love. Twenty minutes a day. No sales pitch, ever.</p>
+  <a href="https://www.skool.com/the-catalyst-method-6847/about" target="_blank" rel="noopener noreferrer" style="display:inline-flex;align-items:center;gap:8px;background:#FFD700;color:#002B45;border-radius:9px;padding:13px 26px;font-size:0.875rem;font-weight:800;font-family:'Montserrat',sans-serif;text-decoration:none;border-bottom:none;box-shadow:0 4px 20px rgba(255,215,0,0.32);">Start Your Free 30 Day Challenge</a>
+</div>
+
+<h2 id="letting-it-out">Why Letting It All Out Does Not Help</h2>
+
+<p>You may have heard that it is healthy to let anger out. Scream into a pillow. Punch a cushion. Get it all out of your system.</p>
+
+<p>I understand why people say it. It feels good for a moment. But I do not think it works, and here is why.</p>
+
+<p>When a hard feeling turns up, I think there are only four things you can do with it. You can push it down. You can vent it. You can escape it. Or you can let it go.</p>
+
+<p>The first three manage the feeling. Only the last one removes it.</p>
+
+<p><strong>Pushing it down</strong> is what most mums do all day. It is how the stack gets built in the first place.</p>
+
+<p><strong>Venting</strong> is the rage itself. Shouting, slamming, snapping. It feels like release, but the feeling is still there afterwards. Now it has spread onto the people nearby, and guilt has been added on top.</p>
+
+<p><strong>Escaping</strong> is scrolling your phone in the bathroom, or a glass of wine to take the edge off. It buys you a break. It does not clear anything.</p>
+
+<p><strong>Letting it go</strong> is different. You stop fighting the feeling and let it run out. I think the energy behind any feeling is limited. If you stop pushing against it, it burns itself out.</p>
+
+<p>That is the part almost nobody teaches, and I think it is the part that matters most.</p>
+
+<h2 id="in-the-moment">What to Do in the Moment</h2>
+
+<p>This is what helps me when I feel it rising. Three steps, in this order. They take about a minute.</p>
+
+<p><strong>1. Catch it.</strong> Notice the feeling before you start the story about it.</p>
+
+<p>Your body usually knows before your head does. Heat in your face. A tight jaw. Shoulders up by your ears. Your hands going tense.</p>
+
+<p>That is your moment. Name what it is. Rage, yes, but often there is something under it. Tired. Ignored. Scared. Touched too much. One word is enough.</p>
+
+<p><strong>2. Let it go.</strong> Find where the feeling sits in your body, and stay with it until it runs out.</p>
+
+<p>Do not argue with it. Do not tell yourself you should not feel it. Do not push it down. Just put your attention on the heat, or the tightness, and let it be there.</p>
+
+<p>You can do this standing in the kitchen with a child pulling at your leg. It does not need silence. It just needs your attention on the feeling instead of on the story. If you are not sure where anger sits for you, <a href="/blog/where-you-feel-feelings-in-your-body" style="color:#FFD700;">where you feel feelings in your body</a> walks through it.</p>
+
+<p><strong>3. Ask what is true.</strong> Separate what happened from what your head added on top.</p>
+
+<p>What happened: a cupboard was left open. What your head added: nobody in this house respects me, I do everything, I am invisible.</p>
+
+<p>That second part may feel true in the moment. But it is a story stacked on a small event. Say the plain facts to yourself. A cupboard is open. I can close it, or ask someone else to.</p>
+
+<p>Then act. Not perfectly. Just from a calmer place than you were a minute ago.</p>
+
+<p>The order matters. If you try to think calm thoughts while the rage is still burning in your chest, you are only covering it up. Let the feeling go first. Then check the story. Then act.</p>
+
+<p>I will be honest. I still miss it sometimes. Some days it is out of my mouth before I notice. Catching it late still counts, because that is how you learn to catch it earlier. There is more on this in <a href="/blog/what-to-do-with-anger-you-cannot-act-on" style="color:#FFD700;">what to do with anger you cannot act on</a>.</p>
+
+<h2 id="after-it-passes">After It Passes</h2>
+
+<p>The rage goes. The guilt arrives. And for a lot of mums, the guilt is louder than the rage was.</p>
+
+<p>Here is what I think about that now. Guilt is a feeling too. If you spend the evening beating yourself up, you add it to the stack. You go into tomorrow carrying more. That makes the next blow up more likely, not less.</p>
+
+<p>So treat the guilt the same way. Catch it. Find where it sits. Let it run out. Then ask what is true. I lost my temper today, and I did not want to. That is the fact. I am a terrible mother is the story on top.</p>
+
+<p>Sometimes, after letting a big feeling go, you can feel a bit raw or wobbly for a while. That is normal in my experience. <a href="/blog/why-you-feel-worse-after-letting-go" style="color:#FFD700;">Why you can feel worse after letting go</a> explains what is going on.</p>
+
+<p>And please do not make a giant promise to yourself at bedtime. Never again. I will be calm from now on. That kind of promise runs on force. Force runs out, and when it does, you decide the crack proves something bad about you. It does not. I explain why in <a href="/blog/why-discipline-is-a-negative-mindset" style="color:#FFD700;">why being disciplined is a negative mindset</a>.</p>
+
+<p>Back yourself, don't beat yourself. Keep one small promise instead. That brings me to the daily part.</p>
+
+<h2 id="smaller-stack">Keeping the Stack Smaller Every Day</h2>
+
+<p>The three steps help in the moment. But if the stack stays huge, you are trying to catch a lot at once. What made the biggest difference for me was making the stack smaller every day, whether the day was good or bad.</p>
+
+<p>For me, that started with meditation. Meditation focused on letting go, not trying to clear my mind.</p>
+
+<p>The way I do it is simple. Sit in a chair or on a cushion with your back straight. Hands face up on your legs. Close your eyes. Breathe normally and count each breath up to ten, then start again. When you lose count, smile and go back to one. When a feeling turns up, let it sit until it runs out.</p>
+
+<p>One honest note. Sitting still can bring things up, and some people feel worse before they feel better. If you get panic that will not settle, feel detached from yourself, start reliving trauma, or cannot sleep or function, stop and get support. For anything milder, go shorter and gentler. <a href="/blog/why-meditation-makes-you-feel-worse" style="color:#FFD700;">Why meditation can make you feel worse</a> explains what is normal.</p>
+
+<p>Mine is twenty minutes of letting-go meditation, twenty minutes of yoga and twenty minutes of reading. I get up at 6 or 6:30 for it. Not 5am. When the morning is gone, I do the meditation before bed instead.</p>
+
+<p>Yours does not need to look like mine. A walk with no phone counts. Reading counts. It just has to mean something to you.</p>
+
+<p>The bar is twenty minutes, every day. On a genuinely awful day, when twenty feels impossible, do five minutes rather than nothing. Then go back to twenty the next day. That is how it lasts through a busy season. There is more on that in <a href="/blog/the-20-minute-rule-for-self-belief" style="color:#FFD700;">the 20-minute rule</a>.</p>
+
+<p>Where I am now, I feel much happier and calmer, and I am present with the kids. That is my result, not a promise about yours. But I do not think the calm was something I had to go out and find. It was under the pile the whole time.</p>
+
+<h2 id="something-more">When It Might Be Something More</h2>
+
+<p>What I share is what has helped me. I am not a doctor and I cannot tell you what is going on for you.</p>
+
+<p>Rage can be part of postnatal depression or anxiety. It can show up months after the birth, not only in the early weeks. Hormones, little sleep and a body that is still recovering can all play a part, and only a professional can help you work out what is happening.</p>
+
+<p>Postnatal depression, anxiety and rage are common. They are not a character flaw, and they are treatable. If the rage feels out of your control, or it comes with feeling low most days, not sleeping even when you can, or feeling you cannot cope, please speak to your GP, midwife or health visitor. Get that support first, and use this alongside it, never instead of it.</p>
+
+<p>If you are struggling to cope right now, call NHS 111. If you feel unsafe, or you are worried about what you might do, Samaritans are there day and night on 116 123.</p>
+
+<p>If you have a worry about your child, your GP, health visitor or school is the right place to start. I only write about the parent's side of this.</p>
+
+<p>And if you would rather not join anything and just want to ask me a question, you can <a href="/contact" style="color:#FFD700;">send me a message</a>. I reply myself. I also wrote about the pattern of shouting in <a href="/blog/how-to-stop-yelling-at-your-kids" style="color:#FFD700;">how to stop yelling at your kids</a>.</p>
+
+<h2 id="faq-mum-rage">Common Questions About Mum Rage</h2>
+
+<div style="margin:8px 0 0;">
+
+  <div style="border-bottom:1px solid rgba(255,255,255,0.08);padding:22px 0;">
+    <p style="font-family:'Montserrat',sans-serif;font-size:1rem;font-weight:800;color:#fff;margin:0 0 10px;line-height:1.4;">What is mum rage?</p>
+    <p style="color:rgba(255,255,255,0.65);line-height:1.85;margin:0;">It is the name a lot of mums give to anger that arrives fast and feels far bigger than whatever set it off. It is not a medical term. My honest read is that it is lots of feelings you never got the chance to let go of, all landing at once on a day when you have nothing left. It is common, and it is not a sign that you are a bad mum.</p>
+  </div>
+
+  <div style="border-bottom:1px solid rgba(255,255,255,0.08);padding:22px 0;">
+    <p style="font-family:'Montserrat',sans-serif;font-size:1rem;font-weight:800;color:#fff;margin:0 0 10px;line-height:1.4;">Why does mum rage seem to come out of nowhere?</p>
+    <p style="color:rgba(255,255,255,0.65);line-height:1.85;margin:0;">I do not think it does, even though it feels that way. The feelings that fuel it build up quietly over hours or days, while you keep going and look after everyone else. The moment that tips it is usually tiny. That is why it feels sudden. The pile was there long before the moment.</p>
+  </div>
+
+  <div style="border-bottom:1px solid rgba(255,255,255,0.08);padding:22px 0;">
+    <p style="font-family:'Montserrat',sans-serif;font-size:1rem;font-weight:800;color:#fff;margin:0 0 10px;line-height:1.4;">Is it better to let the rage out?</p>
+    <p style="color:rgba(255,255,255,0.65);line-height:1.85;margin:0;">I do not think so. Letting it out feels like release for a second, but in my experience it spreads the feeling onto the people nearest to you and adds guilt on top. Pushing it down does not work either. What helped me was letting the feeling sit where it was in my body until it ran out on its own.</p>
+  </div>
+
+  <div style="border-bottom:1px solid rgba(255,255,255,0.08);padding:22px 0;">
+    <p style="font-family:'Montserrat',sans-serif;font-size:1rem;font-weight:800;color:#fff;margin:0 0 10px;line-height:1.4;">Do dads get rage like this too?</p>
+    <p style="color:rgba(255,255,255,0.65);line-height:1.85;margin:0;">Yes. I am a dad, and I snapped at my wife and took it out on the kids when ours were small. I would not call it the same experience as mum rage, because a lot of mums carry a different load. But the shape felt familiar to me. Postnatal depression and anxiety can affect dads too, so the GP is there for us as well.</p>
+  </div>
+
+  <div style="border-bottom:1px solid rgba(255,255,255,0.08);padding:22px 0;">
+    <p style="font-family:'Montserrat',sans-serif;font-size:1rem;font-weight:800;color:#fff;margin:0 0 10px;line-height:1.4;">Why do I only feel rage at the people I love most?</p>
+    <p style="color:rgba(255,255,255,0.65);line-height:1.85;margin:0;">I think it is because they are the ones who are there when the pile tips over. You hold it together at work, with friends and with strangers. Then you get home to the people you feel safest with, and there is nothing left holding it back. It does not mean you love them less. It usually means you have been holding too much for too long.</p>
+  </div>
+
+  <div style="padding:22px 0 0;">
+    <p style="font-family:'Montserrat',sans-serif;font-size:1rem;font-weight:800;color:#fff;margin:0 0 10px;line-height:1.4;">When should I talk to my GP about mum rage?</p>
+    <p style="color:rgba(255,255,255,0.65);line-height:1.85;margin:0;">If the anger feels out of your control, if it comes with feeling low most days, if you cannot sleep even when you get the chance, or if you are worried about what you might do, please speak to your GP, health visitor or midwife. Rage can be part of postnatal depression or anxiety, and those are common and treatable. If you feel unsafe right now, call Samaritans on 116 123 or NHS 111.</p>
+  </div>
+
+</div>
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"What is mum rage?","acceptedAnswer":{"@type":"Answer","text":"It is the name a lot of mums give to anger that arrives fast and feels far bigger than whatever set it off. It is not a medical term. My honest read is that it is lots of feelings you never got the chance to let go of, all landing at once on a day when you have nothing left. It is common, and it is not a sign that you are a bad mum."}},
+{"@type":"Question","name":"Why does mum rage seem to come out of nowhere?","acceptedAnswer":{"@type":"Answer","text":"I do not think it does, even though it feels that way. The feelings that fuel it build up quietly over hours or days, while you keep going and look after everyone else. The moment that tips it is usually tiny. That is why it feels sudden. The pile was there long before the moment."}},
+{"@type":"Question","name":"Is it better to let the rage out?","acceptedAnswer":{"@type":"Answer","text":"I do not think so. Letting it out feels like release for a second, but in my experience it spreads the feeling onto the people nearest to you and adds guilt on top. Pushing it down does not work either. What helped me was letting the feeling sit where it was in my body until it ran out on its own."}},
+{"@type":"Question","name":"Do dads get rage like this too?","acceptedAnswer":{"@type":"Answer","text":"Yes. I am a dad, and I snapped at my wife and took it out on the kids when ours were small. I would not call it the same experience as mum rage, because a lot of mums carry a different load. But the shape felt familiar to me. Postnatal depression and anxiety can affect dads too, so the GP is there for us as well."}},
+{"@type":"Question","name":"Why do I only feel rage at the people I love most?","acceptedAnswer":{"@type":"Answer","text":"I think it is because they are the ones who are there when the pile tips over. You hold it together at work, with friends and with strangers. Then you get home to the people you feel safest with, and there is nothing left holding it back. It does not mean you love them less. It usually means you have been holding too much for too long."}},
+{"@type":"Question","name":"When should I talk to my GP about mum rage?","acceptedAnswer":{"@type":"Answer","text":"If the anger feels out of your control, if it comes with feeling low most days, if you cannot sleep even when you get the chance, or if you are worried about what you might do, please speak to your GP, health visitor or midwife. Rage can be part of postnatal depression or anxiety, and those are common and treatable. If you feel unsafe right now, call Samaritans on 116 123 or NHS 111."}}
+]}
+</script>
+
+<p>If any of this sounds like you, the free Skool group is full of mums and dads doing the same twenty minutes a day, and nobody there is judging anyone.</p>
+
+<div style="background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.08);border-radius:14px;padding:24px 28px;margin:40px 0 0;">
+  <p style="font-family:'Montserrat',sans-serif;font-size:0.88rem;font-weight:800;color:#fff;margin:0 0 6px;">Written by Harry</p>
+  <p style="font-size:0.82rem;color:rgba(255,255,255,0.45);margin:0;line-height:1.7;">Just sharing what has helped me on my own journey. For more free guides on confidence, self-belief and letting go, <a href="/blog">visit the blog</a>. To read the full story, see the <a href="/about">about page</a>.</p>
+</div>
+`,
+  },
 ]
